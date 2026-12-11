@@ -1,0 +1,188 @@
+id: 06-yrkesskade
+date: 2026-12-10
+source: SSB | Håndverkere får oftest godkjent yrkesskade | https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/arbeidsulykker/artikler/handverkere-far-oftest-godkjent-yrkesskade | CC BY 4.0
+topic: Arbeidsliv | Working life
+
+== A2
+title: Håndverkere får oftest ja fra Nav
+Noen blir skadet på jobben.
+Da kan de melde ulykken til Nav.
+Nav kan si ja eller nei.
+Et ja betyr at skaden er en yrkesskade.
+SSB har nå tall om dette for første gang.
+Statistikken for 2025 viser nesten 29 000 ulykker på jobben.
+Nav sa ja til litt over halvparten.
+Håndverkere fikk oftest ja.
+De fikk ja i to av tre saker.
+Menn fikk også oftere ja enn kvinner.
+-- glosses
+håndverkere = håndverker | craftsmen / tradespeople
+får = få | get
+oftest = ofte | most often
+nav = Nav | Nav (the welfare agency)
+noen = noen | some people
+blir = bli | get (blir skadet = get hurt)
+skadet = skade | hurt / injured
+på = på | at (på jobben = at work)
+jobben = jobb | the job (på jobben = at work)
+da = da | then
+melde = melde | report
+ulykken = ulykke | the accident
+betyr = bety | means
+skaden = skade | the injury
+yrkesskade = yrkesskade | occupational injury (injury from work)
+ssb = SSB | Statistics Norway
+tall = tall | figures / numbers
+om = om | about
+gang = gang | time (for første gang = for the first time)
+statistikken = statistikk | the statistics
+ulykker = ulykke | accidents
+litt = litt | a little (litt over = just over)
+over = over | over (litt over = just over)
+halvparten = halvpart | half
+saker = sak | cases
+menn = mann | men
+oftere = ofte | more often
+kvinner = kvinne | women
+
+== B1
+title: Håndverkere får oftest godkjent yrkesskade
+Statistisk sentralbyrå (SSB) har for første gang publisert statistikk om hva Nav bestemmer når noen melder en arbeidsulykke.
+I 2025 var det 28 867 rapporterte arbeidsulykker.
+53 prosent av dem førte til godkjent yrkesskade, mens 34 prosent fikk avslag.
+Resten, 13 prosent, var ikke behandlet.
+Godkjent yrkesskade er et krav for å kunne få menerstatning og annen støtte.
+Håndverkere var yrkesgruppen med flest godkjente yrkesskader per ansatt.
+De hadde 12 godkjente saker per 1 000 ansatte.
+Av ulykkene som gjaldt håndverkere, ble 67 prosent godkjent.
+Akademiske yrker hadde lavest andel godkjente saker, med 45 prosent.
+Menn fikk oftere godkjent yrkesskade enn kvinner.
+Blant menn ble 57 prosent av sakene godkjent, mot 49 prosent blant kvinner.
+-- glosses
+håndverkere = håndverker | craftsmen / tradespeople
+får = få | get (få godkjent = get approved)
+oftest = ofte | most often
+godkjent = godkjenne | approved
+yrkesskade = yrkesskade | occupational injury
+statistisk = statistisk | statistical (Statistisk sentralbyrå = Statistics Norway)
+sentralbyrå = sentralbyrå | central bureau (Statistisk sentralbyrå = Statistics Norway)
+ssb = SSB | Statistics Norway (short)
+for = for | for (for første gang = for the first time, for å = in order to)
+gang = gang | time (for første gang = for the first time)
+publisert = publisere | published
+statistikk = statistikk | statistics
+om = om | about
+nav = Nav | Nav (the welfare agency)
+bestemmer = bestemme | decides
+melder = melde | reports
+arbeidsulykke = arbeidsulykke | work accident
+det = det | there (var det = there were)
+rapporterte = rapportere | reported
+arbeidsulykker = arbeidsulykke | work accidents
+førte = føre | led (førte til = led to)
+avslag = avslag | rejection
+resten = rest | the rest
+behandlet = behandle | processed
+krav = krav | requirement
+kunne = kunne | be able to
+menerstatning = menerstatning | compensation for lasting injury
+støtte = støtte | support
+yrkesgruppen = yrkesgruppe | the occupational group
+flest = mange | the most
+godkjente = godkjenne | approved
+yrkesskader = yrkesskade | occupational injuries
+per = per | per
+ansatt = ansatt | employee
+ansatte = ansatt | employees
+saker = sak | cases
+ulykkene = ulykke | the accidents
+gjaldt = gjelde | concerned
+ble = bli | were (ble godkjent = were approved)
+akademiske = akademisk | academic
+yrker = yrke | professions
+lavest = lav | lowest
+andel = andel | share
+menn = mann | men
+oftere = ofte | more often
+kvinner = kvinne | women
+sakene = sak | the cases
+mot = mot | against / compared with
+
+== B2
+title: Håndverkere topper statistikken over godkjente yrkesskader
+Statistisk sentralbyrå (SSB) har for første gang publisert offisiell statistikk over rapporterte arbeidsulykker fordelt på vedtaksstatus.
+Den viser at 53 prosent av i alt 28 867 rapporterte arbeidsulykker i 2025 førte til godkjent yrkesskade, mens 34 prosent endte med avslag.
+Ytterligere 13 prosent var ubehandlet.
+Godkjent yrkesskade er en forutsetning for menerstatning og andre støtteordninger.
+For at en arbeidsulykke skal godkjennes, må den være meldt til Nav senest ett år etter ulykken.
+Den må også være en plutselig eller uventet ytre hendelse i forbindelse med arbeidet.
+Håndverkere var yrkesgruppen med flest godkjente yrkesskader per ansatt, med 12 godkjente saker per 1 000 ansatte.
+De hadde også flest rapporterte arbeidsulykker i alt per ansatt.
+Av i alt 4 582 rapporterte arbeidsulykker som involverte håndverkere, ble 67 prosent godkjent.
+Akademiske yrker hadde lavest andel godkjente saker: 45 prosent ble godkjent, mens 39 prosent endte med avslag.
+Ledere hadde færrest godkjente yrkesskader per ansatt, med 2 per 1 000 ledere.
+Blant menn ble 57 prosent av sakene godkjent, mot 49 prosent blant kvinner.
+-- glosses
+håndverkere = håndverker | craftsmen / tradespeople
+topper = toppe | top
+statistikken = statistikk | the statistics
+over = over | on (statistikk over = statistics on)
+godkjente = godkjenne | approved
+yrkesskader = yrkesskade | occupational injuries
+statistisk = statistisk | statistical (Statistisk sentralbyrå = Statistics Norway)
+sentralbyrå = sentralbyrå | central bureau (Statistisk sentralbyrå = Statistics Norway)
+ssb = SSB | Statistics Norway (short)
+for = for | for (for første gang = for the first time, for at = in order for)
+gang = gang | time (for første gang = for the first time)
+publisert = publisere | published
+offisiell = offisiell | official
+statistikk = statistikk | statistics
+rapporterte = rapportere | reported
+arbeidsulykker = arbeidsulykke | work accidents
+fordelt = fordele | broken down (fordelt på = broken down by)
+på = på | by (fordelt på = broken down by)
+vedtaksstatus = vedtaksstatus | decision status
+at = at | that (for at = in order for)
+i = i | in (i alt = in total, i forbindelse med = in connection with)
+alt = all | all (i alt = in total)
+førte = føre | led (førte til = led to)
+godkjent = godkjenne | approved
+yrkesskade = yrkesskade | occupational injury
+endte = ende | ended (endte med = ended in)
+avslag = avslag | rejection
+ytterligere = ytterligere | a further
+ubehandlet = ubehandlet | not processed
+forutsetning = forutsetning | precondition
+menerstatning = menerstatning | compensation for lasting injury
+støtteordninger = støtteordning | support schemes
+arbeidsulykke = arbeidsulykke | work accident
+skal = skulle | is to (for at ... skal = in order for ... to)
+godkjennes = godkjenne | be approved
+meldt = melde | reported
+nav = Nav | Nav (the welfare agency)
+senest = sen | at the latest
+ulykken = ulykke | the accident
+plutselig = plutselig | sudden
+uventet = uventet | unexpected
+ytre = ytre | external
+hendelse = hendelse | event
+forbindelse = forbindelse | connection (i forbindelse med = in connection with)
+arbeidet = arbeid | the work
+yrkesgruppen = yrkesgruppe | the occupational group
+flest = mange | the most
+per = per | per
+ansatt = ansatt | employee
+saker = sak | cases
+ansatte = ansatt | employees
+involverte = involvere | involved
+ble = bli | were (ble godkjent = were approved)
+akademiske = akademisk | academic
+yrker = yrke | professions
+lavest = lav | lowest
+andel = andel | share
+ledere = leder | managers
+færrest = få | the fewest
+menn = mann | men
+sakene = sak | the cases
+mot = mot | against / compared with
+kvinner = kvinne | women

@@ -1,0 +1,207 @@
+id: 04-ildsjeler
+date: 2026-12-08
+source: regjeringen.no | Idretts-ildsjeler fra hele landet deltok på mottakelse | https://www.regjeringen.no/no/aktuelt/idretts-ildsjeler-fra-hele-landet-deltokpa-mottakelse/id3195928/ | NLOD 2.0
+topic: Idrett | Sport
+
+== A2
+title: Regjeringen takket ildsjelene i idretten
+Tusenvis av mennesker jobber gratis i norsk idrett.
+Slik kan barn og unge drive med idrett.
+En ildsjel er en person som gjør ekstra mye for andre.
+Hvert år får én ildsjel prisen «Årets ildsjel».
+Hver del av landet har sin egen vinner.
+I dag inviterte regjeringen alle disse vinnerne på besøk.
+Det var første gang.
+Statsminister Jonas Gahr Støre takket dem for arbeidet.
+Den store vinneren får prisen på Hamar i januar.
+-- glosses
+takket = takke | thanked
+ildsjelene = ildsjel | the dedicated enthusiasts (lit. fire souls)
+i = i | in (i dag = today)
+idretten = idrett | sport
+tusenvis = tusenvis | thousands (tusenvis av = thousands of)
+jobber = jobbe | work
+gratis = gratis | for free
+idrett = idrett | sport / sports
+slik = slik | this way
+barn = barn | children
+unge = ung | young people (barn og unge = children and young people)
+drive = drive | do (drive med idrett = do sports)
+med = med | with (drive med = do)
+ildsjel = ildsjel | dedicated enthusiast (lit. fire soul)
+person = person | person
+ekstra = ekstra | extra
+andre = annen | others
+prisen = pris | the prize
+årets = år | the year's (Årets ildsjel = Volunteer of the Year)
+del = del | part
+sin = sin | its (sin egen = its own)
+egen = egen | own
+vinner = vinner | winner
+dag = dag | day (i dag = today)
+inviterte = invitere | invited
+vinnerne = vinner | the winners
+på = på | on / at (på besøk = visiting)
+besøk = besøk | visit
+gang = gang | time (første gang = the first time)
+statsminister = statsminister | Prime Minister
+jonas = Jonas | Jonas (first name)
+gahr = Gahr | Gahr (middle name)
+støre = Støre | Støre (the Prime Minister)
+arbeidet = arbeid | the work
+store = stor | big (den store vinneren = the overall winner)
+vinneren = vinner | the winner
+hamar = Hamar | Hamar (a town)
+
+== B1
+title: Ildsjeler fra hele landet møtte statsministeren
+Statsminister Jonas Gahr Støre og kultur- og likestillingsminister Lubna Jaffery inviterte i dag idrettens ildsjeler til en mottakelse i Regjeringskvartalet.
+Det var første gang regjeringen gjorde dette.
+Hvert år kårer Norges idrettsforbund og Norsk Tipping «Årets ildsjel».
+Prisen går til en frivillig som har gjort mer enn man kan forvente.
+Gjestene var de regionale vinnerne av prisen.
+Én av dem blir kåret til vinner under Idrettsgallaen på Hamar 9. januar 2027.
+Støre sier at tusenvis av frivillige står på for at barn og unge skal ha et idrettstilbud.
+Jaffery sier at det ikke ville vært mange toppidrettsutøvere i Norge uten innsatsen fra frivillige.
+Hun sier også at ildsjelene bidrar til at barn og unge kan oppleve mestring og fellesskap.
+-- glosses
+ildsjeler = ildsjel | dedicated enthusiasts (lit. fire souls)
+møtte = møte | met
+statsministeren = statsminister | the Prime Minister
+statsminister = statsminister | Prime Minister
+jonas = Jonas | Jonas (first name)
+gahr = Gahr | Gahr (middle name)
+støre = Støre | Støre (the Prime Minister)
+kultur = kultur | culture (kultur- og likestillingsminister = Minister of Culture and Equality)
+likestillingsminister = likestillingsminister | equality minister (Minister of Culture and Equality)
+lubna = Lubna | Lubna (first name)
+jaffery = Jaffery | Jaffery (the minister)
+inviterte = invitere | invited
+i = i | in (i dag = today)
+dag = dag | day (i dag = today)
+idrettens = idrett | sport's
+til = til | to (kåret til vinner = named the winner)
+mottakelse = mottakelse | reception
+regjeringskvartalet = Regjeringskvartalet | the Government Quarter
+det = det | it / there
+gang = gang | time (første gang = the first time)
+kårer = kåre | name / pick (as winner)
+norges = Norge | Norway's
+idrettsforbund = idrettsforbund | sports federation
+norsk = norsk | Norwegian (Norsk Tipping = the state gaming company)
+tipping = tipping | betting (Norsk Tipping = the state gaming company)
+årets = år | the year's (Årets ildsjel = Volunteer of the Year)
+ildsjel = ildsjel | dedicated enthusiast (lit. fire soul)
+prisen = pris | the prize
+frivillig = frivillig | volunteer
+gjort = gjøre | done
+man = man | one / you
+forvente = forvente | expect
+gjestene = gjest | the guests
+de = de | the
+regionale = regional | regional
+vinnerne = vinner | the winners
+kåret = kåre | named (kåret til vinner = named the winner)
+vinner = vinner | winner
+idrettsgallaen = Idrettsgallaen | the Sports Gala (awards show)
+på = på | on / at (står på = work hard)
+hamar = Hamar | Hamar (a town)
+tusenvis = tusenvis | thousands (tusenvis av = thousands of)
+frivillige = frivillig | volunteers
+står = stå | stand (står på = work hard)
+for = for | for (for at = so that)
+barn = barn | children
+unge = ung | young people (barn og unge = children and young people)
+skal = skulle | can (for at ... skal ha = so that ... have)
+idrettstilbud = idrettstilbud | sports activities on offer
+toppidrettsutøvere = toppidrettsutøver | top athletes
+innsatsen = innsats | the effort
+ildsjelene = ildsjel | the dedicated enthusiasts
+bidrar = bidra | contribute (bidra til at = help make sure)
+oppleve = oppleve | experience
+mestring = mestring | mastery / sense of achievement
+fellesskap = fellesskap | togetherness / community
+
+== B2
+title: Idretts-ildsjeler fra hele landet deltok på mottakelse
+Statsminister Jonas Gahr Støre og kultur- og likestillingsminister Lubna Jaffery inviterte i dag alle kretsvinnerne i kåringen «Årets ildsjel» til en mottakelse i Regjeringskvartalet.
+Det var første gang regjeringen inviterte ildsjelene til en egen mottakelse.
+Hvert år kårer Norges idrettsforbund og Norsk Tipping «Årets ildsjel».
+Prisen går til en som har gjort en solid frivillig og uegennyttig innsats i idretten, utover det man kan forvente.
+Blant kretsvinnerne kåres én vinner, som mottar den gjeve utmerkelsen under Idrettsgallaen på Hamar lørdag 9. januar 2027.
+– Tusenvis av frivillige står på for at barn og unge skal ha et idrettstilbud, sier Støre.
+Han sier også at ildsjelene fortjener å bli satt pris på.
+– Det er ofte idrettsstjernene som kommer i fokus, men uten innsatsen fra frivillige ville det ikke vært mange toppidrettsutøvere i Norge, sier Jaffery.
+Aller viktigst, sier hun, er at ildsjelene bidrar til at tusenvis av barn og unge over hele landet kan oppleve mestring, fellesskap og idrettsglede.
+-- glosses
+idretts-ildsjeler = idretts-ildsjel | dedicated sports enthusiasts (lit. fire souls)
+deltok = delta | took part (deltok på = attended)
+på = på | on / at (stå på = work hard, sette pris på = appreciate)
+mottakelse = mottakelse | reception
+statsminister = statsminister | Prime Minister
+jonas = Jonas | Jonas (first name)
+gahr = Gahr | Gahr (middle name)
+støre = Støre | Støre (the Prime Minister)
+kultur = kultur | culture (kultur- og likestillingsminister = Minister of Culture and Equality)
+likestillingsminister = likestillingsminister | equality minister (Minister of Culture and Equality)
+lubna = Lubna | Lubna (first name)
+jaffery = Jaffery | Jaffery (the minister)
+inviterte = invitere | invited
+i = i | in (i dag = today)
+dag = dag | day (i dag = today)
+kretsvinnerne = kretsvinner | the regional winners
+kåringen = kåring | the award (selection of a winner)
+årets = år | the year's (Årets ildsjel = Volunteer of the Year)
+ildsjel = ildsjel | dedicated enthusiast (lit. fire soul)
+regjeringskvartalet = Regjeringskvartalet | the Government Quarter
+det = det | it / that / there
+gang = gang | time (første gang = the first time)
+ildsjelene = ildsjel | the dedicated enthusiasts
+egen = egen | own / separate
+kårer = kåre | name / pick (as winner)
+norges = Norge | Norway's
+idrettsforbund = idrettsforbund | sports federation
+norsk = norsk | Norwegian (Norsk Tipping = the state gaming company)
+tipping = tipping | betting (Norsk Tipping = the state gaming company)
+prisen = pris | the prize
+en = en | a / one (en som = someone who)
+gjort = gjøre | made / done
+solid = solid | solid
+frivillig = frivillig | voluntary
+uegennyttig = uegennyttig | unselfish
+innsats = innsats | effort
+idretten = idrett | sport
+utover = utover | beyond
+man = man | one / you
+forvente = forvente | expect
+kåres = kåre | is named (as winner)
+vinner = vinner | winner
+mottar = motta | receives
+gjeve = gjev | prestigious
+utmerkelsen = utmerkelse | the award / honour
+idrettsgallaen = Idrettsgallaen | the Sports Gala (awards show)
+hamar = Hamar | Hamar (a town)
+tusenvis = tusenvis | thousands (tusenvis av = thousands of)
+frivillige = frivillig | volunteers
+står = stå | stand (står på = work hard)
+for = for | for (for at = so that)
+barn = barn | children
+unge = ung | young people (barn og unge = children and young people)
+skal = skulle | can (for at ... skal ha = so that ... have)
+idrettstilbud = idrettstilbud | sports activities on offer
+fortjener = fortjene | deserve
+satt = sette | put (bli satt pris på = be appreciated)
+pris = pris | value (sette pris på = appreciate)
+idrettsstjernene = idrettsstjerne | the sports stars
+kommer = komme | come (kommer i fokus = get the attention)
+fokus = fokus | focus (i fokus = in the spotlight)
+innsatsen = innsats | the effort
+toppidrettsutøvere = toppidrettsutøver | top athletes
+aller = aller | of all (aller viktigst = most important of all)
+viktigst = viktig | most important
+bidrar = bidra | contribute (bidra til at = help make sure)
+over = over | over (over hele landet = all over the country)
+oppleve = oppleve | experience
+mestring = mestring | mastery / sense of achievement
+fellesskap = fellesskap | togetherness / community
+idrettsglede = idrettsglede | joy of sport

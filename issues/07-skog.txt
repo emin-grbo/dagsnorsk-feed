@@ -1,0 +1,224 @@
+id: 07-skog
+date: 2026-12-11
+source: regjeringen.no | Vernar 16 skogområde i Trøndelag og Nordland | https://www.regjeringen.no/no/aktuelt/vernar-16-skogomrade-i-trondelag-og-nordland/id3195836/ | NLOD 2.0
+topic: Natur | Nature
+
+== A2
+title: Norge verner mer skog
+Regjeringen verner 16 skogområder.
+Tolv er i Trøndelag, og fire er i Nordland.
+Å verne betyr å ta vare på naturen.
+Skogeierne er med på dette.
+Sigrun Aasland er klima- og miljøminister.
+Noen arter i Norge er i fare.
+Hun sier at halvparten av dem lever i skogen.
+Områdene har gammel skog.
+Noen av dem har også regnskog.
+Samer bruker alle områdene, mest til reindrift.
+Det er viktig at de kan bruke områdene videre.
+-- glosses
+verner = verne | protects
+skog = skog | forest
+skogområder = skogområde | forest areas
+trøndelag = Trøndelag | Trøndelag (a region)
+nordland = Nordland | Nordland (a county)
+verne = verne | protect
+betyr = bety | means
+ta = ta | take (ta vare på = take care of)
+vare = vare | care (ta vare på = take care of)
+på = på | on (ta vare på = take care of, er med på = take part in)
+naturen = natur | nature
+skogeierne = skogeier | the forest owners
+med = med | along (er med på = take part in)
+sigrun = Sigrun | Sigrun (first name)
+aasland = Aasland | Aasland (surname)
+klima = klima | climate (klima- og miljøminister = Minister of Climate and Environment)
+miljøminister = miljøminister | environment minister
+arter = art | species
+fare = fare | danger (i fare = in danger)
+halvparten = halvpart | half
+lever = leve | live
+skogen = skog | the forest
+områdene = område | the areas
+gammel = gammel | old
+regnskog = regnskog | rainforest
+samer = same | Sami people
+bruker = bruke | use
+mest = mest | mostly
+til = til | for (bruke til = use for)
+reindrift = reindrift | reindeer herding
+bruke = bruke | use
+videre = videre | further (bruke videre = keep using)
+
+== B1
+title: Regjeringen verner 16 skogområder
+Regjeringen verner i dag 16 skogområder i Trøndelag og Nordland.
+Skogeierne bidrar gjennom frivillig vern av skog.
+Det nye vernede arealet er 17 kvadratkilometer stort.
+Klima- og miljøminister Sigrun Aasland sier at halvparten av alle truede arter i Norge lever i skogen.
+Hun mener at skogvern er det mest effektive tiltaket for å ta vare på naturen.
+Områdene har blant annet gammel barskog, og flere av dem har regnskog.
+Alle områdene brukes av samer, hovedsakelig til reindrift.
+Målet er at samene skal kunne bruke områdene videre, selv om de blir naturreservater.
+Miljødirektoratet har i år anbefalt vern av enda flere områder.
+Etter planen skal de vernes i nær fremtid.
+-- glosses
+verner = verne | protects
+skogområder = skogområde | forest areas
+i = i | in (i dag = today, i år = this year)
+dag = dag | day (i dag = today)
+trøndelag = Trøndelag | Trøndelag (a region)
+nordland = Nordland | Nordland (a county)
+skogeierne = skogeier | the forest owners
+bidrar = bidra | contribute
+frivillig = frivillig | voluntary
+vern = vern | protection
+skog = skog | forest
+det = det | the (det nye = the new, det mest = the most)
+vernede = verne | protected
+arealet = areal | the area
+kvadratkilometer = kvadratkilometer | square kilometres
+stort = stor | large (in size)
+klima = klima | climate (klima- og miljøminister = Minister of Climate and Environment)
+miljøminister = miljøminister | environment minister
+sigrun = Sigrun | Sigrun (first name)
+aasland = Aasland | Aasland (surname)
+halvparten = halvpart | half
+truede = true | threatened
+arter = art | species
+lever = leve | live
+skogen = skog | the forest
+mener = mene | believes
+skogvern = skogvern | forest protection
+effektive = effektiv | effective
+tiltaket = tiltak | the measure
+for = for | for (for å = in order to)
+ta = ta | take (ta vare på = take care of)
+vare = vare | care (ta vare på = take care of)
+på = på | on (ta vare på = take care of)
+naturen = natur | nature
+områdene = område | the areas
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+gammel = gammel | old
+barskog = barskog | coniferous forest
+regnskog = regnskog | rainforest
+brukes = bruke | are used
+samer = same | Sami people
+hovedsakelig = hovedsakelig | mainly
+til = til | for (brukes til = used for)
+reindrift = reindrift | reindeer herding
+målet = mål | the goal
+samene = same | the Sami
+skal = skulle | shall / are to
+kunne = kunne | be able to
+bruke = bruke | use
+videre = videre | further (bruke videre = keep using)
+selv = selv | even (selv om = even though)
+om = om | if (selv om = even though)
+naturreservater = naturreservat | nature reserves
+miljødirektoratet = Miljødirektoratet | the Norwegian Environment Agency
+anbefalt = anbefale | recommended
+enda = enda | even (enda flere = even more)
+områder = område | areas
+etter = etter | according to (etter planen = according to plan)
+planen = plan | the plan
+vernes = verne | be protected
+nær = nær | near
+fremtid = fremtid | future
+
+== B2
+title: Verner 16 skogområder i Trøndelag og Nordland
+Regjeringen verner i dag 16 skogområder, tolv i Trøndelag og fire i Nordland.
+Ifølge klima- og miljøminister Sigrun Aasland lever halvparten av alle truede arter i Norge i skogen.
+Hun kaller skogvern det mest effektive tiltaket vi har for å ta vare på natur i Norge.
+Hun er glad for at skogeierne bidrar i dette viktige arbeidet gjennom frivillig vern av skog.
+Verneområdene har ulike utforminger av gammel barskog, men også områder med rike typer edelløvskog.
+Flere av områdene har boreal regnskog, og noen har gransumpskog og flomskogsmark.
+Vernevedtaket omfatter 17 kvadratkilometer nytt verneareal og bidrar til å nå både nasjonale og globale miljømål.
+Alle områdene brukes av samer, i hovedsak av reindriften.
+I verneprosessen har man lagt stor vekt på at samenes bruk av områdene skal kunne fortsette, selv om de vernes som naturreservater.
+Miljødirektoratet har i år anbefalt vern av enda flere områder, og disse skal etter planen vernes i nær fremtid.
+-- glosses
+verner = verne | protects
+skogområder = skogområde | forest areas
+trøndelag = Trøndelag | Trøndelag (a region)
+nordland = Nordland | Nordland (a county)
+i = i | in (i dag = today, i hovedsak = mainly, i år = this year)
+dag = dag | day (i dag = today)
+ifølge = ifølge | according to
+klima = klima | climate (klima- og miljøminister = Minister of Climate and Environment)
+miljøminister = miljøminister | environment minister
+sigrun = Sigrun | Sigrun (first name)
+aasland = Aasland | Aasland (surname)
+lever = leve | live
+halvparten = halvpart | half
+truede = true | threatened
+arter = art | species
+skogen = skog | the forest
+kaller = kalle | calls
+skogvern = skogvern | forest protection
+det = det | the (det mest effektive = the most effective)
+effektive = effektiv | effective
+tiltaket = tiltak | the measure
+for = for | for (for å = in order to, glad for at = glad that)
+ta = ta | take (ta vare på = take care of)
+vare = vare | care (ta vare på = take care of)
+på = på | on (ta vare på = take care of, legge vekt på = emphasise)
+natur = natur | nature
+glad = glad | glad
+skogeierne = skogeier | the forest owners
+bidrar = bidra | contribute(s)
+arbeidet = arbeid | the work
+frivillig = frivillig | voluntary
+vern = vern | protection
+skog = skog | forest
+verneområdene = verneområde | the protected areas
+ulike = ulik | various
+utforminger = utforming | forms / variants
+gammel = gammel | old
+barskog = barskog | coniferous forest
+områder = område | areas
+rike = rik | rich
+typer = type | types
+edelløvskog = edelløvskog | broadleaf forest (of noble hardwoods)
+områdene = område | the areas
+boreal = boreal | boreal (northern)
+regnskog = regnskog | rainforest
+gransumpskog = gransumpskog | spruce swamp forest
+flomskogsmark = flomskogsmark | floodplain forest
+vernevedtaket = vernevedtak | the protection decision
+omfatter = omfatte | covers
+kvadratkilometer = kvadratkilometer | square kilometres
+verneareal = verneareal | protected area
+nå = nå | reach
+både = både | both
+nasjonale = nasjonal | national
+globale = global | global
+miljømål = miljømål | environmental goals
+brukes = bruke | are used
+samer = same | Sami people
+hovedsak = hovedsak | main thing (i hovedsak = mainly)
+reindriften = reindrift | reindeer herding (the industry)
+verneprosessen = verneprosess | the protection process
+man = man | one (har man lagt = has been placed)
+lagt = legge | placed (legge vekt på = emphasise)
+stor = stor | great
+vekt = vekt | weight (legge vekt på = emphasise)
+samenes = same | the Sami people's
+bruk = bruk | use
+skal = skulle | shall / are to
+kunne = kunne | be able to
+fortsette = fortsette | continue
+selv = selv | even (selv om = even though)
+om = om | if (selv om = even though)
+vernes = verne | are protected / be protected
+som = som | as
+naturreservater = naturreservat | nature reserves
+miljødirektoratet = Miljødirektoratet | the Norwegian Environment Agency
+anbefalt = anbefale | recommended
+enda = enda | even (enda flere = even more)
+etter = etter | according to (etter planen = according to plan)
+planen = plan | the plan
+nær = nær | near
+fremtid = fremtid | future

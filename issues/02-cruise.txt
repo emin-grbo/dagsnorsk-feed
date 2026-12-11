@@ -1,0 +1,229 @@
+id: 02-cruise
+date: 2026-12-06
+source: regjeringen.no | Kommunene kan innføre cruiseavgift | https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/ | NLOD 2.0
+topic: Reiseliv | Tourism
+
+== A2
+title: Kommuner kan få penger fra cruiseskip
+Noen steder i Norge får besøk av veldig mange cruiseskip.
+Da blir gatene fulle, og det blir mer søppel.
+Det koster kommunene penger å rydde opp.
+Nå har regjeringen laget en ny regel.
+Fra 2027 kan kommunene på disse stedene ta 50 kroner for hver passasjer.
+Pengene skal for eksempel gå til toaletter og stier.
+Kommunene må først lage en plan for pengene.
+Regjeringen må si ja til planen.
+Kystruten og ferjer til utlandet trenger ikke å betale.
+-- glosses
+kommuner = kommune | municipalities
+penger = penger | money
+cruiseskip = cruiseskip | cruise ships
+steder = sted | places
+får = få | get (får besøk = get visitors)
+besøk = besøk | visit (får besøk = get visitors)
+gatene = gate | the streets
+fulle = full | full
+det = det | it / there (det blir = there will be)
+søppel = søppel | rubbish
+koster = koste | costs
+rydde = rydde | tidy (rydde opp = clean up)
+opp = opp | up (rydde opp = clean up)
+laget = lage | made
+regel = regel | rule
+stedene = sted | the places
+ta = ta | take / charge
+kroner = krone | kroner (Norwegian money)
+passasjer = passasjer | passenger
+pengene = penger | the money
+gå = gå | go (gå til = be spent on)
+for = for | for (for eksempel = for example)
+eksempel = eksempel | example (for eksempel = for example)
+toaletter = toalett | toilets
+stier = sti | paths
+først = først | first
+lage = lage | make
+plan = plan | plan
+planen = plan | the plan
+si = si | say (si ja til = say yes to)
+ja = ja | yes (si ja til = approve)
+kystruten = Kystruten | the Coastal Route (ships along the coast)
+ferjer = ferje | ferries
+utlandet = utland | abroad (til utlandet = abroad)
+trenger = trenge | need (trenger ikke = don't have to)
+betale = betale | pay
+
+== B1
+title: Kommunene kan innføre cruiseavgift
+Fra 2027 kan kommuner med stort press fra reiselivet innføre en cruiseavgift.
+De kan da kreve inn 50 kroner per passasjer når et cruiseskip kommer til havn i kommunen.
+Regjeringen vedtok den nye forskriften i dag.
+Næringsminister Cecilie Myrseth sier at cruisetrafikken noen steder fører til fulle gater, mer avfall og høyere kostnader til renhold.
+Med avgiften kan kommunene dekke en del av disse kostnadene.
+Pengene kan bare brukes til fellesgoder knyttet til reiselivet, for eksempel toaletter, stier og avfallshåndtering.
+Kommunene må først lage en plan for hvordan pengene skal brukes.
+Departementet må godkjenne planen før avgiften kan starte.
+Skip som går i fast rute, for eksempel Kystruten, slipper avgiften.
+Avgiften er halvparten av det regjeringen først foreslo.
+-- glosses
+innføre = innføre | introduce
+cruiseavgift = cruiseavgift | cruise fee
+kommuner = kommune | municipalities
+press = press | pressure
+reiselivet = reiseliv | tourism
+kreve = kreve | demand (kreve inn = collect)
+inn = inn | in (kreve inn = collect)
+kroner = krone | kroner (Norwegian money)
+per = per | per
+passasjer = passasjer | passenger
+cruiseskip = cruiseskip | cruise ship
+havn = havn | port (komme til havn = arrive in port)
+i = i | in (i dag = today)
+kommunen = kommune | the municipality
+vedtok = vedta | adopted / passed
+forskriften = forskrift | the regulation
+dag = dag | day (i dag = today)
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie (first name)
+myrseth = Myrseth | Myrseth (surname)
+cruisetrafikken = cruisetrafikk | the cruise traffic
+steder = sted | places
+fører = føre | leads (fører til = leads to)
+til = til | to / for
+fulle = full | full
+gater = gate | streets
+avfall = avfall | waste
+kostnader = kostnad | costs
+renhold = renhold | cleaning
+avgiften = avgift | the fee
+dekke = dekke | cover
+del = del | part (en del av = part of)
+kostnadene = kostnad | the costs
+pengene = penger | the money
+brukes = bruke | be used
+fellesgoder = fellesgode | shared facilities (public goods)
+knyttet = knytte | linked (knyttet til = linked to)
+for = for | for (for eksempel = for example)
+eksempel = eksempel | example (for eksempel = for example)
+toaletter = toalett | toilets
+stier = sti | paths
+avfallshåndtering = avfallshåndtering | waste handling
+først = først | first / at first
+lage = lage | make
+plan = plan | plan
+departementet = departement | the ministry
+godkjenne = godkjenne | approve
+planen = plan | the plan
+starte = starte | start
+skip = skip | ships
+går = gå | run (gå i fast rute = run a fixed route)
+fast = fast | fixed / regular
+rute = rute | route
+kystruten = Kystruten | the Coastal Route (ships along the coast)
+slipper = slippe | are spared (slipper avgiften = don't pay the fee)
+halvparten = halvpart | half
+det = det | what (det regjeringen foreslo = what the government proposed)
+foreslo = foreslå | proposed
+
+== B2
+title: Cruiseavgift på 50 kroner fra 2027
+Fra 2027 kan kommuner med særlig stor belastning fra reiselivet kreve inn en avgift på 50 kroner per passasjer når cruiseskip anløper havn i kommunen.
+Forskriften om kommunal cruiseavgift ble i dag fastsatt av Kongen i statsråd.
+Satsen er halvert sammenlignet med høringsforslaget.
+– Dette er gode nyheter for kommuner som opplever stort press fra reiselivet, sier næringsminister Cecilie Myrseth.
+Ifølge ministeren fører cruisetrafikken enkelte steder til fulle gater, mer avfall og økte kostnader til renhold.
+Avgiften skal gi kommunene mulighet til å dekke en del av disse kostnadene.
+Passasjerskip i fast rute, blant annet Kystruten og ferjer mellom Norge og utlandet, er unntatt fra avgiftsplikten.
+Inntektene kan kun brukes til reiselivsrelaterte fellesgoder, for eksempel toaletter, tilrettelegging av stier og avfallshåndtering.
+Kommuner som vil innføre avgiften, må først lage en plan for bruken av inntektene, og planen må godkjennes av departementet før avgiften kan tre i kraft.
+Skipets eier, reder og agent er solidarisk ansvarlige for å betale avgiften.
+-- glosses
+cruiseavgift = cruiseavgift | cruise fee
+på = på | of (avgift på 50 kroner = fee of 50 kroner)
+kroner = krone | kroner (Norwegian money)
+kommuner = kommune | municipalities
+særlig = særlig | particularly
+belastning = belastning | strain / burden
+reiselivet = reiseliv | tourism
+kreve = kreve | demand (kreve inn = collect)
+inn = inn | in (kreve inn = collect)
+avgift = avgift | fee
+per = per | per
+passasjer = passasjer | passenger
+cruiseskip = cruiseskip | cruise ships
+anløper = anløpe | call at
+havn = havn | port
+i = i | in (i dag = today, tre i kraft = take effect)
+kommunen = kommune | the municipality
+forskriften = forskrift | the regulation
+om = om | on / about
+kommunal = kommunal | municipal
+dag = dag | day (i dag = today)
+fastsatt = fastsette | laid down / adopted
+kongen = konge | the King (Kongen i statsråd = the King in Council)
+statsråd = statsråd | Council of State (Kongen i statsråd = the King in Council)
+satsen = sats | the rate
+halvert = halvere | halved
+sammenlignet = sammenligne | compared (sammenlignet med = compared with)
+høringsforslaget = høringsforslag | the consultation draft
+nyheter = nyhet | news
+for = for | for (for eksempel = for example)
+opplever = oppleve | experience
+press = press | pressure
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie (first name)
+myrseth = Myrseth | Myrseth (surname)
+ifølge = ifølge | according to
+ministeren = minister | the minister
+fører = føre | leads (fører til = leads to)
+cruisetrafikken = cruisetrafikk | the cruise traffic
+enkelte = enkelt | some / certain
+steder = sted | places
+til = til | to / for
+fulle = full | full
+gater = gate | streets
+avfall = avfall | waste
+økte = øke | increased
+kostnader = kostnad | costs
+renhold = renhold | cleaning
+avgiften = avgift | the fee
+mulighet = mulighet | opportunity
+dekke = dekke | cover
+del = del | part (en del av = part of)
+kostnadene = kostnad | the costs
+passasjerskip = passasjerskip | passenger ships
+fast = fast | fixed / regular
+rute = rute | route
+unntatt = unnta | exempt
+avgiftsplikten = avgiftsplikt | the duty to pay the fee
+blant = blant | among (blant annet = among others)
+annet = annen | other (blant annet = among others)
+kystruten = Kystruten | the Coastal Route (ships along the coast)
+ferjer = ferje | ferries
+utlandet = utland | other countries (abroad)
+inntektene = inntekt | the revenue
+kun = kun | only
+brukes = bruke | be used
+reiselivsrelaterte = reiselivsrelatert | tourism-related
+fellesgoder = fellesgode | shared facilities (public goods)
+eksempel = eksempel | example (for eksempel = for example)
+toaletter = toalett | toilets
+tilrettelegging = tilrettelegging | upkeep / improvement
+stier = sti | paths
+avfallshåndtering = avfallshåndtering | waste handling
+først = først | first
+lage = lage | make
+plan = plan | plan
+innføre = innføre | introduce
+bruken = bruk | the use
+planen = plan | the plan
+godkjennes = godkjenne | be approved
+departementet = departement | the ministry
+tre = tre | step (tre i kraft = take effect)
+kraft = kraft | force (tre i kraft = take effect)
+skipets = skip | the ship's
+eier = eier | owner
+reder = reder | shipowner (operator)
+agent = agent | agent
+solidarisk = solidarisk | jointly (solidarisk ansvarlige = jointly liable)
+ansvarlige = ansvarlig | responsible (liable)
+betale = betale | pay

@@ -1,0 +1,159 @@
+id: 05-veitrafikk
+date: 2026-12-09
+source: SSB | Grønnere veitrafikk | https://www.ssb.no/natur-og-miljo/forurensning-og-klima/artikler/gronnere-veitrafikk | CC BY 4.0
+topic: Klima | Climate
+
+== A2
+title: Trafikken i Norge blir grønnere
+Biler på bensin og diesel slipper ut klimagasser.
+I 2010 var det cirka 2 000 elbiler i Norge.
+I 2025 var det over 945 000 elbiler.
+Bensin og diesel blir også blandet med biodrivstoff.
+Elbiler og biodrivstoff gir mindre klimagasser.
+SSB har regnet ut hvor mye dette hjelper.
+Tenk deg at alle bilene i 2025 bare gikk på bensin og diesel.
+Da ville trafikken sluppet ut 51 prosent mer klimagasser.
+Fram til 2020 hjalp biodrivstoffet mer enn elbilene.
+Fra 2021 hjalp elbilene mest.
+-- glosses
+trafikken = trafikk | the traffic
+blir = bli | becomes / is (blir blandet = is mixed)
+grønnere = grønn | greener
+biler = bil | cars
+på = på | on (går på bensin = runs on petrol)
+bensin = bensin | petrol
+diesel = diesel | diesel
+slipper = slippe | let (slipper ut = emit)
+ut = ut | out (slippe ut = emit, regne ut = calculate)
+klimagasser = klimagass | greenhouse gases
+det = det | there (det var = there were)
+elbiler = elbil | electric cars
+over = over | over / more than
+blandet = blande | mixed
+biodrivstoff = biodrivstoff | biofuel
+ssb = SSB | Statistics Norway
+regnet = regne | calculated (regnet ut = worked out)
+hvor = hvor | how (hvor mye = how much)
+hjelper = hjelpe | helps
+tenk = tenke | think! (tenk deg = imagine)
+deg = du | yourself (tenk deg = imagine)
+bilene = bil | the cars
+gikk = gå | ran (gikk på bensin = ran on petrol)
+sluppet = slippe | let (sluppet ut = emitted)
+fram = fram | forward (fram til = until)
+til = til | to (fram til = until)
+hjalp = hjelpe | helped
+biodrivstoffet = biodrivstoff | the biofuel
+elbilene = elbil | the electric cars
+
+== B1
+title: Grønnere trafikk på norske veier
+Uten elektriske kjøretøy og biodrivstoff ville klimagassutslippene fra veitrafikken vært 51 prosent høyere i 2025.
+Det viser beregninger fra Statistisk sentralbyrå (SSB).
+SSB har sammenlignet de faktiske utslippene med en tenkt situasjon der alle kjøretøy går på bensin og diesel uten biodrivstoff.
+I 2025 slapp veitrafikken ut 7,1 millioner tonn klimagasser.
+Med bare bensin og diesel ville tallet vært 10,7 millioner tonn.
+Da ville også de totale utslippene i Norge vært 8 prosent høyere.
+Antallet elektriske personbiler økte fra om lag 2 000 i 2010 til mer enn 945 000 i 2025.
+Fram til 2020 bidro biodrivstoff mer enn elbiler til å kutte utslippene.
+Fra 2021 var elektriske kjøretøy hovedårsaken til at utslippene fra veitrafikken ble lavere.
+-- glosses
+grønnere = grønn | greener
+trafikk = trafikk | traffic
+veier = vei | roads
+elektriske = elektrisk | electric
+kjøretøy = kjøretøy | vehicles
+biodrivstoff = biodrivstoff | biofuel
+klimagassutslippene = klimagassutslipp | the greenhouse gas emissions
+veitrafikken = veitrafikk | road traffic
+beregninger = beregning | calculations
+statistisk = statistisk | statistical (Statistisk sentralbyrå = Statistics Norway)
+sentralbyrå = sentralbyrå | central bureau (Statistisk sentralbyrå = Statistics Norway)
+ssb = SSB | Statistics Norway
+sammenlignet = sammenligne | compared
+de = de | the
+faktiske = faktisk | actual
+utslippene = utslipp | the emissions
+tenkt = tenke | imagined
+situasjon = situasjon | situation
+der = der | where (in which)
+går = gå | run (går på bensin = run on petrol)
+bensin = bensin | petrol
+diesel = diesel | diesel
+slapp = slippe | let (slapp ut = emitted)
+ut = ut | out (slippe ut = emit)
+tonn = tonn | tonnes
+klimagasser = klimagass | greenhouse gases
+tallet = tall | the figure
+totale = total | total
+antallet = antall | the number
+personbiler = personbil | passenger cars
+økte = øke | increased
+om = om | about (om lag = about)
+lag = lag | roughly (om lag = about)
+til = til | to (fram til = until)
+fram = fram | forward (fram til = until)
+bidro = bidra | contributed
+elbiler = elbil | electric cars
+kutte = kutte | cut
+hovedårsaken = hovedårsak | the main reason
+
+== B2
+title: Grønnere veitrafikk
+Klimatiltak i veitrafikken har bidratt til reduserte utslipp av klimagasser.
+Uten kjøretøy på strøm og biodrivstoff ville klimagassutslippene i veitrafikken vært 51 prosent høyere i 2025, viser beregninger fra SSB.
+I 2025 var klimagassutslippene i Norge på 44,0 millioner tonn CO2-ekvivalenter, hvorav 7,1 millioner tonn kom fra veitrafikk.
+SSB har sammenlignet de faktiske utslippene med et scenario der alle elektriske og hybride kjøretøy erstattes med bensin- og dieseldrevne kjøretøy, og alt biodrivstoff erstattes med fossilt drivstoff.
+Da ville utslippene fra veitrafikken vært 10,7 millioner tonn, og Norges samlede utslipp ville vært 8 prosent høyere.
+Fram til 2020 bidro innblandingen av biodrivstoff mer til reduksjonen av klimagassutslipp enn kjøring med elbiler.
+Fra 2021 var elektriske kjøretøy hovedårsaken til lavere utslipp fra veitrafikk.
+I perioden 2010 til 2025 økte antallet elektriske personbiler fra om lag 2 000 til mer enn 945 000.
+-- glosses
+grønnere = grønn | greener
+veitrafikk = veitrafikk | road traffic
+klimatiltak = klimatiltak | climate measures
+veitrafikken = veitrafikk | road traffic
+bidratt = bidra | contributed
+til = til | to (fram til = until)
+reduserte = redusert | reduced
+utslipp = utslipp | emissions
+klimagasser = klimagass | greenhouse gases
+kjøretøy = kjøretøy | vehicles
+på = på | on / at (på strøm = running on electricity)
+strøm = strøm | electricity
+biodrivstoff = biodrivstoff | biofuel
+klimagassutslippene = klimagassutslipp | the greenhouse gas emissions
+beregninger = beregning | calculations
+ssb = SSB | Statistics Norway
+tonn = tonn | tonnes
+co2-ekvivalenter = CO2-ekvivalent | CO2 equivalents
+hvorav = hvorav | of which
+sammenlignet = sammenligne | compared
+de = de | the
+faktiske = faktisk | actual
+utslippene = utslipp | the emissions
+scenario = scenario | scenario
+der = der | where (in which)
+elektriske = elektrisk | electric
+hybride = hybrid | hybrid
+erstattes = erstatte | are replaced
+bensin = bensin | petrol (bensin- og dieseldrevne = petrol- and diesel-powered)
+dieseldrevne = dieseldrevet | diesel-powered
+fossilt = fossil | fossil
+drivstoff = drivstoff | fuel
+norges = Norge | Norway's
+samlede = samlet | total
+fram = fram | forward (fram til = until)
+bidro = bidra | contributed
+innblandingen = innblanding | the blending (mixing in)
+reduksjonen = reduksjon | the reduction
+klimagassutslipp = klimagassutslipp | greenhouse gas emissions
+kjøring = kjøring | driving
+elbiler = elbil | electric cars
+hovedårsaken = hovedårsak | the main reason
+perioden = periode | the period
+økte = øke | increased
+antallet = antall | the number
+personbiler = personbil | passenger cars
+om = om | about (om lag = about)
+lag = lag | roughly (om lag = about)

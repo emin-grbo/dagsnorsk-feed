@@ -1,0 +1,170 @@
+id: 01-cuba
+date: 2026-12-05
+source: regjeringen.no | Utenriksdepartementet fjerner reiseadvarselen for Cuba | https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-fjerner-reiseadvarselen-for-cuba/id3196157/ | NLOD 2.0
+topic: Reise | Travel
+
+== A2
+title: Nå kan du reise til Cuba igjen
+Norge har en ny beskjed om Cuba.
+Før sa Norge: Ikke reis til Cuba.
+Nå sier Utenriksdepartementet at du kan reise dit igjen.
+Cuba har fortsatt store problemer.
+Landet har lite penger og lite strøm.
+Men nå er det lettere å kjøpe drivstoff.
+Det er også lettere å reise rundt i landet.
+Flyene går som før.
+Skal du reise?
+Last ned appen Reiseklar og skriv hvor du reiser.
+Da kan Norge sende deg informasjon hvis det skjer noe.
+-- glosses
+reise = reise | travel
+cuba = Cuba | Cuba
+beskjed = beskjed | message
+om = om | about
+før = før | before
+reis = reise | travel!
+utenriksdepartementet = utenriksdepartement | the Ministry of Foreign Affairs
+problemer = problem | problems
+lite = liten | little
+penger = penger | money
+strøm = strøm | electricity
+det = det | it
+lettere = lett | easier
+kjøpe = kjøpe | buy
+drivstoff = drivstoff | fuel
+flyene = fly | the planes
+går = gå | run / go
+som = som | as
+last = laste | load (last ned = download)
+ned = ned | down (last ned = download)
+appen = app | the app
+reiseklar = Reiseklar | Reiseklar (the travel app)
+skriv = skrive | write!
+hvor = hvor | where
+reiser = reise | travel / are travelling
+da = da | then
+sende = sende | send
+informasjon = informasjon | information
+skjer = skje | happens
+
+== B1
+title: Utenriksdepartementet fjerner reiseadvarselen for Cuba
+Utenriksdepartementet fjerner i dag reiseadvarselen for Cuba.
+Det betyr at norske myndigheter ikke lenger fraråder reiser til landet.
+Cuba er fortsatt i en alvorlig krise.
+Landet har store problemer med økonomien og med energi.
+Samtidig er det blitt lettere å få drivstoff, transport og andre viktige tjenester.
+Flyene til og fra Cuba går også som vanlig.
+Skal du reise til Cuba, bør du laste ned appen Reiseklar.
+Der kan du registrere reisen din.
+Da kan norske myndigheter gi deg informasjon hvis det skulle oppstå en krise der du er.
+-- glosses
+utenriksdepartementet = utenriksdepartement | the Ministry of Foreign Affairs
+fjerner = fjerne | removes
+i = i | in (i dag = today)
+dag = dag | day (i dag = today)
+reiseadvarselen = reiseadvarsel | the travel warning
+for = for | for
+cuba = Cuba | Cuba
+det = det | it
+betyr = bety | means
+myndigheter = myndighet | authorities
+lenger = lenger | (no) longer
+fraråder = fraråde | advise against
+reiser = reise | trips / travel
+alvorlig = alvorlig | serious
+krise = krise | crisis
+problemer = problem | problems
+økonomien = økonomi | the economy
+energi = energi | energy
+samtidig = samtidig | at the same time
+blitt = bli | become
+lettere = lett | easier
+drivstoff = drivstoff | fuel
+transport = transport | transport
+tjenester = tjeneste | services
+flyene = fly | the planes
+går = gå | run / go
+som = som | as
+vanlig = vanlig | usual
+reise = reise | travel
+laste = laste | load (laste ned = download)
+ned = ned | down (laste ned = download)
+appen = app | the app
+reiseklar = Reiseklar | Reiseklar (the travel app)
+der = der | there
+registrere = registrere | register
+reisen = reise | the trip
+din = din | your
+da = da | then
+gi = gi | give
+informasjon = informasjon | information
+skulle = skulle | should (if ... should)
+oppstå = oppstå | arise / happen
+
+== B2
+title: UD fjerner reiseadvarselen for Cuba
+Utenriksdepartementet (UD) fjerner i dag reiseadvarselen for Cuba.
+Cuba står fortsatt i en alvorlig økonomisk, energi- og humanitær krise.
+Samtidig har tilgangen til drivstoff, transport og nødvendige tjenester bedret seg.
+I tillegg er flyforbindelsene til og fra landet opprettholdt.
+På denne bakgrunn fjernes reiseadvarselen, og UD fraråder ikke lenger reiser til øya.
+Krisen er likevel ikke over, og hverdagen på øya er fortsatt vanskelig for mange.
+Departementet oppfordrer alle som skal reise, til å laste ned appen Reiseklar eller registrere reisen på reiseregistrering.no.
+Da kan norske myndigheter gi deg informasjon dersom det skulle oppstå en krise der du befinner deg.
+-- glosses
+ud = UD | the Foreign Ministry (short)
+utenriksdepartementet = utenriksdepartement | the Ministry of Foreign Affairs
+fjerner = fjerne | removes
+i = i | in (i dag = today, i tillegg = in addition)
+dag = dag | day (i dag = today)
+reiseadvarselen = reiseadvarsel | the travel warning
+for = for | for
+cuba = Cuba | Cuba
+står = stå | stands (står i = is in)
+alvorlig = alvorlig | serious
+økonomisk = økonomisk | economic
+energi = energi | energy
+humanitær = humanitær | humanitarian
+krise = krise | crisis
+samtidig = samtidig | at the same time
+tilgangen = tilgang | the access
+drivstoff = drivstoff | fuel
+transport = transport | transport
+nødvendige = nødvendig | necessary
+tjenester = tjeneste | services
+bedret = bedre | improved
+seg = seg | itself (bedret seg = improved)
+tillegg = tillegg | addition (i tillegg = in addition)
+flyforbindelsene = flyforbindelse | the flight connections
+opprettholdt = opprettholde | maintained
+på = på | on (på denne bakgrunn = on this basis)
+bakgrunn = bakgrunn | background / basis
+fjernes = fjerne | is removed
+fraråder = fraråde | advises against
+lenger = lenger | (no) longer
+reiser = reise | trips / travel
+øya = øy | the island
+krisen = krise | the crisis
+hverdagen = hverdag | everyday life
+vanskelig = vanskelig | difficult
+for = for | for
+departementet = departement | the ministry
+oppfordrer = oppfordre | encourages
+reise = reise | travel
+laste = laste | load (laste ned = download)
+ned = ned | down (laste ned = download)
+appen = app | the app
+reiseklar = Reiseklar | Reiseklar (the travel app)
+registrere = registrere | register
+reisen = reise | the trip
+reiseregistrering.no = reiseregistrering.no | the travel registration website
+da = da | then
+myndigheter = myndighet | authorities
+gi = gi | give
+informasjon = informasjon | information
+dersom = dersom | if
+skulle = skulle | should (if ... should)
+oppstå = oppstå | arise / happen
+befinner = befinne | are (located) (befinner deg = are)
+deg = deg | yourself

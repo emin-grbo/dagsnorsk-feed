@@ -1,0 +1,202 @@
+id: 03-aviser
+date: 2026-12-07
+source: regjeringen.no | Nye kontrakter: Posten og Helthjem skal levere aviser i distriktet | https://www.regjeringen.no/no/aktuelt/nye-kontrakter-posten-og-helthjem-skal-levere-aviser-i-distriktet/id3195818/ | NLOD 2.0
+topic: Medier | Media
+
+== A2
+title: Hvem skal levere avisene?
+Noen steder i Norge er det ingen firmaer som leverer aviser.
+Nå har regjeringen laget nye avtaler med to firmaer.
+Firmaene skal levere aviser der.
+Posten skal fortsatt levere aviser i nord.
+Helthjem skal levere aviser i sør.
+Avtalene starter 1. juli 2027 og varer til 30. juni 2028.
+Etterpå kan regjeringen gjøre avtalene opptil tre år lengre.
+Samferdselsminister Kamzy Gunaratnam sier at lokalaviser er viktige for demokratiet.
+De fleste lokalaviser kommer ut tirsdager, torsdager og fredager.
+Derfor skal avisene komme på disse dagene.
+-- glosses
+levere = levere | deliver
+avisene = avis | the newspapers
+steder = sted | places
+det = det | there (er det = there are)
+firmaer = firma | companies
+leverer = levere | deliver
+aviser = avis | newspapers
+laget = lage | made
+avtaler = avtale | agreements
+firmaene = firma | the companies
+posten = Posten | Posten (the Norwegian postal service)
+nord = nord | north (i nord = in the north)
+helthjem = Helthjem | Helthjem (a delivery company)
+sør = sør | south (i sør = in the south)
+avtalene = avtale | the agreements
+starter = starte | start
+varer = vare | last (varer til = run until)
+til = til | until
+etterpå = etterpå | afterwards
+gjøre = gjøre | make
+opptil = opptil | up to
+lengre = lang | longer
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy (first name)
+gunaratnam = Gunaratnam | Gunaratnam (surname)
+lokalaviser = lokalavis | local newspapers
+demokratiet = demokrati | democracy
+de = de | the (de fleste = most)
+fleste = mange | most (de fleste = most)
+kommer = komme | come (kommer ut = are published)
+ut = ut | out (kommer ut = are published)
+tirsdager = tirsdag | Tuesdays
+torsdager = torsdag | Thursdays
+fredager = fredag | Fridays
+dagene = dag | the days
+
+== B1
+title: Posten og Helthjem skal levere aviser i distriktet
+Posten og Aktiv Norgesdistribusjon har fått nye kontrakter for levering av aviser.
+Aktiv Norgesdistribusjon er en del av Helthjem.
+Kontraktene gjelder områder som ikke har kommersiell avisdistribusjon.
+Posten skal fortsette å levere aviser i nord, i hovedsak nord for Trondheim.
+Aktiv Norgesdistribusjon skal levere i sør, i hovedsak sør for Trondheim.
+Kontraktene starter 1. juli 2027 og varer til 30. juni 2028.
+Det er mulig å forlenge dem med inntil tre år.
+Samferdselsminister Kamzy Gunaratnam sier at lokalavisene har en viktig rolle i demokratiet.
+Ifølge ministeren kommer de fleste lokalavisene ut tirsdager, torsdager og fredager.
+Derfor har regjeringen valgt disse dagene i de nye kontraktene.
+Regjeringen skal snart også lyse ut konkurranser om levering av aviser på lørdager.
+-- glosses
+posten = Posten | Posten (the Norwegian postal service)
+helthjem = Helthjem | Helthjem (a delivery company)
+levere = levere | deliver
+aviser = avis | newspapers
+i = i | in (i hovedsak = mainly)
+distriktet = distrikt | the rural areas
+aktiv = Aktiv | Aktiv (part of a company name)
+norgesdistribusjon = Norgesdistribusjon | Norgesdistribusjon (part of a company name)
+fått = få | got
+kontrakter = kontrakt | contracts
+for = for | for (nord for = north of)
+levering = levering | delivery
+del = del | part (en del av = part of)
+kontraktene = kontrakt | the contracts
+gjelder = gjelde | cover / apply to
+områder = område | areas
+kommersiell = kommersiell | commercial
+avisdistribusjon = avisdistribusjon | newspaper delivery
+fortsette = fortsette | continue
+nord = nord | north (i nord = in the north)
+hovedsak = hovedsak | main thing (i hovedsak = mainly)
+trondheim = Trondheim | Trondheim (city)
+sør = sør | south (i sør = in the south)
+starter = starte | start
+varer = vare | last (varer til = run until)
+til = til | until
+forlenge = forlenge | extend
+med = med | by (forlenge med = extend by)
+inntil = inntil | up to
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy (first name)
+gunaratnam = Gunaratnam | Gunaratnam (surname)
+lokalavisene = lokalavis | the local newspapers
+rolle = rolle | role
+demokratiet = demokrati | democracy
+ifølge = ifølge | according to
+ministeren = minister | the minister
+kommer = komme | come (kommer ut = are published)
+de = de | the (de fleste = most)
+fleste = mange | most (de fleste = most)
+ut = ut | out (kommer ut = are published, lyse ut = advertise)
+tirsdager = tirsdag | Tuesdays
+torsdager = torsdag | Thursdays
+fredager = fredag | Fridays
+valgt = velge | chosen
+dagene = dag | the days
+lyse = lyse | announce (lyse ut = advertise)
+konkurranser = konkurranse | competitions (tenders)
+om = om | for (konkurranse om = competition for)
+lørdager = lørdag | Saturdays
+
+== B2
+title: Posten og Helthjem får nye aviskontrakter
+Posten Bring AS og Aktiv Norgesdistribusjon AS får de nye kontraktene for levering av aviser til områder uten kommersiell avisdistribusjon.
+Aktiv Norgesdistribusjon er en del av Helthjem-systemet.
+Kontraktene tildeles etter konkurranse, starter 1. juli 2027 og varer frem til 30. juni 2028.
+Det er mulig å forlenge dem med inntil tre enkeltår.
+Posten skal fortsette å levere aviser på ukedager i leveringsområde nord, som i hovedsak omfatter områder nord for Trondheim.
+Aktiv Norgesdistribusjon skal levere i leveringsområde sør, i hovedsak sør for Trondheim.
+– Lokalavisene og redaktørstyrte medier har en viktig rolle i både demokratiet og landet vårt, sier samferdselsminister Kamzy Gunaratnam.
+Ifølge statsråden kommer de aller fleste lokalavisene ut tirsdager, torsdager og fredager.
+Derfor har regjeringen valgt disse dagene også i de nye kontraktene.
+Kontraktene kan tidligst inngås ti dager etter at tildelingen er kunngjort.
+Regjeringen skal i nær framtid også lyse ut konkurranser om nye kontrakter for lørdagsdistribusjon av aviser.
+-- glosses
+posten = Posten | Posten (the Norwegian postal service)
+helthjem = Helthjem | Helthjem (a delivery company)
+får = få | get
+aviskontrakter = aviskontrakt | newspaper contracts
+bring = Bring | Bring (Posten's delivery brand)
+as = AS | Ltd. (limited company)
+aktiv = Aktiv | Aktiv (part of a company name)
+norgesdistribusjon = Norgesdistribusjon | Norgesdistribusjon (part of a company name)
+de = de | the (de aller fleste = the vast majority)
+kontraktene = kontrakt | the contracts
+for = for | for (nord for = north of)
+levering = levering | delivery
+aviser = avis | newspapers
+til = til | to (frem til = until)
+områder = område | areas
+kommersiell = kommersiell | commercial
+avisdistribusjon = avisdistribusjon | newspaper delivery
+del = del | part (en del av = part of)
+helthjem-systemet = Helthjem-system | the Helthjem network
+tildeles = tildele | are awarded
+konkurranse = konkurranse | competition (tender)
+starter = starte | start
+varer = vare | last (varer frem til = run until)
+frem = frem | forward (frem til = until)
+forlenge = forlenge | extend
+med = med | by (forlenge med = extend by)
+inntil = inntil | up to
+enkeltår = enkeltår | single years
+fortsette = fortsette | continue
+levere = levere | deliver
+ukedager = ukedag | weekdays
+i = i | in (i hovedsak = mainly, i nær framtid = soon)
+leveringsområde = leveringsområde | delivery area
+nord = nord | north (nord for = north of)
+omfatter = omfatte | covers
+hovedsak = hovedsak | main thing (i hovedsak = mainly)
+trondheim = Trondheim | Trondheim (city)
+sør = sør | south (sør for = south of)
+lokalavisene = lokalavis | the local newspapers
+redaktørstyrte = redaktørstyrt | editor-run
+medier = medium | media
+rolle = rolle | role
+både = både | both (både ... og = both ... and)
+demokratiet = demokrati | democracy
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy (first name)
+gunaratnam = Gunaratnam | Gunaratnam (surname)
+ifølge = ifølge | according to
+statsråden = statsråd | the minister (cabinet member)
+kommer = komme | come (kommer ut = are published)
+aller = aller | of all (de aller fleste = the vast majority)
+fleste = mange | most (de aller fleste = the vast majority)
+ut = ut | out (kommer ut = are published, lyse ut = advertise)
+tirsdager = tirsdag | Tuesdays
+torsdager = torsdag | Thursdays
+fredager = fredag | Fridays
+valgt = velge | chosen
+dagene = dag | the days
+tidligst = tidlig | at the earliest
+inngås = inngå | be signed
+tildelingen = tildeling | the award
+kunngjort = kunngjøre | announced
+nær = nær | near (i nær framtid = soon)
+framtid = framtid | future (i nær framtid = soon)
+lyse = lyse | announce (lyse ut = advertise)
+konkurranser = konkurranse | competitions (tenders)
+om = om | for (konkurranse om = competition for)
+kontrakter = kontrakt | contracts
+lørdagsdistribusjon = lørdagsdistribusjon | Saturday delivery
