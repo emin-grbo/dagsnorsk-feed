@@ -1,0 +1,194 @@
+id: 2026-12-18-noreg-med-lagast
+date: 2026-12-18
+source: regjeringen.no | Noreg med lågast antibiotikaforbruk til dyr i Europa | https://www.regjeringen.no/no/aktuelt/noreg-med-lagast-antibiotikaforbruk-til-dyr-i-europa/id3196480/ | NLOD 2.0
+topic: Dyrehelse | Animal health
+
+== A2
+title: Norske dyr får lite medisin
+Dyr kan bli syke av bakterier.
+Da får de medisin.
+I 2025 brukte Norge minst slik medisin per dyr i Europa.
+Det gjelder dyr som blir mat.
+Det viser en ny rapport.
+Norge har mye oppdrettsfisk, og fisken får svært lite medisin.
+Dyrene i Norge er friske, og veterinærene gir lite medisin.
+I Europa brukte landene i snitt mer medisin i 2025 enn i 2023.
+Men i Norge gikk bruken ned.
+For kjæledyr brukte sju land mindre enn Norge.
+-- glosses
+dyr = dyr | animals
+medisin = medisin | medicine
+syke = syk | sick
+av = av | from (syk av = sick from)
+bakterier = bakterie | bacteria
+i = i | in (i snitt = on average)
+brukte = bruke | used
+minst = liten | the least
+slik = slik | such / this kind of
+per = per | per
+europa = Europa | Europe
+gjelder = gjelde | applies to (det gjelder = it is about)
+mat = mat | food
+rapport = rapport | report
+oppdrettsfisk = oppdrettsfisk | farmed fish
+fisken = fisk | the fish
+dyrene = dyr | the animals
+friske = frisk | healthy
+veterinærene = veterinær | the vets
+landene = land | the countries
+snitt = snitt | average (i snitt = on average)
+gikk = gå | went (gikk ned = went down)
+bruken = bruk | the use
+kjæledyr = kjæledyr | pets
+land = land | country / countries
+
+== B1
+title: Norge brukte minst antibiotika til matdyr i Europa
+Norge brukte minst antibiotika til matproduserende dyr i Europa i 2025, sett i forhold til mengden dyr.
+Når det gjelder kjæledyr, hadde sju europeiske land lavere forbruk enn Norge.
+Det viser en ny rapport fra legemiddelbyrået EMA.
+Alle EU-land, Norge og Island har sendt inn tall til rapporten.
+Det lave forbruket kommer blant annet av at dyrene er friske og trenger mindre antibiotika.
+Veterinærene er også forsiktige når de gir antibiotika.
+I tillegg samarbeider myndighetene for dyrehelse og folkehelse svært godt.
+I Europa har forbruket i snitt økt siden 2023, mens det har gått ned i Norge.
+Målt i vekt er mesteparten av dyrene i Norge oppdrettsfisk.
+Fisken får svært lite antibiotika.
+-- glosses
+brukte = bruke | used
+minst = liten | the least
+antibiotika = antibiotika | antibiotics
+til = til | for / to (i forhold til = relative to)
+matdyr = matdyr | food-producing animals
+i = i | in (i forhold til = relative to, i tillegg = in addition, i snitt = on average)
+europa = Europa | Europe
+matproduserende = matproduserende | food-producing
+dyr = dyr | animals
+sett = se | seen (sett i forhold til = relative to)
+forhold = forhold | relation (i forhold til = relative to)
+mengden = mengde | the amount
+gjelder = gjelde | concerns (når det gjelder = when it comes to)
+kjæledyr = kjæledyr | pets
+europeiske = europeisk | European
+land = land | countries
+forbruk = forbruk | consumption / use
+rapport = rapport | report
+legemiddelbyrået = legemiddelbyrå | the medicines agency
+ema = EMA | EMA (European Medicines Agency)
+eu-land = EU-land | EU countries
+island = Island | Iceland
+sendt = sende | sent (sendt inn = submitted)
+inn = inn | in (sendt inn = submitted)
+tall = tall | figures / numbers
+rapporten = rapport | the report
+lave = lav | low
+forbruket = forbruk | the consumption
+kommer = komme | comes (kommer av = is due to)
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+av = av | of (kommer av = is due to)
+dyrene = dyr | the animals
+friske = frisk | healthy
+trenger = trenge | need
+veterinærene = veterinær | the vets
+forsiktige = forsiktig | careful
+tillegg = tillegg | addition (i tillegg = in addition)
+samarbeider = samarbeide | cooperate
+myndighetene = myndighet | the authorities
+dyrehelse = dyrehelse | animal health
+folkehelse = folkehelse | public health
+snitt = snitt | average (i snitt = on average)
+økt = øke | increased
+siden = siden | since
+gått = gå | gone (gått ned = gone down)
+målt = måle | measured
+vekt = vekt | weight
+mesteparten = mesteparten | most (of)
+oppdrettsfisk = oppdrettsfisk | farmed fish
+fisken = fisk | the fish
+
+== B2
+title: Norge med lavest antibiotikaforbruk til dyr i Europa
+Norge hadde lavest forbruk av antibiotika til matproduserende dyr i Europa i 2025, sett i forhold til mengden dyr.
+Når det gjelder kjæledyr, hadde sju europeiske land lavere forbruk enn Norge.
+Tallene står i en ny rapport fra legemiddelbyrået EMA.
+Alle EU-land, i tillegg til Norge og Island, har levert data til rapporten.
+Veterinærinstituttet rapporterer dataene for Norge på vegne av Mattilsynet og Direktoratet for medisinske produkter.
+Den gunstige situasjonen skyldes blant annet god dyrehelse, som fører til mindre behov for antibiotika, og en restriktiv praksis hos veterinærene.
+I tillegg har Norge en ansvarlig og kompetent husdyrnæring og et svært godt samarbeid mellom myndighetene for dyrehelse og folkehelse.
+Lavt forbruk bidrar også til å opprettholde Norges mål om å sikre restriktiv og forsvarlig bruk.
+Gjennomsnittsforbruket i Europa har økt siden 2023, mens forbruket i Norge har gått ned i samme periode.
+Brorparten av den norske dyrebiomassen er oppdrettsfisk, der forbruket av antibiotika er svært lavt.
+-- glosses
+lavest = lav | lowest
+antibiotikaforbruk = antibiotikaforbruk | antibiotic use
+til = til | for / to (i forhold til = relative to, i tillegg til = in addition to, bidrar til = contributes to, fører til = leads to)
+dyr = dyr | animals
+i = i | in (i forhold til = relative to, i tillegg = in addition)
+europa = Europa | Europe
+forbruk = forbruk | consumption / use
+antibiotika = antibiotika | antibiotics
+matproduserende = matproduserende | food-producing
+sett = se | seen (sett i forhold til = relative to)
+forhold = forhold | relation (i forhold til = relative to)
+mengden = mengde | the amount
+gjelder = gjelde | concerns (når det gjelder = when it comes to)
+kjæledyr = kjæledyr | pets
+europeiske = europeisk | European
+land = land | countries
+tallene = tall | the figures
+rapport = rapport | report
+legemiddelbyrået = legemiddelbyrå | the medicines agency
+ema = EMA | EMA (European Medicines Agency)
+eu-land = EU-land | EU countries
+tillegg = tillegg | addition (i tillegg = in addition)
+island = Island | Iceland
+levert = levere | delivered / submitted
+data = data | data
+rapporten = rapport | the report
+veterinærinstituttet = Veterinærinstituttet | the Norwegian Veterinary Institute
+rapporterer = rapportere | reports
+dataene = data | the data
+på = på | on (på vegne av = on behalf of)
+vegne = vegne | behalf (på vegne av = on behalf of)
+mattilsynet = Mattilsynet | the Norwegian Food Safety Authority
+direktoratet = direktorat | the Directorate
+medisinske = medisinsk | medical
+produkter = produkt | products
+gunstige = gunstig | favourable
+situasjonen = situasjon | the situation
+skyldes = skyldes | is due to
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+dyrehelse = dyrehelse | animal health
+fører = føre | leads (fører til = leads to)
+behov = behov | need
+restriktiv = restriktiv | restrictive
+praksis = praksis | practice
+hos = hos | among / at
+veterinærene = veterinær | the vets
+ansvarlig = ansvarlig | responsible
+kompetent = kompetent | competent
+husdyrnæring = husdyrnæring | livestock industry
+samarbeid = samarbeid | cooperation
+myndighetene = myndighet | the authorities
+folkehelse = folkehelse | public health
+lavt = lav | low
+bidrar = bidra | contributes (bidrar til = contributes to)
+opprettholde = opprettholde | maintain
+norges = Norge | Norway's
+mål = mål | goal
+om = om | of (mål om = goal of)
+sikre = sikre | ensure
+forsvarlig = forsvarlig | sound / responsible
+bruk = bruk | use
+gjennomsnittsforbruket = gjennomsnittsforbruk | the average consumption
+økt = øke | increased
+siden = siden | since
+forbruket = forbruk | the consumption
+gått = gå | gone (gått ned = gone down)
+periode = periode | period
+brorparten = brorpart | the bulk / most
+dyrebiomassen = dyrebiomasse | the animal biomass
+oppdrettsfisk = oppdrettsfisk | farmed fish
+der = der | where

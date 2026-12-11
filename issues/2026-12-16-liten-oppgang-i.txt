@@ -1,0 +1,173 @@
+id: 2026-12-16-liten-oppgang-i
+date: 2026-12-16
+source: SSB | Liten oppgang i villreinjakta | https://www.ssb.no/jord-skog-jakt-og-fiskeri/jakt/statistikk/villreinjakt/artikler/liten-oppgang-i-villreinjakta | CC BY 4.0
+topic: Jakt | Hunting
+
+== A2
+title: Litt flere villrein ble skutt
+Villrein er ville dyr som bor på fjellet.
+I 2026 skjøt jegerne 4 000 villrein.
+Det var 160 flere enn året før.
+Men tallet er fortsatt lavt.
+For over 20 år siden skjøt jegerne mer enn dobbelt så mange.
+Noen villrein har hatt en farlig sykdom.
+Eldre hanner har oftere sykdommen.
+Derfor prøver jegerne å skyte mange av dem.
+De siste ville fjellreinene i Europa bor i Norge.
+Derfor må Norge ta godt vare på dem.
+-- glosses
+litt = litt | a little / slightly
+villrein = villrein | wild reindeer
+skutt = skyte | shot
+ville = vill | wild
+dyr = dyr | animals
+fjellet = fjell | the mountains
+skjøt = skyte | shot
+jegerne = jeger | the hunters
+tallet = tall | the number
+lavt = lav | low
+for = for | ago (for ... siden = ago)
+over = over | more than
+siden = siden | ago (for ... siden = ago)
+dobbelt = dobbelt | double / twice
+så = så | as (dobbelt så mange = twice as many)
+farlig = farlig | dangerous
+sykdom = sykdom | disease
+eldre = gammel | older
+hanner = hann | males
+oftere = ofte | more often
+sykdommen = sykdom | the disease
+prøver = prøve | try
+skyte = skyte | shoot
+de = de | the (de siste = the last)
+siste = sist | last
+fjellreinene = fjellrein | the mountain reindeer
+europa = Europa | Europe
+norge = Norge | Norway
+vare = vare | care (ta vare på = take care of)
+på = på | on (ta vare på = take care of)
+
+== B1
+title: Jegerne skjøt flere villrein i 2026
+Jegerne skjøt 4 000 villrein i Norge i 2026.
+Det er 160 flere dyr enn året før.
+Tallet har nå økt to år på rad, men det er fortsatt lavt sammenlignet med tidligere.
+I perioden fra 1996 til 1999 skjøt jegerne i gjennomsnitt 9 330 villrein hvert år.
+Hardangervidda er landets største villreinområde.
+Der skjøt jegerne 670 dyr, og 300 av dem var eldre bukker.
+Målet er å skyte så mange eldre bukker som mulig.
+Skrantesjuke er en smittsom og dødelig sykdom, og den finnes oftere hos eldre bukker enn hos simler.
+De siste ville fjellreinene i Europa lever i Norge, og derfor har landet et internasjonalt ansvar for dem.
+-- glosses
+jegerne = jeger | the hunters
+skjøt = skyte | shot
+villrein = villrein | wild reindeer
+i = i | in (i gjennomsnitt = on average)
+norge = Norge | Norway
+dyr = dyr | animals
+tallet = tall | the number
+økt = øke | increased
+på = på | on (på rad = in a row)
+rad = rad | row (på rad = in a row)
+lavt = lav | low
+sammenlignet = sammenligne | compared
+perioden = periode | the period
+gjennomsnitt = gjennomsnitt | average (i gjennomsnitt = on average)
+hardangervidda = Hardangervidda | Hardangervidda
+landets = land | the country's
+største = stor | biggest
+villreinområde = villreinområde | wild reindeer area
+eldre = gammel | older
+bukker = bukk | bucks (male reindeer)
+målet = mål | the goal
+skyte = skyte | shoot
+så = så | as (så mange som mulig = as many as possible)
+som = som | as (så mange som mulig = as many as possible)
+skrantesjuke = skrantesjuke | chronic wasting disease (CWD)
+smittsom = smittsom | contagious
+dødelig = dødelig | deadly
+sykdom = sykdom | disease
+finnes = finnes | is found
+oftere = ofte | more often
+hos = hos | in / among
+simler = simle | female reindeer
+de = de | the (de siste = the last)
+siste = sist | last
+ville = vill | wild
+fjellreinene = fjellrein | the mountain reindeer
+europa = Europa | Europe
+lever = leve | live
+internasjonalt = internasjonal | international
+ansvar = ansvar | responsibility
+
+== B2
+title: Liten oppgang i villreinjakten
+Under jakten i 2026 ble det skutt 4 000 villrein, 160 flere dyr enn året før.
+Fellingstallene øker dermed for andre år på rad, men tallene er fortsatt lave sammenlignet med tidligere.
+I perioden fra 1996 til 1999 ble det i gjennomsnitt skutt 9 330 villrein hvert år.
+Hardangervidda er landets største villreinområde, og der ble det felt 670 dyr, 160 flere enn i 2025.
+Av disse var 300 eldre bukker.
+Målet de siste årene har vært å ta ut flest mulig eldre bukker for å redusere sjansen for å overføre smitte av skrantesjuke.
+Skrantesjuke er en smittsom og dødelig sykdom som ble påvist i en sone av Nordfjella i 2016, og som også er påvist to ganger på Hardangervidda.
+Statistisk sett er sjansen for å finne smitte tre ganger større hos eldre bukker enn hos simler.
+De siste bestandene av vill fjellrein i Europa lever i Norge, som derfor har et internasjonalt ansvar for villreinen.
+-- glosses
+oppgang = oppgang | rise / increase
+i = i | in (i gjennomsnitt = on average)
+villreinjakten = villreinjakt | the wild reindeer hunt
+under = under | during
+jakten = jakt | the hunt
+det = det | there (ble det skutt = were shot)
+skutt = skyte | shot
+villrein = villrein | wild reindeer
+dyr = dyr | animals
+fellingstallene = fellingstall | the culling figures
+øker = øke | are increasing
+dermed = dermed | thus
+for = for | for / of (for å = in order to)
+på = på | on (på rad = in a row)
+rad = rad | row (på rad = in a row)
+tallene = tall | the figures
+lave = lav | low
+sammenlignet = sammenligne | compared
+perioden = periode | the period
+gjennomsnitt = gjennomsnitt | average (i gjennomsnitt = on average)
+hardangervidda = Hardangervidda | Hardangervidda
+landets = land | the country's
+største = stor | largest
+villreinområde = villreinområde | wild reindeer area
+felt = felle | shot / culled
+eldre = gammel | older
+bukker = bukk | bucks (male reindeer)
+målet = mål | the goal
+de = de | the (de siste = the last)
+siste = sist | last
+ta = ta | take (ta ut = cull / remove)
+ut = ut | out (ta ut = cull / remove)
+flest = mange | most (flest mulig = as many as possible)
+redusere = redusere | reduce
+sjansen = sjanse | the chance
+overføre = overføre | transmit
+smitte = smitte | infection
+skrantesjuke = skrantesjuke | chronic wasting disease (CWD)
+smittsom = smittsom | contagious
+dødelig = dødelig | deadly
+sykdom = sykdom | disease
+påvist = påvise | detected (er påvist = has been detected)
+sone = sone | zone
+nordfjella = Nordfjella | Nordfjella
+ganger = gang | times
+statistisk = statistisk | statistically
+sett = se | seen (statistisk sett = statistically)
+finne = finne | find
+hos = hos | in / among
+simler = simle | female reindeer
+bestandene = bestand | the populations
+vill = vill | wild
+fjellrein = fjellrein | mountain reindeer
+europa = Europa | Europe
+lever = leve | live
+norge = Norge | Norway
+internasjonalt = internasjonal | international
+ansvar = ansvar | responsibility
+villreinen = villrein | the wild reindeer

@@ -1,0 +1,159 @@
+id: 2026-12-17-energiprisene-dempet-prisveksten
+date: 2026-12-17
+source: SSB | Energiprisene dempet prisveksten i november | https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/energiprisene-dempet-prisveksten-i-november | CC BY 4.0
+topic: Økonomi | Economy
+
+== A2
+title: Prisene steg saktere i november
+Prisene i Norge var høyere i november enn ett år før.
+Men prisene steg ikke like fort som før.
+Det viser nye tall fra SSB.
+Fra oktober til november ble strøm litt dyrere.
+I fjor ble strøm mye dyrere i de samme månedene.
+Drivstoff ble billigere i november.
+Billigere drivstoff hjalp også.
+Men mat ble dyrere.
+Bær og lammekjøtt ble mye dyrere.
+Kaffe ble også dyrere.
+-- glosses
+prisene = pris | the prices
+steg = stige | rose
+saktere = sakte | more slowly
+i = i | in (i fjor = last year)
+like = like | as (like fort = as fast)
+fort = fort | fast
+som = som | as
+tall = tall | figures / numbers
+ssb = SSB | Statistics Norway
+strøm = strøm | electricity
+litt = litt | a little
+dyrere = dyr | more expensive
+fjor = fjor | (i fjor = last year)
+de = de | the
+månedene = måned | the months
+drivstoff = drivstoff | fuel
+billigere = billig | cheaper
+hjalp = hjelpe | helped
+mat = mat | food
+bær = bær | berries
+lammekjøtt = lammekjøtt | lamb meat
+kaffe = kaffe | coffee
+
+== B1
+title: Strømprisene dempet prisveksten i november
+Prisene i Norge var 3,3 prosent høyere i november enn ett år før.
+Det viser tall fra SSB.
+I oktober var prisveksten 3,6 prosent.
+Prisene steg altså fortsatt, men saktere enn før.
+Hovedårsaken er at strømprisene steg mindre enn i fjor.
+Fra oktober til november steg de med 3,5 prosent.
+På samme tid i fjor steg de med 10,9 prosent.
+Espen Kristiansen i SSB sier at en årsak er at flere husholdninger enn i fjor har avtale om Norgespris.
+Lavere drivstoffpriser trakk også prisveksten ned.
+Men drivstoff var fortsatt 19,1 prosent dyrere enn ett år før.
+Mat og drikke trakk derimot prisveksten opp.
+Matvarer og alkoholfrie drikkevarer ble 0,7 prosent dyrere fra oktober til november.
+-- glosses
+strømprisene = strømpris | the electricity prices
+dempet = dempe | dampened / slowed
+prisveksten = prisvekst | the price growth
+prisene = pris | the prices
+i = i | in / at (i fjor = last year)
+tall = tall | figures / numbers
+ssb = SSB | Statistics Norway
+altså = altså | so / in other words
+saktere = sakte | more slowly
+hovedårsaken = hovedårsak | the main reason
+steg = stige | rose
+fjor = fjor | (i fjor = last year)
+med = med | by
+espen = Espen | Espen
+kristiansen = Kristiansen | Kristiansen
+en = en | one
+årsak = årsak | reason
+husholdninger = husholdning | households
+avtale = avtale | agreement / deal
+om = om | on / for
+norgespris = Norgespris | Norgespris (fixed power price)
+drivstoffpriser = drivstoffpris | fuel prices
+trakk = trekke | pulled
+drivstoff = drivstoff | fuel
+dyrere = dyr | more expensive
+mat = mat | food
+drikke = drikke | drink
+derimot = derimot | on the other hand
+matvarer = matvare | food products
+alkoholfrie = alkoholfri | non-alcoholic
+drikkevarer = drikkevare | beverages
+
+== B2
+title: Energiprisene dempet prisveksten i november
+Konsumprisindeksen (KPI) var 3,3 prosent høyere i november enn i samme måned i fjor, viser tall fra Statistisk sentralbyrå (SSB).
+Tolvmånedersveksten falt dermed fra 3,6 prosent i oktober.
+Lavere prisvekst på strøm og drivstoff var hovedårsaken.
+Prisene på elektrisitet inkludert nettleie steg 3,5 prosent fra oktober til november, mens de steg 10,9 prosent på samme tid i fjor.
+Ifølge seksjonssjef Espen Kristiansen i SSB er en av årsakene at flere husholdninger har inngått avtale om Norgespris i år enn i fjor.
+Prisene på drivstoff og smøremidler falt 5,7 prosent fra oktober til november, men lå fortsatt 19,1 prosent over nivået for ett år siden.
+Det betyr ikke at prisene generelt har gått ned, men at de vokser saktere enn før.
+Den underliggende prisveksten, målt ved KPI-JAE, steg derimot med 0,3 prosentpoeng til 3,0 prosent.
+Det var særlig mat og drikke som trakk opp.
+Prisene på matvarer og alkoholfrie drikkevarer steg 0,7 prosent fra oktober til november.
+-- glosses
+energiprisene = energipris | the energy prices
+dempet = dempe | dampened / slowed
+prisveksten = prisvekst | the price growth
+konsumprisindeksen = konsumprisindeks | the consumer price index
+kpi = KPI | CPI
+i = i | in / at (i fjor = last year, i år = this year)
+fjor = fjor | (i fjor = last year)
+tall = tall | figures / numbers
+statistisk = statistisk | statistical
+sentralbyrå = sentralbyrå | central bureau (Statistics Norway)
+ssb = SSB | Statistics Norway
+tolvmånedersveksten = tolvmånedersvekst | the twelve-month growth
+falt = falle | fell
+dermed = dermed | thus / so
+prisvekst = prisvekst | price growth
+på = på | on / of / at
+strøm = strøm | electricity
+drivstoff = drivstoff | fuel
+hovedårsaken = hovedårsak | the main reason
+prisene = pris | the prices
+elektrisitet = elektrisitet | electricity
+inkludert = inkludere | including
+nettleie = nettleie | grid fee
+steg = stige | rose
+ifølge = ifølge | according to
+seksjonssjef = seksjonssjef | head of section
+espen = Espen | Espen
+kristiansen = Kristiansen | Kristiansen
+en = en | one
+årsakene = årsak | the reasons
+husholdninger = husholdning | households
+inngått = inngå | entered into
+avtale = avtale | agreement / deal
+om = om | on / for
+norgespris = Norgespris | Norgespris (fixed power price)
+smøremidler = smøremiddel | lubricants
+lå = ligge | lay / was
+nivået = nivå | the level
+for = for | (for ... siden = ago)
+siden = siden | (for ... siden = ago)
+betyr = bety | means
+generelt = generell | in general
+gått = gå | gone
+vokser = vokse | grow
+saktere = sakte | more slowly
+underliggende = underliggende | underlying
+målt = måle | measured
+kpi-jae = KPI-JAE | core CPI index
+derimot = derimot | on the other hand
+med = med | by
+prosentpoeng = prosentpoeng | percentage points
+særlig = særlig | especially
+mat = mat | food
+drikke = drikke | drink
+trakk = trekke | pulled (trakk opp = pushed up)
+matvarer = matvare | food products
+alkoholfrie = alkoholfri | non-alcoholic
+drikkevarer = drikkevare | beverages
