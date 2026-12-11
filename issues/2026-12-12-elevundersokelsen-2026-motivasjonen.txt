@@ -1,0 +1,189 @@
+id: 2026-12-12-elevundersokelsen-2026-motivasjonen
+date: 2026-12-12
+source: regjeringen.no | Motivasjonen går opp og mobbetallene fortsetter å gå ned | https://www.regjeringen.no/no/aktuelt/elevundersokelsen-2026-motivasjonen-gar-opp-og-mobbetallene-fortsetter-a-ga-ned/id3196535/ | NLOD 2.0
+topic: Skole | School
+
+== A2
+title: Færre elever blir mobbet på skolen
+Hvert år svarer elever i Norge på spørsmål om skolen.
+Nå har svarene for 2026 kommet.
+Færre elever blir mobbet enn før.
+Flere elever vil lære og liker skolearbeidet.
+De fleste elever har det bra på skolen.
+Mobilen er tatt ut av skolen.
+Lærere forteller om mer ro i timene.
+Lærerne sier også at elevene snakker og leker sammen i friminuttene.
+Kunnskapsministeren er glad for svarene.
+Men ministeren sier at mange elever fortsatt har det vanskelig.
+-- glosses
+elever = elev | pupils
+blir = bli | are (blir mobbet = are bullied)
+mobbet = mobbe | bullied
+skolen = skole | the school
+svarer = svare | answer
+på = på | at / to (svare på = answer)
+spørsmål = spørsmål | questions
+om = om | about
+svarene = svar | the answers
+for = for | for / about (glad for = happy about)
+kommet = komme | come / arrived
+lære = lære | learn
+liker = like | like
+skolearbeidet = skolearbeid | the schoolwork
+de = de | the (de fleste = most)
+fleste = flest | most (de fleste = most)
+det = det | it (ha det bra = be doing well)
+bra = bra | well (ha det bra = be doing well)
+mobilen = mobil | the mobile phone
+tatt = ta | taken (tatt ut = removed)
+lærere = lærer | teachers
+forteller = fortelle | tell
+ro = ro | calm / quiet
+timene = time | the lessons
+lærerne = lærer | the teachers
+elevene = elev | the pupils
+snakker = snakke | talk
+leker = leke | play
+friminuttene = friminutt | the breaks
+kunnskapsministeren = kunnskapsminister | the Minister of Education
+glad = glad | happy
+ministeren = minister | the minister
+vanskelig = vanskelig | difficult (ha det vanskelig = have a hard time)
+
+== B1
+title: Færre blir mobbet, og flere vil lære
+Elevundersøkelsen 2026 kom ut 10. desember.
+Det er tredje år på rad at undersøkelsen viser en positiv utvikling.
+Færre elever blir mobbet, og flere er interessert i å lære.
+På 7. trinn har andelen som blir mobbet, gått ned fra 10,7 prosent i 2023 til 9,1 prosent i 2026.
+De fleste elever trives på skolen.
+Kunnskapsminister Kari Nessa Nordtun mener at regjeringens tiltak har hatt effekt.
+Hun sier at lærere forteller om mer ro i timene etter at mobilen ble borte fra skolen.
+Men hun sier også at for mange elever fortsatt ikke føler seg trygge på skolen.
+Hun sier at arbeidet med et trygt skolemiljø må fortsette.
+-- glosses
+blir = bli | are (blir mobbet = are bullied)
+mobbet = mobbe | bullied
+lære = lære | learn
+elevundersøkelsen = Elevundersøkelsen | the Pupil Survey
+ut = ut | out (komme ut = be published)
+tredje = tredje | third
+på = på | on / at (på rad = in a row)
+rad = rad | row (på rad = in a row)
+undersøkelsen = undersøkelse | the survey
+positiv = positiv | positive
+utvikling = utvikling | development / trend
+elever = elev | pupils
+interessert = interessert | interested
+trinn = trinn | grade / year
+andelen = andel | the share
+gått = gå | gone (gått ned = fallen)
+ned = ned | down (gå ned = fall)
+de = de | the (de fleste = most)
+fleste = flest | most (de fleste = most)
+trives = trives | are happy / thrive
+skolen = skole | the school
+kunnskapsminister = kunnskapsminister | Minister of Education
+kari = Kari | Kari
+nessa = Nessa | Nessa
+nordtun = Nordtun | Nordtun
+mener = mene | thinks
+regjeringens = regjering | the government's
+tiltak = tiltak | measures
+effekt = effekt | effect
+lærere = lærer | teachers
+forteller = fortelle | tell
+om = om | about
+ro = ro | calm / quiet
+timene = time | the lessons
+mobilen = mobil | the mobile phone
+borte = borte | gone (bli borte = disappear)
+for = for | too (for mange = too many)
+føler = føle | feel (føler seg = feel)
+seg = seg | themselves (føler seg = feel)
+trygge = trygg | safe
+arbeidet = arbeid | the work
+med = med | on (arbeidet med = the work on)
+trygt = trygg | safe
+skolemiljø = skolemiljø | school environment
+fortsette = fortsette | continue
+
+== B2
+title: Motivasjonen går opp, og mobbetallene fortsetter å gå ned
+For tredje år på rad viser Elevundersøkelsen en positiv trend.
+Resultatene, som Utdanningsdirektoratet publiserte 10. desember, viser at motivasjonen øker på alle trinn, og at mobbetallene fortsetter å gå ned.
+På 7. trinn har andelen elever som blir mobbet, gått ned fra 10,7 prosent i 2023 til 9,1 prosent i 2026.
+Andelen elever på 10. trinn som er interessert i å lære, har økt fra 55 til 59 prosent siden 2023.
+Kunnskapsminister Kari Nessa Nordtun mener resultatene er et signal om at tiltakene for mer læringsmotivasjon og bedre skolemiljø har hatt effekt.
+Hun trekker også frem at mobilen er tatt ut av skolen.
+Ifølge Nordtun forteller lærere om mer ro og konsentrasjon i timene.
+Hun understreker likevel at det fortsatt er et problem at mange elever opplever at skolehverdagen ikke er trygg og god.
+«Et godt skolemiljø kommer ikke av seg selv», sier Nordtun.
+Hun lover å fortsette å gå gjennom regelverket for å forsterke den gode utviklingen.
+-- glosses
+motivasjonen = motivasjon | the motivation
+går = gå | goes (går opp = rises)
+mobbetallene = mobbetall | the bullying figures
+fortsetter = fortsette | continue
+gå = gå | go (gå ned = fall, gå gjennom = review)
+ned = ned | down (gå ned = fall)
+for = for | for (for å = in order to)
+tredje = tredje | third
+på = på | on / at (på rad = in a row)
+rad = rad | row (på rad = in a row)
+elevundersøkelsen = Elevundersøkelsen | the Pupil Survey
+positiv = positiv | positive
+trend = trend | trend
+resultatene = resultat | the results
+utdanningsdirektoratet = Utdanningsdirektoratet | the Directorate for Education and Training
+publiserte = publisere | published
+øker = øke | increases
+trinn = trinn | grades / years
+andelen = andel | the share
+elever = elev | pupils
+blir = bli | are (blir mobbet = are bullied)
+mobbet = mobbe | bullied
+gått = gå | gone (gått ned = fallen)
+interessert = interessert | interested
+lære = lære | learn
+økt = øke | increased
+siden = siden | since
+kunnskapsminister = kunnskapsminister | Minister of Education
+kari = Kari | Kari
+nessa = Nessa | Nessa
+nordtun = Nordtun | Nordtun
+mener = mene | thinks
+signal = signal | sign / signal
+om = om | about (et signal om at = a sign that)
+tiltakene = tiltak | the measures
+læringsmotivasjon = læringsmotivasjon | motivation to learn
+bedre = god | better
+skolemiljø = skolemiljø | school environment
+effekt = effekt | effect
+trekker = trekke | pulls (trekke frem = highlight)
+frem = frem | forward (trekke frem = highlight)
+mobilen = mobil | the mobile phone
+tatt = ta | taken (tatt ut = removed)
+skolen = skole | the school
+ifølge = ifølge | according to
+forteller = fortelle | tell
+lærere = lærer | teachers
+ro = ro | calm / quiet
+konsentrasjon = konsentrasjon | concentration
+timene = time | the lessons
+understreker = understreke | stresses
+problem = problem | problem
+opplever = oppleve | experience / feel
+skolehverdagen = skolehverdag | everyday school life
+trygg = trygg | safe
+god = god | good
+kommer = komme | comes (kommer av seg selv = happens by itself)
+seg = seg | itself (av seg selv = by itself)
+selv = selv | -self (av seg selv = by itself)
+lover = love | promises
+fortsette = fortsette | continue
+gjennom = gjennom | through (gå gjennom = review)
+regelverket = regelverk | the regulations
+forsterke = forsterke | strengthen
+gode = god | good
+utviklingen = utvikling | the development

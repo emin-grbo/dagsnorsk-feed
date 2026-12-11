@@ -1,0 +1,188 @@
+id: 2026-12-13-opnar-for-kino
+date: 2026-12-13
+source: regjeringen.no | Opnar for kino søndag føremiddag | https://www.regjeringen.no/no/aktuelt/opnar-for-kino-sondag-foremiddag/id3196764/ | NLOD 2.0
+topic: Kultur | Culture
+
+== A2
+title: Kino på søndag formiddag
+Kinoene vil gjerne vise film tidlig på søndager.
+Nå er det ikke lov å vise film før klokka 13 på søndager.
+Kinoene må spørre politiet om lov hvis de vil gjøre det.
+Det koster penger for kinoene og politiet.
+Regjeringen vil endre loven.
+Den har sendt et forslag til Stortinget.
+Hvis Stortinget sier ja, kan kinoene vise film før klokka 13.
+Kulturministeren heter Lubna Jaffery.
+Hun tror at mange barnefamilier vil like dette.
+Hun sier at film er best på kino.
+-- glosses
+kino = kino | cinema
+formiddag = formiddag | morning (before noon)
+kinoene = kino | the cinemas
+gjerne = gjerne | gladly (vil gjerne = would like to)
+vise = vise | show
+film = film | film / films
+tidlig = tidlig | early
+søndager = søndag | Sundays
+lov = lov | allowed / permission (er lov = is allowed)
+klokka = klokke | o'clock (klokka 13 = 1 p.m.)
+spørre = spørre | ask
+politiet = politi | the police
+om = om | for (spørre om lov = ask for permission)
+koster = koste | costs
+penger = penger | money
+endre = endre | change
+loven = lov | the law
+sendt = sende | sent
+forslag = forslag | proposal
+stortinget = Stortinget | the Norwegian Parliament
+kulturministeren = kulturminister | the Minister of Culture
+heter = hete | is called
+lubna = Lubna | Lubna
+jaffery = Jaffery | Jaffery
+tror = tro | thinks / believes
+barnefamilier = barnefamilie | families with children
+like = like | like
+best = god | best
+
+== B1
+title: Regjeringen vil la kinoene åpne tidligere på søndager
+Regjeringen vil at kinoene skal kunne vise film tidligere på søndager.
+Nå er det forbudt å vise film før klokka 13 på søndager.
+Kinoene må derfor få en spesiell tillatelse fra politimesteren.
+Dette har gitt både kinoene og politiet administrative kostnader.
+Regjeringen har sendt et forslag om en lovendring til Stortinget.
+Forslaget betyr at kinoforestillinger kan bli unntatt fra forbudet i loven om helligdagsfred.
+Da kan kinoene vise film før klokka 13 på søndager.
+Kulturminister Lubna Jaffery sier at regjeringen vil at folk skal se og oppleve mer film.
+Hun tror at mange barnefamilier og andre som liker å gå på kino, vil sette pris på det.
+Forslaget følger opp regjeringens strategi for kino og film.
+-- glosses
+la = la | let / allow
+kinoene = kino | the cinemas
+åpne = åpne | open
+søndager = søndag | Sundays
+skal = skulle | shall (vil at ... skal = wants ... to)
+kunne = kunne | be able to
+vise = vise | show
+film = film | film / films
+forbudt = forby | forbidden / not allowed
+klokka = klokke | o'clock (klokka 13 = 1 p.m.)
+spesiell = spesiell | special
+tillatelse = tillatelse | permission
+politimesteren = politimester | the chief of police
+gitt = gi | given
+både = både | both
+politiet = politi | the police
+administrative = administrativ | administrative
+kostnader = kostnad | costs
+sendt = sende | sent
+forslag = forslag | proposal
+om = om | about / on
+lovendring = lovendring | change in the law
+stortinget = Stortinget | the Norwegian Parliament
+forslaget = forslag | the proposal
+betyr = bety | means
+kinoforestillinger = kinoforestilling | cinema screenings
+unntatt = unnta | exempted
+forbudet = forbud | the ban
+loven = lov | the law
+helligdagsfred = helligdagsfred | holiday peace (quiet on Sundays and holidays)
+kulturminister = kulturminister | Minister of Culture
+lubna = Lubna | Lubna
+jaffery = Jaffery | Jaffery
+oppleve = oppleve | experience
+tror = tro | thinks / believes
+barnefamilier = barnefamilie | families with children
+liker = like | like
+kino = kino | cinema (gå på kino = go to the cinema)
+sette = sette | put (sette pris på = appreciate)
+pris = pris | price / value (sette pris på = appreciate)
+på = på | on / at (sette pris på = appreciate)
+følger = følge | follows (følger opp = follows up)
+opp = opp | up (følger opp = follows up)
+regjeringens = regjering | the government's
+strategi = strategi | strategy
+
+== B2
+title: Regjeringen åpner for kino søndag formiddag
+Regjeringen åpner for at kinoene kan starte forestillingene tidligere på søndager.
+Dagens forbud gjør at kinoene må søke dispensasjon fra politimesteren for å vise film før klokka 13 på søndager.
+Dette har påført både kinoene og politiet administrative kostnader.
+Regjeringen har sendt et forslag om lovendring til Stortinget.
+Forslaget innebærer at kinoforestillinger kan unntas fra forbudet i lov om helligdagsfred.
+Kulturminister Lubna Jaffery fra Arbeiderpartiet sier at regjeringen ønsker å bidra til at folk i Norge kan se og oppleve mer film.
+Derfor foreslår regjeringen at norske kinoer også kan holde åpent søndag formiddag.
+Ifølge Jaffery har kinoene lenge ønsket seg dette, og hun tror mange barnefamilier og andre som liker å gå på kino, vil sette pris på endringen.
+Hun peker også på at kinoene er viktige møteplasser for mange, og at kinoen er det beste stedet å se film.
+Regjeringen vil legge mer til rette for slike felles arenaer, og Jaffery håper lovendringen vil bidra til dette.
+-- glosses
+åpner = åpne | opens (åpner for = opens the way for)
+kino = kino | cinema
+formiddag = formiddag | morning (before noon)
+kinoene = kino | the cinemas
+starte = starte | start
+forestillingene = forestilling | the screenings
+søndager = søndag | Sundays
+dagens = dag | today's / the current
+forbud = forbud | ban
+gjør = gjøre | makes (gjør at = means that)
+søke = søke | apply for
+dispensasjon = dispensasjon | exemption / special permit
+politimesteren = politimester | the chief of police
+for = for | for (for å = in order to)
+vise = vise | show
+film = film | film / films
+klokka = klokke | o'clock (klokka 13 = 1 p.m.)
+på = på | on / at (peker på = points out, sette pris på = appreciate)
+påført = påføre | caused / inflicted
+både = både | both
+politiet = politi | the police
+administrative = administrativ | administrative
+kostnader = kostnad | costs
+sendt = sende | sent
+forslag = forslag | proposal
+om = om | about / on
+lovendring = lovendring | change in the law
+stortinget = Stortinget | the Norwegian Parliament
+forslaget = forslag | the proposal
+innebærer = innebære | means / involves
+kinoforestillinger = kinoforestilling | cinema screenings
+unntas = unnta | be exempted
+forbudet = forbud | the ban
+lov = lov | law
+helligdagsfred = helligdagsfred | holiday peace (quiet on Sundays and holidays)
+kulturminister = kulturminister | Minister of Culture
+lubna = Lubna | Lubna
+jaffery = Jaffery | Jaffery
+arbeiderpartiet = Arbeiderpartiet | the Labour Party
+ønsker = ønske | wants / wishes
+bidra = bidra | contribute
+til = til | to (legge til rette = facilitate)
+oppleve = oppleve | experience
+foreslår = foreslå | proposes
+kinoer = kino | cinemas
+holde = holde | keep (holde åpent = stay open)
+åpent = åpen | open
+ifølge = ifølge | according to
+ønsket = ønske | wished
+seg = seg | themselves (ønske seg = wish for)
+tror = tro | thinks / believes
+barnefamilier = barnefamilie | families with children
+liker = like | like
+sette = sette | put (sette pris på = appreciate)
+pris = pris | price / value (sette pris på = appreciate)
+endringen = endring | the change
+peker = peke | points (peker på = points out)
+møteplasser = møteplass | meeting places
+kinoen = kino | the cinema
+det = det | the
+beste = god | best
+stedet = sted | the place
+legge = legge | lay (legge til rette = facilitate)
+rette = rett | right (legge til rette = facilitate)
+slike = slik | such
+felles = felles | shared / common
+arenaer = arena | arenas / venues
+håper = håpe | hopes
+lovendringen = lovendring | the change in the law

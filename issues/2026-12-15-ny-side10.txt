@@ -1,0 +1,192 @@
+id: 2026-12-15-ny-side10
+date: 2026-12-15
+source: regjeringen.no | Lofotkommunene får innføre overnattingsavgift | https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/ | NLOD 2.0
+topic: Reiseliv | Tourism
+
+== A2
+title: Turister i Lofoten må betale ekstra
+Lofoten er blant de mest besøkte stedene i Norge.
+Mange turister kommer for å se fjellene, strendene og havet.
+Men de mange turistene sliter på naturen.
+Det er også et problem for folk som bor der.
+Kommunene i Lofoten kan nå ta betalt når turister sover der.
+Kommunene skal blant annet bruke pengene på toaletter og søppel.
+Kommunene skal også ta vare på naturen.
+Næringsministeren sier at Lofoten skal være et godt sted å bo og besøke.
+-- glosses
+turister = turist | tourists
+lofoten = Lofoten | Lofoten
+betale = betale | pay
+ekstra = ekstra | extra
+blant = blant | among (blant annet = among other things)
+de = de | the
+besøkte = besøke | visited
+stedene = sted | the places
+for = for | for (for å = in order to)
+fjellene = fjell | the mountains
+strendene = strand | the beaches
+havet = hav | the sea
+turistene = turist | the tourists
+sliter = slite | wear (slite på = wear down)
+naturen = natur | nature
+problem = problem | problem
+betalt = betale | paid (ta betalt = charge money)
+sover = sove | sleep
+annet = annen | other (blant annet = among other things)
+bruke = bruke | use / spend
+pengene = penger | the money
+toaletter = toalett | toilets
+søppel = søppel | rubbish
+vare = vare | care (ta vare på = take care of)
+næringsministeren = næringsminister | the Minister of Trade and Industry
+sted = sted | place
+bo = bo | live
+besøke = besøke | visit
+
+== B1
+title: Lofotkommunene får innføre overnattingsavgift
+Lofoten har lenge vært blant de mest besøkte reisemålene i Norge.
+Bilder av fjellene, strendene og havet er delt over hele verden.
+Men de mange besøkende har ført til stor slitasje på natur og infrastruktur, og det har vært en belastning for folk som bor der.
+10. desember fikk fem av kommunene i Lofoten planene sine godkjent.
+Vågan kommune fikk planen sin godkjent tidligere i høst.
+Nå kan alle de seks kommunene innføre en overnattingsavgift.
+Pengene skal blant annet gå til toaletter, søppelhåndtering og sikring av sårbar natur.
+Næringsminister Cecilie Myrseth sier at Lofoten skal være et godt sted å bo og et godt sted å besøke.
+-- glosses
+lofotkommunene = lofotkommune | the Lofoten municipalities
+får = få | may / are allowed to
+innføre = innføre | introduce
+overnattingsavgift = overnattingsavgift | overnight-stay tax
+lofoten = Lofoten | Lofoten
+blant = blant | among (blant annet = among other things)
+de = de | the
+besøkte = besøke | visited
+reisemålene = reisemål | the destinations
+bilder = bilde | pictures
+fjellene = fjell | the mountains
+strendene = strand | the beaches
+havet = hav | the sea
+delt = dele | shared
+over = over | over (over hele verden = all over the world)
+verden = verden | the world
+besøkende = besøkende | visitors
+ført = føre | led (ført til = led to)
+slitasje = slitasje | wear and tear
+natur = natur | nature
+infrastruktur = infrastruktur | infrastructure
+belastning = belastning | burden
+godkjent = godkjenne | approved
+planene = plan | the plans
+vågan = Vågan | Vågan
+planen = plan | the plan
+i = i | in (i høst = this autumn)
+høst = høst | autumn (i høst = this autumn)
+pengene = penger | the money
+annet = annen | other (blant annet = among other things)
+gå = gå | go (gå til = be used for)
+toaletter = toalett | toilets
+søppelhåndtering = søppelhåndtering | waste management
+sikring = sikring | protection
+sårbar = sårbar | vulnerable
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+sted = sted | place
+bo = bo | live
+besøke = besøke | visit
+
+== B2
+title: Lofotkommunene får innføre overnattingsavgift
+Lofotkommunene har fått godkjent planen sin for besøksbidrag.
+Det gir kommunene større mulighet til å møte lokale utfordringer som følger av reiselivet.
+Næringsminister Cecilie Myrseth sier at Lofoten skal være et godt sted å bo og et godt sted å besøke.
+Ifølge ministeren gir overnattingsavgiften kommunene et verktøy til å ta vare på naturen, kulturarven og lokalsamfunnene, samtidig som Lofoten fortsatt ønsker gjester fra hele verden velkommen.
+Lofoten har lenge vært blant Norges mest besøkte reisemål.
+De mange besøkende har imidlertid bidratt til stor slitasje på infrastruktur og natur og vært en belastning for lokalbefolkningen.
+Inntektene skal brukes til felles tiltak i Lofoten og til lokale tiltak i de seks kommunene.
+Midlene skal blant annet finansiere toaletter, søppelhåndtering, utbedring av utfartsområder og sikring av sårbar natur.
+Næringsdepartementet godkjente 10. desember planene til Vestvågøy, Flakstad, Moskenes, Værøy og Røst.
+Vågan fikk godkjent sin plan tidligere i høst.
+Tromsø, Stranda, Lyngen og Vega har allerede fått klarsignal til å innføre avgiften.
+-- glosses
+lofotkommunene = lofotkommune | the Lofoten municipalities
+får = få | may / are allowed to
+innføre = innføre | introduce
+overnattingsavgift = overnattingsavgift | overnight-stay tax
+fått = få | got / been given
+godkjent = godkjenne | approved
+planen = plan | the plan
+besøksbidrag = besøksbidrag | visitor contribution
+større = stor | greater
+mulighet = mulighet | opportunity
+møte = møte | meet / deal with
+lokale = lokal | local
+utfordringer = utfordring | challenges
+som = som | that (samtidig som = while)
+følger = følge | follow (følger av = result from)
+reiselivet = reiseliv | tourism
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+lofoten = Lofoten | Lofoten
+sted = sted | place
+bo = bo | live
+besøke = besøke | visit
+ifølge = ifølge | according to
+ministeren = minister | the minister
+overnattingsavgiften = overnattingsavgift | the overnight-stay tax
+verktøy = verktøy | tool
+vare = vare | care (ta vare på = take care of)
+naturen = natur | nature
+kulturarven = kulturarv | the cultural heritage
+lokalsamfunnene = lokalsamfunn | the local communities
+samtidig = samtidig | at the same time (samtidig som = while)
+ønsker = ønske | wishes (ønske velkommen = welcome)
+gjester = gjest | guests
+verden = verden | the world
+velkommen = velkommen | welcome
+blant = blant | among (blant annet = among other things)
+norges = Norge | Norway's
+besøkte = besøke | visited
+reisemål = reisemål | destinations
+de = de | the
+besøkende = besøkende | visitors
+imidlertid = imidlertid | however
+bidratt = bidra | contributed
+slitasje = slitasje | wear and tear
+infrastruktur = infrastruktur | infrastructure
+natur = natur | nature
+belastning = belastning | burden
+lokalbefolkningen = lokalbefolkning | the local population
+inntektene = inntekt | the revenues
+brukes = bruke | be used
+felles = felles | joint / shared
+tiltak = tiltak | measures
+midlene = middel | the funds
+annet = annen | other (blant annet = among other things)
+finansiere = finansiere | fund
+toaletter = toalett | toilets
+søppelhåndtering = søppelhåndtering | waste management
+utbedring = utbedring | improvement
+utfartsområder = utfartsområde | outdoor recreation areas
+sikring = sikring | protection
+sårbar = sårbar | vulnerable
+næringsdepartementet = næringsdepartement | the Ministry of Trade and Industry
+godkjente = godkjenne | approved
+planene = plan | the plans
+vestvågøy = Vestvågøy | Vestvågøy
+flakstad = Flakstad | Flakstad
+moskenes = Moskenes | Moskenes
+værøy = Værøy | Værøy
+røst = Røst | Røst
+vågan = Vågan | Vågan
+plan = plan | plan
+i = i | in (i høst = this autumn)
+høst = høst | autumn (i høst = this autumn)
+tromsø = Tromsø | Tromsø
+stranda = Stranda | Stranda
+lyngen = Lyngen | Lyngen
+vega = Vega | Vega
+klarsignal = klarsignal | the go-ahead
+avgiften = avgift | the tax / fee

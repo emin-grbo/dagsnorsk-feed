@@ -1,0 +1,220 @@
+id: 2026-12-14-strakstiltak-skal-gjore
+date: 2026-12-14
+source: regjeringen.no | Strakstiltak skal gjøre togtilbudet best mulig for flest mulig | https://www.regjeringen.no/no/aktuelt/strakstiltak-skal-gjore-togtilbudet-best-mulig-for-flest-mulig/id3196829/ | NLOD 2.0
+topic: Jernbane | Railways
+
+== A2
+title: Færre tog, flere busser på Østlandet
+Det er for få tog på Østlandet.
+Mange tog er veldig gamle og har ofte feil.
+De nye togene kommer for sent.
+Derfor flytter Jernbanedirektoratet tog fra steder med få passasjerer.
+På disse stedene skal folk ta buss i stedet.
+Togene skal gå der flest mennesker reiser.
+Samferdselsminister Kamzy Gunaratnam sier at hun forstår at folk er frustrerte.
+Hun sier at det ikke finnes noen rask løsning.
+Endringene starter mot slutten av januar 2027.
+-- glosses
+tog = tog | trains
+busser = buss | buses
+østlandet = Østlandet | Eastern Norway
+det = det | there
+for = for | too
+få = få | few
+gamle = gammel | old
+feil = feil | faults
+de = de | the
+togene = tog | the trains
+sent = sent | late (for sent = too late)
+flytter = flytte | moves
+jernbanedirektoratet = Jernbanedirektoratet | the Norwegian Railway Directorate
+steder = sted | places
+passasjerer = passasjer | passengers
+stedene = sted | the places
+buss = buss | bus
+i = i | in (i stedet = instead)
+stedet = sted | place (i stedet = instead)
+gå = gå | run
+der = der | where
+flest = mange | most
+reiser = reise | travel
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy
+gunaratnam = Gunaratnam | Gunaratnam
+forstår = forstå | understands
+frustrerte = frustrert | frustrated
+noen = noen | any
+rask = rask | quick
+løsning = løsning | solution
+endringene = endring | the changes
+starter = starte | start
+slutten = slutt | the end
+
+== B1
+title: Nye tiltak skal løse togmangelen på Østlandet
+Det er stor mangel på tog på Østlandet.
+Samferdselsminister Kamzy Gunaratnam har bedt Jernbanedirektoratet om å finne raske løsninger.
+Tog fra linjer med få passasjerer skal brukes der behovet er størst.
+På disse linjene skal passasjerene ta buss i stedet.
+Utenom rushtiden blir det færre avganger med lokaltog, men i rushtiden beholdes avgangene.
+Gunaratnam sier at togene må gå der flest mennesker reiser.
+Hun forstår at mange heller vil ta toget enn bussen.
+Det er få tog fordi de nye togene er forsinket og mange lokaltog er gamle.
+Etter en brann i et tog 25. oktober må flere regiontog sjekkes.
+Tiltakene starter mot slutten av januar 2027 og kan vare til sommeren eller lenger.
+-- glosses
+tiltak = tiltak | measures
+løse = løse | solve
+togmangelen = togmangel | the train shortage
+på = på | on / in (mangel på = lack of)
+østlandet = Østlandet | Eastern Norway
+det = det | there
+mangel = mangel | shortage (mangel på = lack of)
+tog = tog | train / trains
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy
+gunaratnam = Gunaratnam | Gunaratnam
+bedt = be | asked
+jernbanedirektoratet = Jernbanedirektoratet | the Norwegian Railway Directorate
+om = om | for (be om = ask for)
+finne = finne | find
+raske = rask | quick
+løsninger = løsning | solutions
+linjer = linje | lines
+få = få | few
+passasjerer = passasjer | passengers
+brukes = bruke | be used
+der = der | where
+behovet = behov | the need
+størst = stor | biggest
+linjene = linje | the lines
+passasjerene = passasjer | the passengers
+buss = buss | bus
+i = i | in (i stedet = instead)
+stedet = sted | place (i stedet = instead)
+utenom = utenom | outside
+rushtiden = rushtid | the rush hour
+avganger = avgang | departures
+lokaltog = lokaltog | local trains
+beholdes = beholde | are kept
+avgangene = avgang | the departures
+togene = tog | the trains
+gå = gå | run
+flest = mange | most
+reiser = reise | travel
+forstår = forstå | understands
+heller = heller | rather (heller vil = would rather)
+vil = ville | want (heller vil = would rather)
+toget = tog | the train
+bussen = buss | the bus
+de = de | the
+forsinket = forsinket | delayed
+gamle = gammel | old
+brann = brann | fire
+regiontog = regiontog | regional trains
+sjekkes = sjekke | be checked
+tiltakene = tiltak | the measures
+starter = starte | start
+slutten = slutt | the end
+vare = vare | last
+til = til | until
+sommeren = sommer | the summer
+lenger = lenge | longer
+
+== B2
+title: Strakstiltak skal gjøre togtilbudet best mulig for flest mulig
+Samferdselsdepartementet har fått Jernbanedirektoratets tiltak for å løse den krevende togmangelen på Østlandet.
+Blant annet skal tog midlertidig flyttes fra strekninger der få reiser, og erstattes med busser.
+Antall avganger på lokaltoglinjene reduseres utenfor rushtiden, men opprettholdes i rush.
+Samferdselsminister Kamzy Gunaratnam sier at togene som finnes, må brukes best mulig og der behovet er størst.
+Ifølge henne vil buss der flest reiser, gi enda mer kaos.
+Jernbanedirektoratet og Vy skal iverksette tiltakene mot slutten av januar 2027.
+Direktoratet mener tiltakene må vare til sommeren, kanskje helt til desember 2027.
+Togmangelen skyldes blant annet forsinkede nye tog og svært gamle lokaltog som ofte har feil.
+I tillegg må nyere regiontog sjekkes etter en brann i oktober, og seks togsett er tatt ut av trafikk.
+Gunaratnam forstår at folk er oppgitte og frustrerte, og sier at skiftende regjeringer lenge har sviktet vedlikeholdet.
+Regjeringen har bestilt 85 nye tog, som gradvis skal settes i trafikk i 2027 og 2028.
+-- glosses
+strakstiltak = strakstiltak | immediate measures
+gjøre = gjøre | make
+togtilbudet = togtilbud | the train service
+best = god | best (best mulig = as well as possible)
+mulig = mulig | possible (best mulig = as well as possible)
+for = for | for (for å = in order to)
+flest = mange | most (flest mulig = as many as possible)
+samferdselsdepartementet = Samferdselsdepartementet | the Ministry of Transport
+fått = få | received
+jernbanedirektoratets = Jernbanedirektoratet | the Norwegian Railway Directorate's
+tiltak = tiltak | measures
+løse = løse | solve
+den = den | the
+krevende = krevende | difficult / demanding
+togmangelen = togmangel | the train shortage
+på = på | on / in
+østlandet = Østlandet | Eastern Norway
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+tog = tog | trains
+midlertidig = midlertidig | temporarily
+flyttes = flytte | be moved
+strekninger = strekning | stretches of line
+der = der | where
+få = få | few
+reiser = reise | travel
+erstattes = erstatte | be replaced
+med = med | with / by
+busser = buss | buses
+antall = antall | number
+avganger = avgang | departures
+lokaltoglinjene = lokaltoglinje | the local train lines
+reduseres = redusere | are reduced
+utenfor = utenfor | outside
+rushtiden = rushtid | the rush hour
+opprettholdes = opprettholde | are maintained
+rush = rush | rush hour
+samferdselsminister = samferdselsminister | Minister of Transport
+kamzy = Kamzy | Kamzy
+gunaratnam = Gunaratnam | Gunaratnam
+togene = tog | the trains
+brukes = bruke | be used
+behovet = behov | the need
+størst = stor | greatest
+ifølge = ifølge | according to
+buss = buss | buses
+enda = enda | even
+kaos = kaos | chaos
+jernbanedirektoratet = Jernbanedirektoratet | the Norwegian Railway Directorate
+vy = Vy | Vy (the rail company)
+iverksette = iverksette | implement
+tiltakene = tiltak | the measures
+slutten = slutt | the end
+direktoratet = direktorat | the directorate
+mener = mene | believes
+vare = vare | last
+til = til | until
+sommeren = sommer | the summer
+helt = helt | all the way
+skyldes = skyldes | is due to
+forsinkede = forsinket | delayed
+gamle = gammel | old
+lokaltog = lokaltog | local trains
+feil = feil | faults
+i = i | in (i tillegg = in addition)
+tillegg = tillegg | addition (i tillegg = in addition)
+nyere = ny | newer
+regiontog = regiontog | regional trains
+sjekkes = sjekke | be checked
+brann = brann | fire
+togsett = togsett | train sets
+tatt = ta | taken (tatt ut av = taken out of)
+trafikk = trafikk | service / traffic
+forstår = forstå | understands
+oppgitte = oppgitt | fed up
+frustrerte = frustrert | frustrated
+skiftende = skiftende | successive / changing
+regjeringer = regjering | governments
+sviktet = svikte | neglected
+vedlikeholdet = vedlikehold | the maintenance
+bestilt = bestille | ordered
+gradvis = gradvis | gradually
+settes = sette | be put (settes i trafikk = be put into service)
