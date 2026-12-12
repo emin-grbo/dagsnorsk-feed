@@ -1,0 +1,186 @@
+id: 2026-12-19-553-millionar-kroner
+date: 2026-12-19
+source: regjeringen.no | 553 millionar kroner til samfunnsnyttige- og humanitære organisasjonar i desember | https://www.regjeringen.no/no/aktuelt/553-millionar-kroner-til-samfunnsnyttige-og-humanitare-organisasjonar-i-desember/id3196562/ | NLOD 2.0
+topic: Frivillighet | Volunteering
+
+== A2
+title: Penger til hjelp før jul
+Mange organisasjoner hjelper folk.
+Noen av dem er Kirkens Bymisjon, Kreftforeningen og Frelsesarmeen.
+Disse og flere andre får 553 millioner kroner i desember.
+Pengene kommer fra Norsk Tipping.
+Kirkens Bymisjon får mest, 100 millioner kroner.
+Før jul føler mange seg alene.
+Noen er bekymret for penger.
+Med pengene kan Kirkens Bymisjon og Frelsesarmeen gi varm mat til mange.
+Sykehusklovnene kan glede barn som må feire jul på sykehus.
+Ministeren sier at alle skal ha et sted å høre til.
+-- glosses
+penger = penger | money
+til = til | to / for (høre til = belong)
+hjelp = hjelp | help
+jul = jul | Christmas
+organisasjoner = organisasjon | organizations
+hjelper = hjelpe | help
+kirkens = Kirkens Bymisjon | Church City Mission
+bymisjon = Kirkens Bymisjon | Church City Mission
+kreftforeningen = Kreftforeningen | the Norwegian Cancer Society
+frelsesarmeen = Frelsesarmeen | the Salvation Army
+kroner = krone | kroner
+pengene = penger | the money
+norsk = Norsk Tipping | Norsk Tipping (state gaming company)
+tipping = Norsk Tipping | Norsk Tipping (state gaming company)
+føler = føle | feel (føler seg = feel)
+seg = seg | themselves (føler seg alene = feel lonely)
+alene = alene | alone / lonely
+bekymret = bekymret | worried
+for = for | about (bekymret for = worried about)
+varm = varm | hot
+mat = mat | food
+sykehusklovnene = Sykehusklovnene | the Hospital Clowns
+glede = glede | make happy
+barn = barn | children
+feire = feire | celebrate
+sykehus = sykehus | hospital
+ministeren = minister | the minister
+skal = skulle | shall / should
+sted = sted | place
+høre = høre | belong (høre til = belong)
+
+== B1
+title: 553 millioner kroner til frivillige organisasjoner
+Organisasjoner som hjelper folk, får 553 millioner kroner i desember.
+Pengene kommer fra overskuddet til Norsk Tipping.
+Blant dem som får penger, er Kirkens Bymisjon, Kreftforeningen, Frelsesarmeen og Sykehusklovnene.
+Kirkens Bymisjon er den største mottakeren og får 100 millioner kroner.
+Organisasjonene kan bruke pengene slik de vil, innenfor formålet sitt.
+Kultur- og likestillingsminister Lubna Jaffery sier at regjeringen vil at alle skal kunne delta og ha et sted å høre til.
+Organisasjonene er særlig viktige før jul, når flere kan føle seg ensomme eller ha bekymringer for økonomien.
+Med pengene kan Kirkens Bymisjon og Frelsesarmeen fortsette å gi mange omsorg og varme måltider.
+Sykehusklovnene kan gi gode opplevelser til barn på sykehus som ikke kan feire jul hjemme.
+-- glosses
+kroner = krone | kroner
+til = til | to / for (høre til = belong)
+frivillige = frivillig | voluntary
+organisasjoner = organisasjon | organizations
+hjelper = hjelpe | help
+pengene = penger | the money
+overskuddet = overskudd | the surplus
+norsk = Norsk Tipping | Norsk Tipping (state gaming company)
+tipping = Norsk Tipping | Norsk Tipping (state gaming company)
+penger = penger | money
+kirkens = Kirkens Bymisjon | Church City Mission
+bymisjon = Kirkens Bymisjon | Church City Mission
+kreftforeningen = Kreftforeningen | the Norwegian Cancer Society
+frelsesarmeen = Frelsesarmeen | the Salvation Army
+sykehusklovnene = Sykehusklovnene | the Hospital Clowns
+største = stor | biggest
+mottakeren = mottaker | the recipient
+organisasjonene = organisasjon | the organizations
+bruke = bruke | use
+slik = slik | the way / as
+innenfor = innenfor | within
+formålet = formål | the purpose
+kultur = kultur | culture (kultur- og likestillingsminister = Minister of Culture and Equality)
+likestillingsminister = likestillingsminister | Minister of Equality
+lubna = Lubna Jaffery | Lubna Jaffery
+jaffery = Lubna Jaffery | Lubna Jaffery
+skal = skulle | shall / should
+kunne = kunne | be able to
+delta = delta | take part
+sted = sted | place
+høre = høre | belong (høre til = belong)
+særlig = særlig | especially
+jul = jul | Christmas
+føle = føle | feel (føle seg = feel)
+ensomme = ensom | lonely
+bekymringer = bekymring | worries
+for = for | about
+økonomien = økonomi | the finances / money
+fortsette = fortsette | continue
+omsorg = omsorg | care
+varme = varm | hot
+måltider = måltid | meals
+opplevelser = opplevelse | experiences
+barn = barn | children
+sykehus = sykehus | hospital
+feire = feire | celebrate
+
+== B2
+title: 553 millioner kroner til samfunnsnyttige og humanitære organisasjoner
+Samfunnsnyttige og humanitære organisasjoner som Kirkens Bymisjon, Kreftforeningen, Frelsesarmeen og Sykehusklovnene med flere får i desember utbetalt 553 millioner kroner fra spilleoverskuddet fra Norsk Tipping.
+Kirkens Bymisjon er den største mottakeren og får tildelt 100 millioner kroner.
+Kultur- og likestillingsminister Lubna Jaffery (Ap) sier at Arbeiderparti-regjeringen ønsker at alle skal kunne delta og ha et sted å høre til.
+Ifølge ministeren gjør frivillige organisasjoner en enorm innsats for å skape møteplasser og fellesskap.
+De er særlig viktige i førjulstiden, når flere kan kjenne på ensomhet og økonomiske bekymringer.
+Jaffery sier at tildelingen gjør det mulig for Kirkens Bymisjon og Frelsesarmeen å fortsette å sikre at mange får omsorg og varme måltider.
+Sykehusklovnene kan på sin side gi gode opplevelser til barn på sykehus som ikke kan feire jul hjemme.
+Midlene til samfunnsnyttige og humanitære organisasjoner er frie midler, som organisasjonene kan bruke slik de vil innenfor formålet.
+-- glosses
+kroner = krone | kroner
+til = til | to / for (høre til = belong)
+samfunnsnyttige = samfunnsnyttig | socially beneficial
+humanitære = humanitær | humanitarian
+organisasjoner = organisasjon | organizations
+som = som | such as / who / which
+kirkens = Kirkens Bymisjon | Church City Mission
+bymisjon = Kirkens Bymisjon | Church City Mission
+kreftforeningen = Kreftforeningen | the Norwegian Cancer Society
+frelsesarmeen = Frelsesarmeen | the Salvation Army
+sykehusklovnene = Sykehusklovnene | the Hospital Clowns
+med = med | with (med flere = and others)
+utbetalt = utbetale | paid out
+spilleoverskuddet = spilleoverskudd | the gaming surplus
+norsk = Norsk Tipping | Norsk Tipping (state gaming company)
+tipping = Norsk Tipping | Norsk Tipping (state gaming company)
+største = stor | biggest
+mottakeren = mottaker | the recipient
+tildelt = tildele | granted (får tildelt = is granted)
+kultur = kultur | culture (kultur- og likestillingsminister = Minister of Culture and Equality)
+likestillingsminister = likestillingsminister | Minister of Equality
+lubna = Lubna Jaffery | Lubna Jaffery
+jaffery = Lubna Jaffery | Jaffery
+ap = Ap | the Labour Party (short)
+arbeiderparti-regjeringen = Arbeiderparti-regjering | the Labour government
+ønsker = ønske | wishes
+skal = skulle | shall / should
+kunne = kunne | be able to
+delta = delta | take part
+sted = sted | place
+høre = høre | belong (høre til = belong)
+ifølge = ifølge | according to
+ministeren = minister | the minister
+gjør = gjøre | do / make (gjøre en innsats = make an effort)
+frivillige = frivillig | voluntary
+enorm = enorm | enormous
+innsats = innsats | effort
+skape = skape | create
+møteplasser = møteplass | meeting places
+fellesskap = fellesskap | community
+særlig = særlig | especially
+førjulstiden = førjulstid | the run-up to Christmas
+kjenne = kjenne | feel (kjenne på = feel)
+på = på | on / at (kjenne på = feel, på sin side = for their part)
+ensomhet = ensomhet | loneliness
+økonomiske = økonomisk | financial
+bekymringer = bekymring | worries
+tildelingen = tildeling | the allocation
+fortsette = fortsette | continue
+sikre = sikre | ensure
+omsorg = omsorg | care
+varme = varm | hot
+måltider = måltid | meals
+side = side | side (på sin side = for their part)
+opplevelser = opplevelse | experiences
+barn = barn | children
+sykehus = sykehus | hospital
+feire = feire | celebrate
+jul = jul | Christmas
+midlene = middel | the funds
+frie = fri | free / unrestricted
+midler = middel | funds
+organisasjonene = organisasjon | the organizations
+bruke = bruke | use
+slik = slik | the way / as
+innenfor = innenfor | within
+formålet = formål | the purpose
