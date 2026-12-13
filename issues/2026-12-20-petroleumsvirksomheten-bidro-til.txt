@@ -1,0 +1,173 @@
+id: 2026-12-20-petroleumsvirksomheten-bidro-til
+date: 2026-12-20
+source: regjeringen.no | Petroleumsvirksomheten bidro til 216 000 arbeidsplasser i Norge i 2025 | https://www.regjeringen.no/no/aktuelt/petroleumsvirksomheten-bidro-til-216-000-arbeidsplasser-i-norge-i-2025/id3196238/ | NLOD 2.0
+topic: Energi | Energy
+
+== A2
+title: Olje og gass gir mange jobber
+Norge henter olje og gass fra havet.
+En ny rapport viser tall for 2025.
+I 2025 hadde omtrent 216 000 personer jobb på grunn av olje og gass.
+Det er mer enn sju av hundre jobber i Norge.
+Noen er ansatt i oljeselskapene.
+Mange flere har jobb i firmaer som selger varer og tjenester til oljeselskapene.
+Noen av disse firmaene selger også til andre land.
+Flest bor i Rogaland og Vestland.
+-- glosses
+olje = olje | oil
+gass = gass | gas
+jobber = jobb | jobs
+henter = hente | gets / takes out
+havet = hav | the sea
+rapport = rapport | report
+tall = tall | numbers
+jobb = jobb | a job
+på = på | on (på grunn av = because of)
+grunn = grunn | reason (på grunn av = because of)
+ansatt = ansatt | employed
+oljeselskapene = oljeselskap | the oil companies
+flere = flere | more (mange flere = many more)
+firmaer = firma | companies
+selger = selge | sell
+varer = vare | goods
+tjenester = tjeneste | services
+firmaene = firma | the companies
+flest = mange | the most (people)
+rogaland = Rogaland | Rogaland
+vestland = Vestland | Vestland
+
+== B1
+title: Olje og gass ga over 200 000 arbeidsplasser i 2025
+Petroleumsvirksomheten ga grunnlag for omtrent 216 000 arbeidsplasser i Norge i 2025.
+Det viser en rapport som Econ Intel har laget sammen med Statistisk sentralbyrå for Energidepartementet.
+Tallet tilsvarer 7,4 prosent av alle som var i arbeid i Norge.
+Omtrent 27 000 personer var ansatt i oljeselskapene.
+Nesten 150 000 hadde jobb fordi bedriftene deres leverte varer og tjenester til norsk sokkel.
+I tillegg kom nesten 39 000 arbeidsplasser fra eksport til petroleumsvirksomhet i andre land.
+Rapporten viser også hvor de ansatte bor.
+Flest bor i Rogaland og Vestland, etterfulgt av Oslo, Akershus og Trøndelag.
+I Rogaland er over en tredjedel av jobbene i privat sektor knyttet til olje og gass.
+-- glosses
+olje = olje | oil
+gass = gass | gas
+over = over | more than
+arbeidsplasser = arbeidsplass | jobs
+i = i | in (i tillegg = in addition, i arbeid = employed)
+petroleumsvirksomheten = petroleumsvirksomhet | the petroleum industry
+grunnlag = grunnlag | basis (ga grunnlag for = provided)
+rapport = rapport | report
+econ = Econ | Econ (Econ Intel, a company)
+intel = Intel | Intel (Econ Intel, a company)
+laget = lage | made
+statistisk = statistisk | statistical (Statistics Norway)
+sentralbyrå = sentralbyrå | central bureau (Statistics Norway)
+energidepartementet = energidepartement | the Ministry of Energy
+tallet = tall | the number
+tilsvarer = tilsvare | equals / corresponds to
+arbeid = arbeid | work (i arbeid = employed)
+ansatt = ansatt | employed
+oljeselskapene = oljeselskap | the oil companies
+jobb = jobb | a job
+bedriftene = bedrift | the companies
+leverte = levere | delivered / supplied
+varer = vare | goods
+tjenester = tjeneste | services
+sokkel = sokkel | continental shelf
+tillegg = tillegg | addition (i tillegg = in addition)
+eksport = eksport | export
+petroleumsvirksomhet = petroleumsvirksomhet | the petroleum industry
+rapporten = rapport | the report
+de = de | the
+ansatte = ansatt | employees
+flest = mange | the most (people)
+rogaland = Rogaland | Rogaland
+vestland = Vestland | Vestland
+etterfulgt = etterfølge | followed (etterfulgt av = followed by)
+oslo = Oslo | Oslo
+akershus = Akershus | Akershus
+trøndelag = Trøndelag | Trøndelag
+tredjedel = tredjedel | third
+jobbene = jobb | the jobs
+privat = privat | private
+sektor = sektor | sector
+knyttet = knytte | linked (knyttet til = linked to)
+
+== B2
+title: Petroleumsvirksomheten bidro til 216 000 arbeidsplasser i 2025
+Petroleumsvirksomheten på norsk sokkel ga grunnlag for om lag 215 850 arbeidsplasser i Norge i 2025.
+Det tilsvarer 7,4 prosent av den samlede sysselsettingen, viser en rapport som Econ Intel har utarbeidet i samarbeid med Statistisk sentralbyrå på oppdrag fra Energidepartementet.
+Av de sysselsatte er 27 236 ansatt i operatørselskapene.
+Videre er 149 800 sysselsatt gjennom leveranser til norsk sokkel, mens 38 800 er sysselsatt gjennom eksport til petroleumsvirksomhet i andre land.
+Anslagene bygger blant annet på tall fra nasjonalregnskapet, selskapsdatabaser, offentlige institusjoner og detaljerte innkjøpsdata fra fem operatørselskaper.
+Rapporten fordeler også sysselsettingen på fylker og kommuner etter hvor de sysselsatte bor.
+Flest bor i Rogaland og Vestland, etterfulgt av Oslo, Akershus og Trøndelag.
+I Rogaland utgjør den petroleumsrelaterte sysselsettingen over en tredjedel av sysselsettingen i privat sektor.
+Resultatene er sammenlignet med Statistisk sentralbyrås egen ringvirkningsanalyse, og avviket er under 1 prosent.
+-- glosses
+petroleumsvirksomheten = petroleumsvirksomhet | the petroleum industry
+bidro = bidra | contributed (bidro til = contributed to)
+til = til | to
+arbeidsplasser = arbeidsplass | jobs
+i = i | in (i samarbeid med = in cooperation with)
+på = på | on (på oppdrag fra = commissioned by)
+sokkel = sokkel | continental shelf
+grunnlag = grunnlag | basis (ga grunnlag for = provided)
+om = om | about (om lag = about)
+lag = lag | (om lag = about)
+tilsvarer = tilsvare | equals / corresponds to
+samlede = samlet | total
+sysselsettingen = sysselsetting | the employment
+rapport = rapport | report
+econ = Econ | Econ (Econ Intel, a company)
+intel = Intel | Intel (Econ Intel, a company)
+utarbeidet = utarbeide | prepared
+samarbeid = samarbeid | cooperation
+statistisk = statistisk | statistical (Statistics Norway)
+sentralbyrå = sentralbyrå | central bureau (Statistics Norway)
+oppdrag = oppdrag | assignment (på oppdrag fra = commissioned by)
+energidepartementet = energidepartement | the Ministry of Energy
+de = de | the
+sysselsatte = sysselsatt | employed (people)
+ansatt = ansatt | employed
+operatørselskapene = operatørselskap | the operating companies
+videre = videre | furthermore
+sysselsatt = sysselsatt | employed
+leveranser = leveranse | deliveries
+eksport = eksport | export
+petroleumsvirksomhet = petroleumsvirksomhet | the petroleum industry
+anslagene = anslag | the estimates
+bygger = bygge | build (bygger på = are based on)
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+tall = tall | figures
+nasjonalregnskapet = nasjonalregnskap | the national accounts
+selskapsdatabaser = selskapsdatabase | company databases
+offentlige = offentlig | public
+institusjoner = institusjon | institutions
+detaljerte = detaljert | detailed
+innkjøpsdata = innkjøpsdata | purchasing data
+operatørselskaper = operatørselskap | operating companies
+rapporten = rapport | the report
+fordeler = fordele | distributes (fordele på = divide among)
+fylker = fylke | counties
+kommuner = kommune | municipalities
+etter = etter | according to
+flest = mange | the most (people)
+rogaland = Rogaland | Rogaland
+vestland = Vestland | Vestland
+etterfulgt = etterfølge | followed (etterfulgt av = followed by)
+oslo = Oslo | Oslo
+akershus = Akershus | Akershus
+trøndelag = Trøndelag | Trøndelag
+utgjør = utgjøre | makes up
+petroleumsrelaterte = petroleumsrelatert | petroleum-related
+over = over | more than
+tredjedel = tredjedel | third
+privat = privat | private
+sektor = sektor | sector
+resultatene = resultat | the results
+sammenlignet = sammenligne | compared
+sentralbyrås = sentralbyrå | central bureau's (Statistics Norway's)
+egen = egen | own
+ringvirkningsanalyse = ringvirkningsanalyse | ripple-effect analysis
+avviket = avvik | the deviation
