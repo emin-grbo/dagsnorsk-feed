@@ -1,0 +1,181 @@
+id: 2026-12-21-regjeringen-tar-grep
+date: 2026-12-21
+source: regjeringen.no | Regjeringen tar grep for mer ombygging og klimavennlig bygging | https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/ | NLOD 2.0
+topic: Bolig | Housing
+
+== A2
+title: Nytt lån skal gi flere boliger i gamle bygg
+Regjeringen vil ha flere boliger i gamle bygg.
+Minister Bjørnar Skjæran sier at mange bygg kan brukes bedre.
+Derfor kommer et nytt lån fra Husbanken i 2027.
+Husbanken er en bank som staten eier.
+Lånet er for dem som vil bygge om gamle bygg til boliger.
+Skjæran sier at ombygging er bedre for naturen og klimaet.
+Nye regler setter en grense for utslipp fra materialene i nye bygg.
+Reglene kommer i 2027, men de er ikke veldig strenge.
+-- glosses
+lån = lån | loan
+boliger = bolig | homes
+gamle = gammel | old
+bygg = bygg | buildings
+minister = minister | minister
+bjørnar = Bjørnar | Bjørnar
+skjæran = Skjæran | Skjæran
+brukes = bruke | be used
+bedre = god | better
+husbanken = Husbanken | the Norwegian State Housing Bank
+bank = bank | bank
+eier = eie | owns
+lånet = lån | the loan
+bygge = bygge | build (bygge om = rebuild / convert)
+om = om | (bygge om = rebuild / convert)
+til = til | to / into
+ombygging = ombygging | rebuilding / conversion
+naturen = natur | nature
+klimaet = klima | the climate
+regler = regel | rules
+setter = sette | set
+grense = grense | limit
+utslipp = utslipp | emissions
+materialene = materiale | the materials
+reglene = regel | the rules
+strenge = streng | strict
+
+== B1
+title: Nytt lån og nye klimakrav for bygg
+Fra 2027 kan man få et nytt lån fra Husbanken for å bygge om eksisterende bygg til boliger.
+I 2025 fikk 22 000 boliger tillatelse til å starte byggingen, men bare 1600 av dem var ombygging av eksisterende bygg.
+Kommunalminister Bjørnar Skjæran sier at ombygging fører til mindre nedbygging av natur og mindre klimautslipp.
+Fra 1. januar 2027 kommer det også nye klimakrav for bygging.
+Det blir en grense for hvor stort klimaavtrykk materialene i et nytt bygg kan ha.
+Skjæran sier at kravene er en forsiktig start, og at byggekostnadene skal holdes lave.
+Husbanken skal etter planen kunne låne ut 39 milliarder kroner i 2027.
+Husbanken tar imot søknader fra 1. februar 2027.
+-- glosses
+lån = lån | loan
+klimakrav = klimakrav | climate requirements
+bygg = bygg | building(s)
+man = man | one / you
+husbanken = Husbanken | the Norwegian State Housing Bank
+bygge = bygge | build (bygge om = convert / rebuild)
+om = om | (bygge om = convert / rebuild)
+eksisterende = eksisterende | existing
+til = til | to / into
+boliger = bolig | homes
+tillatelse = tillatelse | permission
+starte = starte | start
+byggingen = bygging | the construction
+ombygging = ombygging | conversion / rebuilding
+kommunalminister = kommunalminister | Minister of Local Government
+bjørnar = Bjørnar | Bjørnar
+skjæran = Skjæran | Skjæran
+fører = føre | leads (fører til = leads to)
+nedbygging = nedbygging | building over (land)
+natur = natur | nature
+klimautslipp = klimautslipp | greenhouse gas emissions
+det = det | it / there
+bygging = bygging | building / construction
+grense = grense | limit
+klimaavtrykk = klimaavtrykk | climate footprint
+materialene = materiale | the materials
+kravene = krav | the requirements
+forsiktig = forsiktig | careful / cautious
+start = start | start
+byggekostnadene = byggekostnad | the building costs
+holdes = holde | be kept
+lave = lav | low
+etter = etter | according to (etter planen = as planned)
+planen = plan | the plan (etter planen = as planned)
+kunne = kunne | be able to
+låne = låne | lend (låne ut = lend out)
+ut = ut | out (låne ut = lend out)
+kroner = krone | kroner
+tar = ta | takes (tar imot = receives)
+imot = imot | (tar imot = receives)
+søknader = søknad | applications
+
+== B2
+title: Regjeringen vil ha mer ombygging og mer klimavennlig bygging
+Regjeringen innfører et nytt lån til transformasjon, nye klimakrav i byggteknisk forskrift og nye kriterier for Husbankens lån til klimavennlige boliger.
+I 2025 ble det gitt tillatelse til å sette i gang bygging av 22 000 boliger, men bare 1600 av disse var ombygging.
+«Vi har mange bygg som kunne vært brukt bedre», sier kommunalminister Bjørnar Skjæran.
+Fra 1. januar 2027 innføres det grenseverdier for hvor stort klimaavtrykk materialbruken i et bygg kan ha.
+Grenseverdiene settes på et moderat nivå og skal kunne oppfylles med kjente materialer og teknologier.
+Skjæran kaller kravene en forsiktig start som skal balansere hensynet til klimaet og målet om lave byggekostnader.
+Både kravene og lånekriteriene ble gjort mildere etter høringen, der det blant annet kom innspill om at grenseverdiene for småhusprosjekter var for strenge.
+Husbankens låneramme ligger an til å bli 39 milliarder kroner i 2027, mot 36 milliarder i 2026.
+Husbanken tar imot søknader til de nye lånene fra 1. februar 2027.
+-- glosses
+ombygging = ombygging | conversion / rebuilding
+klimavennlig = klimavennlig | climate-friendly
+bygging = bygging | building / construction
+innfører = innføre | is introducing
+lån = lån | loan / loans
+til = til | to / for
+transformasjon = transformasjon | conversion (of buildings into homes)
+klimakrav = klimakrav | climate requirements
+i = i | in (sette i gang = start)
+byggteknisk = byggteknisk | building-technical (byggteknisk forskrift = building regulations)
+forskrift = forskrift | regulation
+kriterier = kriterium | criteria
+for = for | for / too (for strenge = too strict)
+husbankens = Husbanken | the Housing Bank's
+klimavennlige = klimavennlig | climate-friendly
+boliger = bolig | homes
+det = det | there / it
+gitt = gi | given
+tillatelse = tillatelse | permission
+sette = sette | set (sette i gang = start)
+gang = gang | motion (sette i gang = start)
+bygg = bygg | building(s)
+kunne = kunne | could / be able to
+brukt = bruke | used
+bedre = god | better
+kommunalminister = kommunalminister | Minister of Local Government
+bjørnar = Bjørnar | Bjørnar
+skjæran = Skjæran | Skjæran
+innføres = innføre | are introduced
+grenseverdier = grenseverdi | limit values
+klimaavtrykk = klimaavtrykk | climate footprint
+materialbruken = materialbruk | the use of materials
+grenseverdiene = grenseverdi | the limit values
+settes = sette | are set
+moderat = moderat | moderate
+nivå = nivå | level
+oppfylles = oppfylle | be met
+kjente = kjent | known
+materialer = materiale | materials
+teknologier = teknologi | technologies
+kaller = kalle | calls
+kravene = krav | the requirements
+forsiktig = forsiktig | careful / cautious
+start = start | start
+balansere = balansere | balance
+hensynet = hensyn | the consideration (hensynet til = concern for)
+klimaet = klima | the climate
+målet = mål | the goal
+om = om | of / about
+lave = lav | low
+byggekostnader = byggekostnad | building costs
+både = både | both (både ... og = both ... and)
+lånekriteriene = lånekriterium | the loan criteria
+gjort = gjøre | made
+mildere = mild | milder
+høringen = høring | the public consultation
+der = der | where
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+innspill = innspill | input / comments
+småhusprosjekter = småhusprosjekt | small-house projects
+strenge = streng | strict
+låneramme = låneramme | lending limit
+ligger = ligge | lies (ligger an til = looks set to)
+an = an | (ligger an til = looks set to)
+kroner = krone | kroner
+mot = mot | compared with
+husbanken = Husbanken | the Norwegian State Housing Bank
+tar = ta | takes (tar imot = receives)
+imot = imot | (tar imot = receives)
+søknader = søknad | applications
+de = de | the (de nye lånene = the new loans)
+lånene = lån | the loans
