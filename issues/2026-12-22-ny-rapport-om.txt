@@ -1,0 +1,180 @@
+id: 2026-12-22-ny-rapport-om
+date: 2026-12-22
+source: regjeringen.no | Størst mangel på fagarbeidere | https://www.regjeringen.no/no/aktuelt/ny-rapport-om-kompetansebehovet-innen-realfag-og-teknologi-storst-mangel-pa-fagarbeidere/id3196984/ | NLOD 2.0
+topic: Arbeidsliv | Work
+
+== A2
+title: Norge mangler fagarbeidere
+En fagarbeider har lært et praktisk yrke.
+Aldri før har så mange tatt en slik utdanning i tekniske fag.
+Likevel mangler Norge mange fagarbeidere.
+Det største behovet er i jobber med bygg og strøm.
+Norge mangler også noen typer ingeniører og eksperter på IT.
+Samtidig er norske elever dårligere i matte enn før.
+Regjeringen lager en ny plan for matte, naturfag og teknologi.
+Planen skal komme i 2027.
+-- glosses
+mangler = mangle | lacks / is short of
+fagarbeidere = fagarbeider | skilled workers
+fagarbeider = fagarbeider | skilled worker
+lært = lære | learned
+praktisk = praktisk | practical
+yrke = yrke | trade / occupation
+tatt = ta | taken
+slik = slik | such
+utdanning = utdanning | education / training
+tekniske = teknisk | technical
+fag = fag | subjects / trades
+det = det | the (det største behovet = the biggest need)
+største = stor | biggest
+behovet = behov | the need
+jobber = jobb | jobs
+bygg = bygg | building
+strøm = strøm | electricity
+typer = type | types
+ingeniører = ingeniør | engineers
+eksperter = ekspert | experts
+på = på | in (ekspert på = expert in)
+it = IT | IT
+samtidig = samtidig | at the same time
+elever = elev | pupils
+dårligere = dårlig | worse
+matte = matte | maths
+lager = lage | is making
+plan = plan | plan
+naturfag = naturfag | science
+teknologi = teknologi | technology
+planen = plan | the plan
+
+== B1
+title: Størst mangel på fagarbeidere
+Flere enn noen gang utdanner seg til fagarbeidere innen realfag og teknologi.
+Likevel er det stor mangel på folk med denne kompetansen.
+Behovet er størst for fagarbeidere innen bygg- og anleggsfag og elektrofag.
+Det er også mangel på enkelte typer ingeniører og på IKT-spesialister.
+Våren 2026 manglet det rundt 5600 personer med fag- og yrkesopplæring innen tekniske fag.
+Det er nesten halvparten av hele mangelen på fagarbeidere.
+Samtidig viser de nye PISA-resultatene at norske elever er blitt dårligere i matematikk.
+Færre elever velger også realfag på videregående skole.
+Regjeringen jobber med en ny strategi for realfag og teknologi, som skal legges frem i løpet av 2027.
+Kunnskapsminister Kari Nessa Nordtun sier at strategien skal se på hele utdanningssystemet.
+-- glosses
+størst = stor | biggest
+mangel = mangel | shortage
+på = på | of / at (mangel på = shortage of)
+fagarbeidere = fagarbeider | skilled workers
+noen = noen | any (noen gang = ever)
+gang = gang | time (noen gang = ever)
+utdanner = utdanne | educate (utdanne seg til = train as)
+innen = innen | within / in
+realfag = realfag | maths and science
+teknologi = teknologi | technology
+kompetansen = kompetanse | the competence / skills
+behovet = behov | the need
+bygg = bygg | building (bygg- og anleggsfag = construction trades)
+anleggsfag = anleggsfag | civil construction trades
+elektrofag = elektrofag | electrical trades
+enkelte = enkelt | certain / some
+typer = type | types
+ingeniører = ingeniør | engineers
+ikt-spesialister = IKT-spesialist | ICT specialists
+våren = vår | in the spring
+manglet = mangle | lacked (det manglet = there was a shortage of)
+fag = fag | trade / subject
+yrkesopplæring = yrkesopplæring | vocational training
+tekniske = teknisk | technical
+halvparten = halvpart | half
+mangelen = mangel | the shortage
+samtidig = samtidig | at the same time
+pisa-resultatene = PISA-resultat | the PISA results
+elever = elev | pupils
+dårligere = dårlig | worse
+matematikk = matematikk | mathematics
+velger = velge | choose
+videregående = videregående | upper secondary
+skole = skole | school
+strategi = strategi | strategy
+legges = legge | be put (legges frem = be presented)
+frem = frem | forward (legges frem = be presented)
+løpet = løp | course (i løpet av = during)
+kunnskapsminister = kunnskapsminister | Minister of Education
+kari = Kari | Kari
+nessa = Nessa | Nessa
+nordtun = Nordtun | Nordtun
+strategien = strategi | the strategy
+se = se | look (se på = look at)
+utdanningssystemet = utdanningssystem | the education system
+
+== B2
+title: Størst mangel på tekniske fagarbeidere
+Til tross for at flere enn noen gang tar fagarbeiderutdanning innenfor realfag og teknologi, er det stor mangel på folk med denne kompetansen.
+Aller størst er behovet for tekniske fagarbeidere innen bygg- og anleggsfag og elektrofag.
+En ny rapport viser at det også er mangel på enkelte grupper ingeniører, særlig innen maskin, elektronikk og elkraft, og på IKT-spesialister.
+Våren 2026 manglet det rundt 5600 personer med fag- og yrkesopplæring innen tekniske fag, nesten halvparten av den samlede mangelen på fagarbeidere.
+Innen IKT har mangelen derimot avtatt betydelig, fra om lag 3500 personer i begynnelsen av 2017 til 650 i begynnelsen av 2026.
+Samtidig viser de nye PISA-resultatene et betydelig fall i norske elevers kompetanse i matematikk.
+Regjeringen skal legge frem en ny strategi for realfag og teknologi i løpet av 2027.
+Kunnskapsminister Kari Nessa Nordtun sier at strategien skal se på forbedringer og tiltak i hele utdanningssystemet.
+-- glosses
+til = til | to (til tross for = despite)
+tross = tross | spite (til tross for = despite)
+noen = noen | any (noen gang = ever)
+gang = gang | time (noen gang = ever)
+tar = ta | take
+fagarbeiderutdanning = fagarbeiderutdanning | skilled-worker training
+innenfor = innenfor | within
+realfag = realfag | maths and science
+teknologi = teknologi | technology
+mangel = mangel | shortage
+på = på | of / at (mangel på = shortage of)
+kompetansen = kompetanse | the competence / skills
+aller = aller | of all (aller størst = biggest of all)
+størst = stor | biggest
+behovet = behov | the need
+tekniske = teknisk | technical
+fagarbeidere = fagarbeider | skilled workers
+innen = innen | within / in
+bygg = bygg | building (bygg- og anleggsfag = construction trades)
+anleggsfag = anleggsfag | civil construction trades
+elektrofag = elektrofag | electrical trades
+rapport = rapport | report
+enkelte = enkelt | certain / some
+grupper = gruppe | groups
+ingeniører = ingeniør | engineers
+særlig = særlig | especially
+maskin = maskin | mechanical engineering
+elektronikk = elektronikk | electronics
+elkraft = elkraft | electric power
+ikt-spesialister = IKT-spesialist | ICT specialists
+våren = vår | in the spring
+manglet = mangle | lacked (det manglet = there was a shortage of)
+fag = fag | trade / subject
+yrkesopplæring = yrkesopplæring | vocational training
+halvparten = halvpart | half
+samlede = samlet | total
+mangelen = mangel | the shortage
+ikt = IKT | ICT
+derimot = derimot | on the other hand
+avtatt = avta | decreased
+betydelig = betydelig | considerable / considerably
+lag = lag | (om lag = about)
+begynnelsen = begynnelse | the beginning
+samtidig = samtidig | at the same time
+pisa-resultatene = PISA-resultat | the PISA results
+fall = fall | drop
+elevers = elev | pupils'
+kompetanse = kompetanse | competence / skills
+matematikk = matematikk | mathematics
+legge = legge | put (legge frem = present)
+frem = frem | forward (legge frem = present)
+strategi = strategi | strategy
+løpet = løp | course (i løpet av = during)
+kunnskapsminister = kunnskapsminister | Minister of Education
+kari = Kari | Kari
+nessa = Nessa | Nessa
+nordtun = Nordtun | Nordtun
+strategien = strategi | the strategy
+se = se | look (se på = look at)
+forbedringer = forbedring | improvements
+tiltak = tiltak | measures
+utdanningssystemet = utdanningssystem | the education system
