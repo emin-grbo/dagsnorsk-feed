@@ -1,0 +1,168 @@
+id: 2026-12-23-regjeringen-utvider-pameldingsfristen
+date: 2026-12-23
+source: regjeringen.no | Regjeringen utvider påmeldingsfristen for Norgespris | https://www.regjeringen.no/no/aktuelt/regjeringen-utvider-pameldingsfristen-for-norgespris/id3197219/ | NLOD 2.0
+topic: Strøm | Electricity
+
+== A2
+title: Mer tid til å bestille Norgespris
+Norgespris er en pris på strøm fra regjeringen.
+Du kan bestille Norgespris for 2027 fra 5. januar 2027.
+Hvis du bestiller senest 20. januar, får du Norgespris for hele januar.
+Før var siste dag 14. januar.
+Regjeringen har gitt folk mer tid.
+Regjeringen vil at alle skal kunne bestille.
+Noen bruker ikke internett.
+De kan kontakte nettselskapet sitt.
+Hvis du ikke bestiller, får du fortsatt hjelp til å betale strømmen.
+Regjeringen vil at prisen skal være 45 øre per kilowattime, uten moms.
+-- glosses
+bestille = bestille | order
+norgespris = Norgespris | Norgespris (fixed electricity price)
+pris = pris | price
+på = på | on / of (pris på = price of)
+strøm = strøm | electricity
+bestiller = bestille | order
+senest = senest | at the latest
+siste = sist | last
+gitt = gi | given
+kunne = kunne | be able to
+internett = internett | the internet
+kontakte = kontakte | contact
+nettselskapet = nettselskap | the grid company
+hjelp = hjelp | help
+betale = betale | pay
+strømmen = strøm | the electricity
+prisen = pris | the price
+øre = øre | øre (1/100 krone)
+per = per | per
+kilowattime = kilowattime | kilowatt hour
+moms = moms | VAT
+
+== B1
+title: Regjeringen gir mer tid til å bestille Norgespris
+Fra 5. januar 2027 kan strømkunder bestille Norgespris for 2027.
+Regjeringen har utvidet fristen for å bestille.
+Fristen var først 14. januar, men den er flyttet til 20. januar.
+Hvis du bestiller innen 20. januar, får du Norgespris for hele januar.
+Da gjelder avtalen fra 1. januar og ut 2027.
+Bestiller du Norgespris for strøm senere, gjelder avtalen fra dagen bestillingen er mottatt.
+Energiminister Terje Aasland sier at Norgespris skal gi folk trygghet for strømregningen.
+Regjeringen vil sikre at alle får bestilt, også de som ikke bruker digitale tjenester.
+Du kan bestille på minside.elhub.no med elektronisk ID, eller kontakte nettselskapet ditt.
+Husholdninger som ikke bestiller Norgespris, får fortsatt strømstønad.
+I statsbudsjettet har regjeringen foreslått en pris på 45 øre per kilowattime uten moms.
+-- glosses
+bestille = bestille | order
+norgespris = Norgespris | Norgespris (fixed electricity price)
+strømkunder = strømkunde | electricity customers
+utvidet = utvide | extended
+fristen = frist | the deadline
+først = først | at first
+flyttet = flytte | moved
+bestiller = bestille | order
+gjelder = gjelde | applies
+avtalen = avtale | the agreement
+ut = ut | out (ut 2027 = until the end of 2027)
+strøm = strøm | electricity
+bestillingen = bestilling | the order
+mottatt = motta | received
+energiminister = energiminister | Minister of Energy
+terje = Terje | Terje
+aasland = Aasland | Aasland
+trygghet = trygghet | security / peace of mind
+strømregningen = strømregning | the electricity bill
+sikre = sikre | ensure
+bestilt = bestille | ordered (får bestilt = get to order)
+de = de | they / those (de som = those who)
+digitale = digital | digital
+tjenester = tjeneste | services
+på = på | on / of (pris på = price of)
+minside.elhub.no = minside.elhub.no | the Elhub website (My Page)
+elektronisk = elektronisk | electronic
+id = ID | ID
+kontakte = kontakte | contact
+nettselskapet = nettselskap | the grid company
+husholdninger = husholdning | households
+strømstønad = strømstønad | electricity subsidy
+statsbudsjettet = statsbudsjett | the state budget
+foreslått = foreslå | proposed
+pris = pris | price
+øre = øre | øre (1/100 krone)
+per = per | per
+kilowattime = kilowattime | kilowatt hour
+moms = moms | VAT
+
+== B2
+title: Regjeringen utvider påmeldingsfristen for Norgespris
+Fra tirsdag 5. januar 2027 åpnes det for bestilling av Norgespris for 2027.
+Strømkunder som bestiller innen 20. januar, får Norgespris for hele januar.
+Opprinnelig var fristen 14. januar.
+Regjeringen har utvidet fristen for å sikre at alle får bestilt, også ikke-digitale.
+Energiminister Terje Aasland sier at Norgespris skal gi folk trygghet og forutsigbarhet for strømregningen og lommeboka.
+For strømkunder som bestiller senere, gjelder avtalen fra dagen bestillingen er mottatt, og ut 2027.
+Husholdninger som ikke bestiller Norgespris, omfattes fortsatt av strømstønadsordningen.
+Norgespris på strøm bestilles på minside.elhub.no med elektronisk ID, eller via nettselskapet.
+Norgespris kan også bestilles for fjernvarme, på norgespris-fjernvarme.no eller gjennom fjernvarmeselskapet.
+Bor du i et borettslag eller et annet boligselskap, er det vanligvis boligselskapet som må avgjøre om det skal bestille Norgespris for fjernvarme.
+I statsbudsjettet for 2027 har regjeringen foreslått en Norgespris på 45 øre per kilowattime eksklusive merverdiavgift.
+Da pressemeldingen kom 15. desember, var statsbudsjettet ennå ikke vedtatt i Stortinget.
+-- glosses
+utvider = utvide | extends
+påmeldingsfristen = påmeldingsfrist | the sign-up deadline
+for = for | for (for å = in order to)
+norgespris = Norgespris | Norgespris (fixed electricity price)
+åpnes = åpne | opens (åpnes det for = it becomes possible)
+bestilling = bestilling | ordering
+strømkunder = strømkunde | electricity customers
+bestiller = bestille | order
+opprinnelig = opprinnelig | originally
+fristen = frist | the deadline
+utvidet = utvide | extended
+sikre = sikre | ensure
+bestilt = bestille | ordered (får bestilt = get to order)
+ikke-digitale = ikke-digital | people who are not online
+energiminister = energiminister | Minister of Energy
+terje = Terje | Terje
+aasland = Aasland | Aasland
+trygghet = trygghet | security
+forutsigbarhet = forutsigbarhet | predictability
+strømregningen = strømregning | the electricity bill
+lommeboka = lommebok | the wallet
+gjelder = gjelde | applies
+avtalen = avtale | the agreement
+bestillingen = bestilling | the order
+mottatt = motta | received
+ut = ut | out (ut 2027 = until the end of 2027)
+husholdninger = husholdning | households
+omfattes = omfatte | are covered
+strømstønadsordningen = strømstønadsordning | the electricity subsidy scheme
+på = på | on / of
+strøm = strøm | electricity
+bestilles = bestille | is ordered / can be ordered
+minside.elhub.no = minside.elhub.no | the Elhub website (My Page)
+elektronisk = elektronisk | electronic
+id = ID | ID
+via = via | via / through
+nettselskapet = nettselskap | the grid company
+fjernvarme = fjernvarme | district heating
+norgespris-fjernvarme.no = norgespris-fjernvarme.no | the district heating sign-up website
+fjernvarmeselskapet = fjernvarmeselskap | the district heating company
+bor = bo | live
+borettslag = borettslag | housing cooperative
+boligselskap = boligselskap | housing company
+vanligvis = vanligvis | usually
+boligselskapet = boligselskap | the housing company
+avgjøre = avgjøre | decide
+om = om | whether
+bestille = bestille | order
+statsbudsjettet = statsbudsjett | the state budget
+foreslått = foreslå | proposed
+øre = øre | øre (1/100 krone)
+per = per | per
+kilowattime = kilowattime | kilowatt hour
+eksklusive = eksklusive | excluding
+merverdiavgift = merverdiavgift | value added tax
+pressemeldingen = pressemelding | the press release
+ennå = ennå | yet (ennå ikke = not yet)
+vedtatt = vedta | adopted / passed
+stortinget = Storting | the Storting (Parliament)
