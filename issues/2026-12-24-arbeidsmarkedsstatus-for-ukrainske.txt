@@ -1,0 +1,191 @@
+id: 2026-12-24-arbeidsmarkedsstatus-for-ukrainske
+date: 2026-12-24
+source: SSB | Ukrainske flyktninger i jobb etter endt introduksjonsprogram: Halvparten jobber fulltid | https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsmarkedsstatus-for-ukrainske-flyktninger-etter-endt-introduksjonsprogram | CC BY 4.0
+topic: Arbeid | Work
+
+== A2
+title: Mange ukrainere har fått jobb i Norge
+Russland angrep Ukraina i 2022.
+Etter det kom mange flyktninger fra Ukraina til Norge.
+Mange av dem har vært med i et program for flyktninger.
+Der lærer de norsk og om livet i Norge.
+Programmet skal også gjøre dem klare for jobb eller skole.
+SSB har sett på folk som er ferdige med programmet.
+Rundt 65 av 100 hadde jobb i september 2026.
+Litt over halvparten av dem jobbet full tid.
+I Tromsø hadde over 75 av 100 jobb.
+-- glosses
+ukrainere = ukrainer | Ukrainians
+fått = få | got
+jobb = jobb | job / work
+norge = Norge | Norway
+russland = Russland | Russia
+angrep = angripe | attacked
+ukraina = Ukraina | Ukraine
+flyktninger = flyktning | refugees
+med = med | with (være med i = take part in)
+program = program | programme
+lærer = lære | learn
+om = om | about
+livet = liv | the life
+programmet = program | the programme
+skal = skulle | is meant to
+gjøre = gjøre | make
+klare = klar | ready
+skole = skole | school
+ssb = SSB | Statistics Norway
+sett = se | looked (sett på = looked at)
+på = på | at (se på = look at)
+ferdige = ferdig | finished
+litt = litt | a little
+over = over | more than
+halvparten = halvpart | half
+jobbet = jobbe | worked
+full = full | full (full tid = full-time)
+tid = tid | time (full tid = full-time)
+tromsø = Tromsø | Tromsø
+
+== B1
+title: Nesten to av tre har jobb etter introduksjonsprogrammet
+Etter at Russland invaderte Ukraina i 2022, har mange ukrainere fått opphold i Norge.
+Mange av dem har deltatt i introduksjonsprogrammet.
+Programmet skal gi dem grunnleggende norskkunnskaper og forberede dem på arbeid eller utdanning.
+SSB har undersøkt hvordan det går med ukrainere som har avsluttet programmet.
+I september 2026 var nesten 65 prosent av dem i jobb.
+I januar 2023 var tallet under 30 prosent.
+En høyere andel menn enn kvinner har jobb, men forskjellen har blitt mindre.
+Litt over halvparten av dem som har jobb, jobber heltid.
+Det gjelder rundt 40 prosent av kvinnene og nesten 70 prosent av mennene.
+Blant de ti kommunene med flest ukrainere har Tromsø den høyeste andelen i jobb, over 75 prosent.
+-- glosses
+jobb = jobb | job / work
+introduksjonsprogrammet = introduksjonsprogram | the introduction programme
+russland = Russland | Russia
+invaderte = invadere | invaded
+ukraina = Ukraina | Ukraine
+ukrainere = ukrainer | Ukrainians
+fått = få | got
+opphold = opphold | residence permit
+norge = Norge | Norway
+dem = de | them (dem som = those who)
+deltatt = delta | taken part
+programmet = program | the programme
+skal = skulle | is meant to
+grunnleggende = grunnleggende | basic
+norskkunnskaper = norskkunnskap | Norwegian skills
+forberede = forberede | prepare
+på = på | for (forberede på = prepare for)
+arbeid = arbeid | work
+utdanning = utdanning | education
+ssb = SSB | Statistics Norway
+undersøkt = undersøke | studied
+går = gå | goes (hvordan det går = how it goes)
+med = med | with
+avsluttet = avslutte | finished
+tallet = tall | the number
+under = under | below
+andel = andel | share
+menn = mann | men
+kvinner = kvinne | women
+forskjellen = forskjell | the difference
+litt = litt | a little
+over = over | more than
+halvparten = halvpart | half
+heltid = heltid | full-time
+gjelder = gjelde | applies to
+rundt = rundt | about / around
+kvinnene = kvinne | the women
+mennene = mann | the men
+blant = blant | among
+de = de | the
+flest = mange | most
+tromsø = Tromsø | Tromsø
+høyeste = høy | highest
+andelen = andel | the share
+
+== B2
+title: Halvparten av ukrainerne i jobb arbeider heltid
+Om lag 65 prosent av flyktningene fra Ukraina var i jobb etter endt introduksjonsprogram, viser tall fra SSB.
+Litt over halvparten av disse jobbet heltid.
+Etter Russlands fullskala invasjon av Ukraina i 2022 har mange ukrainere fått opphold i Norge med midlertidig kollektiv beskyttelse.
+Introduksjonsprogrammet skal gi deltakerne grunnleggende ferdigheter i norsk og innsikt i norsk samfunnsliv, og forberede dem til arbeid eller utdanning.
+Drøyt 41 500 ukrainere hadde avsluttet programmet innen utgangen av andre kvartal 2026, og i overkant av 34 500 av dem bodde fortsatt i Norge i september.
+Differansen skyldes i stor grad utvandring.
+Andelen i jobb har økt jevnt, fra knapt 30 prosent i januar 2023.
+Andelen menn i jobb er høyere enn andelen kvinner, men forskjellen har blitt mindre.
+Blant kvinnelige lønnstakere jobbet rundt 40 prosent heltid, mot nesten 70 prosent for mennene.
+Blant de ti kommunene med flest bosatte tidligere deltakere har Tromsø fremdeles høyest andel i jobb, drøyt 75 prosent.
+-- glosses
+halvparten = halvpart | half
+ukrainerne = ukrainer | the Ukrainians
+jobb = jobb | job / work
+arbeider = arbeide | work
+heltid = heltid | full-time
+om = om | about (om lag = about)
+lag = lag | (om lag = about)
+flyktningene = flyktning | the refugees
+ukraina = Ukraina | Ukraine
+endt = ende | finished
+introduksjonsprogram = introduksjonsprogram | introduction programme
+tall = tall | figures
+ssb = SSB | Statistics Norway
+litt = litt | a little
+over = over | more than
+jobbet = jobbe | worked
+russlands = Russland | Russia's
+fullskala = fullskala | full-scale
+invasjon = invasjon | invasion
+ukrainere = ukrainer | Ukrainians
+fått = få | got
+opphold = opphold | residence permit
+norge = Norge | Norway
+midlertidig = midlertidig | temporary
+kollektiv = kollektiv | collective
+beskyttelse = beskyttelse | protection
+introduksjonsprogrammet = introduksjonsprogram | the introduction programme
+skal = skulle | is meant to
+deltakerne = deltaker | the participants
+grunnleggende = grunnleggende | basic
+ferdigheter = ferdighet | skills
+innsikt = innsikt | insight
+samfunnsliv = samfunnsliv | society / social life
+forberede = forberede | prepare
+til = til | for (forberede til = prepare for)
+arbeid = arbeid | work
+utdanning = utdanning | education
+drøyt = drøyt | just over
+avsluttet = avslutte | finished
+programmet = program | the programme
+utgangen = utgang | the end
+andre = annen | second
+kvartal = kvartal | quarter
+overkant = overkant | (i overkant av = just over)
+bodde = bo | lived
+differansen = differanse | the difference
+skyldes = skyldes | is due to
+stor = stor | great (i stor grad = largely)
+grad = grad | degree (i stor grad = largely)
+utvandring = utvandring | emigration
+andelen = andel | the share
+økt = øke | increased
+jevnt = jevn | steadily
+knapt = knapt | just under
+menn = mann | men
+kvinner = kvinne | women
+forskjellen = forskjell | the difference
+blant = blant | among
+kvinnelige = kvinnelig | female
+lønnstakere = lønnstaker | employees
+rundt = rundt | about / around
+mot = mot | compared to
+mennene = mann | the men
+de = de | the
+kommunene = kommune | the municipalities
+flest = mange | most
+bosatte = bosatt | resident
+tidligere = tidligere | former
+deltakere = deltaker | participants
+tromsø = Tromsø | Tromsø
+fremdeles = fremdeles | still
+høyest = høy | highest
+andel = andel | share
