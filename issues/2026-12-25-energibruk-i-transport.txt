@@ -1,0 +1,182 @@
+id: 2026-12-25-energibruk-i-transport
+date: 2026-12-25
+source: SSB | Energibruk i transport: målsetninger, utvikling og ladebehov | https://www.ssb.no/transport-og-reiseliv/landtransport/artikler/energibruk-i-transport-malsetninger-utvikling-og-ladebehov | CC BY 4.0
+topic: Transport | Transport
+
+== A2
+title: Flere biler går på strøm
+Mange biler i Norge går på strøm.
+I 2025 hadde én av tre personbiler en elmotor.
+Nesten alle nye biler var elbiler.
+Det er billigere å kjøre med strøm enn med bensin og diesel.
+Noe av drivstoffet er laget av avfall, for eksempel brukt matolje.
+Derfor slipper biltrafikken ut mindre gass som er dårlig for klimaet.
+Bare fire av hundre lastebiler hadde elmotor i 2025.
+En stor lastebil bruker mye mer diesel per kilometer enn en vanlig bil.
+-- glosses
+biler = bil | cars
+går = gå | run (går på strøm = run on electricity)
+på = på | on (går på strøm = run on electricity)
+strøm = strøm | electricity
+personbiler = personbil | passenger cars
+elmotor = elmotor | electric motor
+elbiler = elbil | electric cars
+billigere = billig | cheaper
+kjøre = kjøre | drive
+bensin = bensin | petrol
+diesel = diesel | diesel
+drivstoffet = drivstoff | the fuel
+laget = lage | made
+avfall = avfall | waste
+for = for | for (for eksempel = for example)
+eksempel = eksempel | example (for eksempel = for example)
+brukt = bruke | used
+matolje = matolje | cooking oil
+slipper = slippe | lets (slipper ut = emits)
+ut = ut | out (slipper ut = emits)
+biltrafikken = biltrafikk | the road traffic
+gass = gass | gas
+dårlig = dårlig | bad
+klimaet = klima | the climate
+lastebiler = lastebil | lorries
+lastebil = lastebil | lorry
+per = per | per
+kilometer = kilometer | kilometre
+vanlig = vanlig | ordinary
+bil = bil | car
+
+== B1
+title: Elbiler gir mindre utslipp fra veitrafikken
+Fra 2015 til 2025 gikk bruken av fossilt drivstoff i veitransporten ned med 33 prosent.
+Grunnen er at flere biler går på strøm, og at det brukes mer biodrivstoff.
+I 2025 hadde rundt én av tre personbiler elmotor.
+Av alle personbiler som ble registrert for første gang i 2025, var 95 prosent elbiler.
+En analyse fra SSB viser at utslippene fra veitrafikken ville vært 31 prosent høyere i 2025 hvis elbilene og de ladbare hybridbilene hadde gått på bensin og diesel.
+For lastebiler går overgangen til strøm tregere.
+Bare 4 prosent av lastebilene hadde elmotor, mens 17 prosent av bussene hadde det.
+Statens vegvesen venter at veitrafikken kan bli nesten utslippsfri rundt 2040, hvis tiltakene i Nasjonal transportplan fortsetter.
+-- glosses
+elbiler = elbil | electric cars
+gir = gi | give (gir mindre utslipp = lead to lower emissions)
+utslipp = utslipp | emissions
+veitrafikken = veitrafikk | the road traffic
+gikk = gå | went (gikk ned = fell)
+bruken = bruk | the use
+fossilt = fossil | fossil
+drivstoff = drivstoff | fuel
+veitransporten = veitransport | road transport
+med = med | by (ned med 33 prosent = down by 33 percent)
+grunnen = grunn | the reason
+biler = bil | cars
+går = gå | runs / goes (går på strøm = run on electricity)
+på = på | on (går på strøm = run on electricity)
+strøm = strøm | electricity
+det = det | it / there (det brukes = is used)
+brukes = bruke | is used
+biodrivstoff = biodrivstoff | biofuel
+personbiler = personbil | passenger cars
+elmotor = elmotor | an electric motor
+registrert = registrere | registered
+for = for | for (for første gang = for the first time)
+gang = gang | time (for første gang = for the first time)
+analyse = analyse | analysis
+ssb = SSB | Statistics Norway
+utslippene = utslipp | the emissions
+vært = være | been (ville vært = would have been)
+elbilene = elbil | the electric cars
+de = de | the (de ladbare = the plug-in)
+ladbare = ladbar | plug-in
+hybridbilene = hybridbil | the hybrid cars
+gått = gå | run (hadde gått på = had run on)
+bensin = bensin | petrol
+diesel = diesel | diesel
+lastebiler = lastebil | lorries
+overgangen = overgang | the switch
+tregere = treg | more slowly
+lastebilene = lastebil | the lorries
+bussene = buss | the buses
+statens = stat | the State's (Statens vegvesen = Norwegian Public Roads Administration)
+vegvesen = vegvesen | roads authority (Statens vegvesen = Norwegian Public Roads Administration)
+venter = vente | expects
+utslippsfri = utslippsfri | emission-free
+tiltakene = tiltak | the measures
+nasjonal = nasjonal | National (Nasjonal transportplan = National Transport Plan)
+transportplan = transportplan | Transport Plan
+fortsetter = fortsette | continue
+
+== B2
+title: Bruken av fossilt drivstoff på veiene har falt med en tredel
+Overgangen til strøm og økt bruk av biodrivstoff har bidratt til at forbruket av fossile brensler i veitransporten gikk ned med 33 prosent fra 2015 til 2025.
+I 2025 hadde rundt én av tre personbiler elmotor, mens elektrifiseringen går tregere for lastebiler.
+Samme år utgjorde elbiler rundt 95 prosent av alle førstegangsregistrerte personbiler i Norge.
+Det skyldes blant annet at elbilene stadig blir bedre, at rekkevidden har økt, og at det er billigere å kjøre på strøm enn på bensin eller diesel.
+En analyse fra SSB viser at klimagassutslippene fra veitrafikken i 2025 ville vært 31 prosent høyere dersom elbiler og ladbare hybridbiler hadde vært erstattet av kjøretøy på bensin og diesel.
+I 2025 stod tungtrafikken for rundt 35 prosent av utslippene fra veitrafikken, selv om norske lastebiler og busser bare står for rundt 5 til 6 prosent av kjørelengdene.
+Statens vegvesen forventer at veitrafikken kan bli tilnærmet utslippsfri rundt 2040, forutsatt at virkemidlene i Nasjonal transportplan videreføres.
+-- glosses
+bruken = bruk | the use
+fossilt = fossil | fossil
+drivstoff = drivstoff | fuel
+på = på | on (kjøre på strøm = run on electricity)
+veiene = vei | the roads
+falt = falle | fallen
+med = med | by (ned med 33 prosent = down by 33 percent)
+tredel = tredel | third
+overgangen = overgang | the switch
+strøm = strøm | electricity
+økt = øke | increased
+bruk = bruk | use
+biodrivstoff = biodrivstoff | biofuel
+bidratt = bidra | contributed (bidratt til = contributed to)
+forbruket = forbruk | the consumption
+fossile = fossil | fossil
+brensler = brensel | fuels
+veitransporten = veitransport | road transport
+gikk = gå | went (gikk ned = fell)
+personbiler = personbil | passenger cars
+elmotor = elmotor | an electric motor
+elektrifiseringen = elektrifisering | the electrification
+tregere = treg | more slowly
+lastebiler = lastebil | lorries
+utgjorde = utgjøre | made up
+elbiler = elbil | electric cars
+førstegangsregistrerte = førstegangsregistrert | registered for the first time
+skyldes = skyldes | is due to
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+elbilene = elbil | the electric cars
+stadig = stadig | steadily (stadig bedre = better and better)
+bedre = god | better
+rekkevidden = rekkevidde | the range
+billigere = billig | cheaper
+kjøre = kjøre | drive / run
+bensin = bensin | petrol
+diesel = diesel | diesel
+analyse = analyse | analysis
+ssb = SSB | Statistics Norway
+klimagassutslippene = klimagassutslipp | the greenhouse gas emissions
+veitrafikken = veitrafikk | road traffic
+vært = være | been (ville vært = would have been)
+dersom = dersom | if
+ladbare = ladbar | plug-in
+hybridbiler = hybridbil | hybrid cars
+erstattet = erstatte | replaced
+kjøretøy = kjøretøy | vehicles
+stod = stå | accounted (stod for = accounted for)
+tungtrafikken = tungtrafikk | heavy traffic
+utslippene = utslipp | the emissions
+selv = selv | even (selv om = even though)
+om = om | though (selv om = even though)
+busser = buss | buses
+står = stå | account (står for = account for)
+kjørelengdene = kjørelengde | the distances driven
+statens = stat | the State's (Statens vegvesen = Norwegian Public Roads Administration)
+vegvesen = vegvesen | roads authority (Statens vegvesen = Norwegian Public Roads Administration)
+forventer = forvente | expects
+tilnærmet = tilnærmet | nearly
+utslippsfri = utslippsfri | emission-free
+forutsatt = forutsatt | provided (forutsatt at = provided that)
+virkemidlene = virkemiddel | the policy measures
+nasjonal = nasjonal | National (Nasjonal transportplan = National Transport Plan)
+transportplan = transportplan | Transport Plan
+videreføres = videreføre | are continued
