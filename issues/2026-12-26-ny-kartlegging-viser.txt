@@ -1,0 +1,194 @@
+id: 2026-12-26-ny-kartlegging-viser
+date: 2026-12-26
+source: regjeringen.no | Ny kartlegging viser store forskjeller i marginer på matvarer | https://www.regjeringen.no/no/aktuelt/ny-kartlegging-viser-store-forskjeller-i-marginer-pa-matvarer/id3198052/ | NLOD 2.0
+topic: Matpriser | Food prices
+
+== A2
+title: Hvor mye tjener butikkene på maten?
+Maten i butikken er dyr.
+Regjeringen vil vite mer om matprisene.
+Derfor har Konkurransetilsynet sett på hvor mye butikkene tjener på maten.
+De så på årene fra 2020 til 2025.
+Butikkene har også varer med sitt eget merke.
+På mange av disse varene taper butikkene penger.
+Det gjelder kjøtt, kylling og sjømat.
+Men på godteri, sjokolade og snacks er det mye penger å tjene.
+Regjeringen vil ha bedre konkurranse mellom butikkene.
+Da kan maten bli billigere over tid.
+-- glosses
+hvor = hvor | how (hvor mye = how much)
+tjener = tjene | earn
+butikkene = butikk | the stores
+på = på | on / at (se på = look at)
+maten = mat | the food
+butikken = butikk | the store
+dyr = dyr | expensive
+vite = vite | know
+matprisene = matpris | the food prices
+konkurransetilsynet = Konkurransetilsynet | the Norwegian Competition Authority
+sett = se | looked (sett på = looked at)
+så = se | looked (så på = looked at)
+varer = vare | goods / products
+eget = egen | own
+merke = merke | brand
+varene = vare | the products
+taper = tape | lose
+penger = penger | money
+det = det | that / there (er det = there is)
+gjelder = gjelde | applies to (det gjelder = it is about)
+kjøtt = kjøtt | meat
+kylling = kylling | chicken
+sjømat = sjømat | seafood
+godteri = godteri | sweets / candy
+sjokolade = sjokolade | chocolate
+snacks = snacks | snacks
+tjene = tjene | earn / make
+bedre = god | better
+konkurranse = konkurranse | competition
+billigere = billig | cheaper
+over = over | over (over tid = over time)
+
+== B1
+title: Store forskjeller i marginer på matvarer
+Konkurransetilsynet har undersøkt hvor mye leverandører og dagligvarekjeder tjener på matvarer.
+Marginen er det man tjener på en vare.
+Undersøkelsen gjelder årene fra 2020 til 2025.
+Den viser store forskjeller mellom ulike matvarer.
+Noen produkter selges med tap, mens andre har høye marginer.
+Marginene på merkevarene har gått ned.
+Marginene på kjedenes egne merkevarer har økt, men de er fortsatt lavere enn for andre merkevarer.
+Kjedene selger mange av sine egne kjøtt-, kylling- og sjømatvarer med tap.
+Sukkervarer, sjokolade og snacks har derimot høye marginer.
+Næringsminister Cecilie Myrseth sier at regjeringen har satt i gang flere tiltak for å få bedre konkurranse i dagligvarebransjen.
+Hun sier at dette over tid kan bidra til lavere priser og bedre utvalg.
+-- glosses
+forskjeller = forskjell | differences
+i = i | in (i gang = going)
+marginer = margin | margins
+på = på | on (tjene på = earn on)
+matvarer = matvare | food products
+konkurransetilsynet = Konkurransetilsynet | the Norwegian Competition Authority
+undersøkt = undersøke | examined
+hvor = hvor | how (hvor mye = how much)
+leverandører = leverandør | suppliers
+dagligvarekjeder = dagligvarekjede | grocery chains
+tjener = tjene | earn
+marginen = margin | the margin
+det = det | what (det man tjener = what you earn)
+man = man | one / you
+vare = vare | product
+undersøkelsen = undersøkelse | the study
+gjelder = gjelde | covers
+ulike = ulik | different
+produkter = produkt | products
+selges = selge | are sold
+tap = tap | loss (med tap = at a loss)
+høye = høy | high
+marginene = margin | the margins
+merkevarene = merkevare | the brand-name goods
+gått = gå | gone (gått ned = gone down)
+kjedenes = kjede | the chains'
+egne = egen | own
+merkevarer = merkevare | brand-name goods
+økt = øke | increased
+kjedene = kjede | the chains
+selger = selge | sell
+kjøtt = kjøtt | meat (kjøtt-, kylling- og sjømatvarer = meat, chicken and seafood products)
+kylling = kylling | chicken
+sjømatvarer = sjømatvare | seafood products
+sukkervarer = sukkervare | sweets / sugary goods
+sjokolade = sjokolade | chocolate
+snacks = snacks | snacks
+derimot = derimot | on the other hand
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+satt = sette | set (satt i gang = started)
+gang = gang | motion (i gang = going)
+tiltak = tiltak | measures
+bedre = god | better
+konkurranse = konkurranse | competition
+dagligvarebransjen = dagligvarebransje | the grocery industry
+over = over | over (over tid = over time)
+bidra = bidra | contribute
+priser = pris | prices
+utvalg = utvalg | selection / choice
+
+== B2
+title: Ny kartlegging viser store forskjeller i marginer på matvarer
+Marginene på merkevarene i butikken har gått ned, mens marginene på kjedenes egne merkevarer har økt.
+De er likevel fortsatt lavere enn marginene på andre merkevarer.
+Det viser en kartlegging som Konkurransetilsynet har gjort på oppdrag fra Nærings- og fiskeridepartementet.
+Tilsynet har undersøkt marginene hos leverandører og dagligvarekjeder i perioden 2020 til 2025.
+Kartleggingen viser at noen produkter selges med tap, mens andre har høye marginer.
+Produkter med en bruttomargin på over 50 prosent sto for 12 prosent av omsetningen i perioden.
+En stor del av kjedenes egne merkevarer er solgt med tap i kategoriene kjøtt, kylling og sjømat.
+Marginene er derimot høye på sukkervarer, sjokolade og snacks.
+Næringsminister Cecilie Myrseth sier at høye matpriser merkes godt på folks lommebok.
+Hun sier at regjeringen har satt i gang en rekke tiltak for å styrke konkurransen i dagligvarebransjen.
+Dette kan på sikt bidra til lavere matvarepriser og bedre utvalg, mener hun.
+-- glosses
+kartlegging = kartlegging | survey / mapping
+forskjeller = forskjell | differences
+i = i | in (i gang = going)
+marginer = margin | margins
+på = på | on / of (på oppdrag = on assignment, på sikt = in the long run)
+matvarer = matvare | food products
+marginene = margin | the margins
+merkevarene = merkevare | the brand-name goods
+butikken = butikk | the store
+gått = gå | gone (gått ned = gone down)
+kjedenes = kjede | the chains'
+egne = egen | own
+merkevarer = merkevare | brand-name goods
+økt = øke | increased
+gjort = gjøre | done / carried out
+oppdrag = oppdrag | assignment
+konkurransetilsynet = Konkurransetilsynet | the Norwegian Competition Authority
+nærings = næring | trade and industry (Nærings- og fiskeridepartementet = Ministry of Trade, Industry and Fisheries)
+fiskeridepartementet = fiskeridepartement | fisheries ministry (Nærings- og fiskeridepartementet = Ministry of Trade, Industry and Fisheries)
+tilsynet = tilsyn | the authority
+undersøkt = undersøke | examined
+leverandører = leverandør | suppliers
+dagligvarekjeder = dagligvarekjede | grocery chains
+perioden = periode | the period
+kartleggingen = kartlegging | the survey
+produkter = produkt | products
+selges = selge | are sold
+tap = tap | loss (med tap = at a loss)
+høye = høy | high
+bruttomargin = bruttomargin | gross margin
+sto = stå | stood (sto for = accounted for)
+for = for | for (sto for = accounted for)
+omsetningen = omsetning | the turnover / sales
+del = del | part
+solgt = selge | sold
+kategoriene = kategori | the categories
+kjøtt = kjøtt | meat
+kylling = kylling | chicken
+sjømat = sjømat | seafood
+derimot = derimot | on the other hand
+sukkervarer = sukkervare | sweets / sugary goods
+sjokolade = sjokolade | chocolate
+snacks = snacks | snacks
+næringsminister = næringsminister | Minister of Trade and Industry
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+matpriser = matpris | food prices
+merkes = merke | are felt
+godt = god | clearly / strongly
+folks = folk | people's
+lommebok = lommebok | wallet
+satt = sette | set (satt i gang = started)
+gang = gang | motion (i gang = going)
+rekke = rekke | series (en rekke = a number of)
+tiltak = tiltak | measures
+styrke = styrke | strengthen
+konkurransen = konkurranse | the competition
+dagligvarebransjen = dagligvarebransje | the grocery industry
+sikt = sikt | term (på sikt = in the long run)
+bidra = bidra | contribute
+matvarepriser = matvarepris | food prices
+bedre = god | better
+utvalg = utvalg | selection / choice
+mener = mene | believes / thinks
