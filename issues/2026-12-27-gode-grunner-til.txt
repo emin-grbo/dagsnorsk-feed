@@ -1,0 +1,185 @@
+id: 2026-12-27-gode-grunner-til
+date: 2026-12-27
+source: regjeringen.no | Gode grunner til å velge norsk juletre | https://www.regjeringen.no/no/aktuelt/gode-grunner-til-a-velge-norsk-juletre/id3198025/ | NLOD 2.0
+topic: Jul | Christmas
+
+== A2
+title: Velg et norsk juletre
+Mange kjøper et juletre før jul.
+Regjeringen sier at et norsk juletre er et godt valg.
+Da støtter du norske bønder.
+Det gir arbeid i Norge.
+Et ekte tre kan være bedre for miljøet enn et tre av plast.
+Når jula er over, kan treet bli til jord.
+Et ekte tre lukter godt.
+Noen familier hogger sitt eget juletre.
+Se etter merket «Nyt Norge» på treet.
+Da vet du at treet er plantet og dyrket i Norge.
+-- glosses
+velg = velge | choose!
+juletre = juletre | Christmas tree
+kjøper = kjøpe | buy
+jul = jul | Christmas
+valg = valg | choice
+støtter = støtte | support
+bønder = bonde | farmers
+arbeid = arbeid | work / jobs
+ekte = ekte | real
+tre = tre | tree
+bedre = god | better
+miljøet = miljø | the environment
+plast = plast | plastic
+jula = jul | Christmas
+over = over | over / finished
+treet = tre | the tree
+til = til | into (bli til = turn into)
+jord = jord | soil
+lukter = lukte | smells
+familier = familie | families
+hogger = hogge | cut down
+eget = egen | own
+se = se | look! (se etter = look for)
+etter = etter | for (se etter = look for)
+merket = merke | the label
+nyt = nyte | enjoy (Nyt Norge = a label)
+plantet = plante | planted
+dyrket = dyrke | grown
+
+== B1
+title: Fem grunner til å velge et norsk juletre
+Regjeringen gir fem gode grunner til å velge et norsk juletre.
+Når du kjøper et norsk tre, støtter du norske bønder og lokale arbeidsplasser.
+Ekte juletrær binder CO₂ mens de vokser.
+Når jula er over, kan de komposteres.
+Et lokalt juletre kan også være et bedre valg for miljøet enn et plasttre.
+Duften av fersk gran eller furu gir en julestemning som et plasttre ikke kan gi.
+Å velge eller hogge sitt eget juletre er en kjær tradisjon som samler familien.
+Siden 2023 har norske juletrær fått merket Nyt Norge.
+Merket viser at treet er plantet og dyrket i Norge, etter norske regler.
+Med dette merket kan du være trygg på at treet er norsk.
+-- glosses
+grunner = grunn | reasons
+velge = velge | choose
+juletre = juletre | Christmas tree
+kjøper = kjøpe | buy
+tre = tre | tree
+støtter = støtte | support
+bønder = bonde | farmers
+lokale = lokal | local
+arbeidsplasser = arbeidsplass | jobs
+ekte = ekte | real
+juletrær = juletre | Christmas trees
+binder = binde | absorb / store
+co₂ = CO₂ | CO₂ (carbon dioxide)
+vokser = vokse | grow
+jula = jul | Christmas
+over = over | over / finished
+komposteres = kompostere | be composted
+lokalt = lokal | local
+bedre = god | better
+valg = valg | choice
+miljøet = miljø | the environment
+plasttre = plasttre | plastic tree
+duften = duft | the scent
+fersk = fersk | fresh
+gran = gran | spruce
+furu = furu | pine
+julestemning = julestemning | Christmas mood
+hogge = hogge | cut down
+eget = egen | own
+kjær = kjær | dear / beloved
+tradisjon = tradisjon | tradition
+samler = samle | brings together
+familien = familie | the family
+siden = siden | since
+fått = få | got
+merket = merke | the label
+nyt = nyte | enjoy (Nyt Norge = a label)
+treet = tre | the tree
+plantet = plante | planted
+dyrket = dyrke | grown
+etter = etter | according to
+regler = regel | rules
+trygg = trygg | sure / safe
+på = på | of (trygg på = sure of)
+
+== B2
+title: Gode grunner til å velge norsk juletre
+Ved å kjøpe et norsk juletre støtter du den norske bonden og bidrar til lokale arbeidsplasser og verdiskaping.
+Det skriver departementet for landbruk og mat, som trekker fram fem gode grunner.
+Ekte juletrær binder CO₂ mens de vokser, og kan komposteres når julen er over.
+Et lokalprodusert juletre kan også være et godt miljøvalg sammenlignet med et plasttre.
+Duften av fersk gran eller furu skaper en julestemning som et plasttre ikke kan erstatte.
+Å velge eller hogge sitt eget juletre er en kjær tradisjon som samler familien og skaper gode juleminner.
+Nyt Norge er opprinnelsesmerket for norsk mat, drikke, blomster og planter.
+Merkeordningen forvaltes av Stiftelsen Norsk Mat og gjør det enklere for forbrukerne å velge norske produkter.
+Siden 2023 har norske juletrær blitt merket med Nyt Norge.
+Nyt Norge-merket garanterer at treet er plantet og dyrket i Norge, etter norske regler.
+Når juletreet har Nyt Norge-merket, kan du være trygg på at treet har norsk opprinnelse.
+-- glosses
+grunner = grunn | reasons
+velge = velge | choose
+juletre = juletre | Christmas tree
+kjøpe = kjøpe | buy
+støtter = støtte | support
+bonden = bonde | the farmer
+bidrar = bidra | contribute
+lokale = lokal | local
+arbeidsplasser = arbeidsplass | jobs
+verdiskaping = verdiskaping | value creation
+skriver = skrive | writes
+departementet = departement | the ministry
+landbruk = landbruk | agriculture
+mat = mat | food
+trekker = trekke | pulls (trekker fram = highlights)
+fram = fram | forward (trekker fram = highlights)
+ekte = ekte | real
+juletrær = juletre | Christmas trees
+binder = binde | absorb / store
+co₂ = CO₂ | CO₂ (carbon dioxide)
+vokser = vokse | grow
+komposteres = kompostere | be composted
+julen = jul | Christmas
+over = over | over / finished
+lokalprodusert = lokalprodusert | locally produced
+miljøvalg = miljøvalg | environmental choice
+sammenlignet = sammenligne | compared (sammenlignet med = compared with)
+plasttre = plasttre | plastic tree
+duften = duft | the scent
+fersk = fersk | fresh
+gran = gran | spruce
+furu = furu | pine
+skaper = skape | creates
+julestemning = julestemning | Christmas mood
+erstatte = erstatte | replace
+hogge = hogge | cut down
+eget = egen | own
+kjær = kjær | dear / beloved
+tradisjon = tradisjon | tradition
+samler = samle | brings together
+familien = familie | the family
+juleminner = juleminne | Christmas memories
+nyt = nyte | enjoy (Nyt Norge = the Enjoy Norway label)
+opprinnelsesmerket = opprinnelsesmerke | the origin label
+drikke = drikke | drink
+blomster = blomst | flowers
+planter = plante | plants
+merkeordningen = merkeordning | the labelling scheme
+forvaltes = forvalte | is managed
+stiftelsen = stiftelse | the foundation (Stiftelsen Norsk Mat)
+enklere = enkel | easier
+forbrukerne = forbruker | the consumers
+produkter = produkt | products
+siden = siden | since
+merket = merke | marked
+norge-merket = Norge-merke | Norway label (Nyt Norge-merket = the Enjoy Norway label)
+garanterer = garantere | guarantees
+treet = tre | the tree
+plantet = plante | planted
+dyrket = dyrke | grown
+etter = etter | according to
+regler = regel | rules
+juletreet = juletre | the Christmas tree
+trygg = trygg | sure / safe
+på = på | of (trygg på = sure of)
+opprinnelse = opprinnelse | origin
