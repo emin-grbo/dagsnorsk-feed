@@ -1,0 +1,177 @@
+id: 2026-12-28-69-prosent-av
+date: 2026-12-28
+source: SSB | 69 prosent av strandsonen er tilgjengelig | https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen/artikler/69-prosent-av-strandsonen-er-tilgjengelig | CC BY 4.0
+topic: Natur | Nature
+
+== A2
+title: Mye av kysten er åpen for folk
+Norge har en lang kyst.
+SSB har sett på området nær sjøen, opp til 100 meter fra vannet.
+Omtrent 69 prosent av dette området er åpent for folk.
+Der kan du gå tur eller sitte.
+Det er ingen hus, åkre eller veier like ved.
+Finnmark har mest åpent område, 89 prosent.
+Oslo har 31 prosent og Akershus 28 prosent.
+Det står omtrent 538 000 bygninger nær sjøen i Norge.
+Siden 2015 er det blitt 7 prosent flere.
+-- glosses
+kysten = kyst | the coast
+åpen = åpen | open
+kyst = kyst | coast
+ssb = SSB | Statistics Norway
+sett = se | looked (sett på = looked at)
+på = på | at (se på = look at)
+området = område | the area
+nær = nær | near
+sjøen = sjø | the sea
+opp = opp | up (opp til = up to)
+meter = meter | metres
+vannet = vann | the water
+åpent = åpen | open
+gå = gå | go (gå tur = go for a walk)
+tur = tur | walk (gå tur = go for a walk)
+sitte = sitte | sit
+det = det | there (det er = there is)
+hus = hus | houses
+åkre = åker | fields
+veier = vei | roads
+like = like | right (like ved = right nearby)
+ved = ved | by (like ved = right nearby)
+finnmark = Finnmark | Finnmark
+område = område | area
+oslo = Oslo | Oslo
+akershus = Akershus | Akershus
+står = stå | stand (det står = there are)
+bygninger = bygning | buildings
+siden = siden | since
+
+== B1
+title: 69 prosent av strandsonen er tilgjengelig
+Strandsonen er området nærmest sjøen, opp til 100 meter fra vannet.
+Ifølge SSB er omtrent 69 prosent av strandsonen langs kysten i prinsippet tilgjengelig for folk.
+Tilgjengelig betyr her at området ligger mer enn 50 meter fra nærmeste bygning og ikke er dyrket mark, vei eller jernbane.
+De siste årene har tilgjengeligheten gått litt ned.
+Forskjellene mellom fylkene er store.
+Finnmark har mest tilgjengelig strandsone, med 89 prosent.
+Oslo har 31 prosent, og Akershus har bare 28 prosent.
+Rundt Oslofjorden er tallet 40 prosent.
+Omtrent 538 000 bygninger står langs kysten.
+Vestland har flest, med omtrent 130 000 bygninger.
+Siden 2015 har antallet bygninger i strandsonen økt med 7 prosent.
+-- glosses
+strandsonen = strandsone | the shoreline zone
+tilgjengelig = tilgjengelig | accessible
+området = område | the area
+nærmest = nær | closest (to)
+sjøen = sjø | the sea
+opp = opp | up (opp til = up to)
+meter = meter | metres
+vannet = vann | the water
+ifølge = ifølge | according to
+ssb = SSB | Statistics Norway
+langs = langs | along
+kysten = kyst | the coast
+prinsippet = prinsipp | principle (i prinsippet = in principle)
+betyr = bety | means
+ligger = ligge | lies / is
+nærmeste = nær | nearest
+bygning = bygning | building
+dyrket = dyrke | cultivated (dyrket mark = farmland)
+mark = mark | land (dyrket mark = farmland)
+vei = vei | road
+jernbane = jernbane | railway
+de = den | the (de siste årene = in recent years)
+siste = sist | last (de siste årene = in recent years)
+tilgjengeligheten = tilgjengelighet | the accessibility
+gått = gå | gone (gått ned = gone down)
+litt = litt | a little
+forskjellene = forskjell | the differences
+fylkene = fylke | the counties
+finnmark = Finnmark | Finnmark
+strandsone = strandsone | shoreline zone
+oslo = Oslo | Oslo
+akershus = Akershus | Akershus
+oslofjorden = Oslofjorden | the Oslo Fjord
+tallet = tall | the number
+bygninger = bygning | buildings
+står = stå | stand
+vestland = Vestland | Vestland
+flest = mange | the most
+siden = siden | since
+antallet = antall | the number
+økt = øke | increased
+
+== B2
+title: 69 prosent av strandsonen er tilgjengelig
+Om lag 69 prosent av 100-metersbeltet langs kysten er potensielt tilgjengelig for ferdsel og opphold, viser tall fra SSB.
+Arealet regnes som tilgjengelig når det ligger mer enn 50 meter fra nærmeste bygg og ikke er dyrket mark, vei eller jernbane.
+Tilgjengeligheten har gått svakt ned de siste årene.
+Forskjellene mellom landsdelene er betydelige.
+Finnmark er fylket med mest potensielt tilgjengelig strandsoneareal, med 89 prosent, mens Oslo og Akershus har minst, med henholdsvis 31 og 28 prosent.
+Rundt Oslofjorden er tilgjengeligheten 40 prosent.
+Vestby er kommunen med minst tilgjengelig strandsoneareal der, med 21 prosent, mens Horten har mest, med 55 prosent.
+I Indre Oslofjord er bare 29 prosent av 100-metersbeltet potensielt tilgjengelig.
+Langs kysten står om lag 538 000 bygninger i 100-metersbeltet, flest i Vestland og Nordland.
+Siden 2015 har antallet bygninger i strandsonen økt med 7 prosent.
+Agder og Trøndelag har hatt den største økningen, med 10 prosent hver.
+Av alle bygningene i strandsonen er 23 prosent boliger og 18 prosent fritidsboliger.
+-- glosses
+strandsonen = strandsone | the shoreline zone
+tilgjengelig = tilgjengelig | accessible
+om = om | about (om lag = approximately)
+lag = lag | (om lag = approximately)
+100-metersbeltet = 100-metersbelte | the 100-metre belt
+langs = langs | along
+kysten = kyst | the coast
+potensielt = potensiell | potentially
+ferdsel = ferdsel | travel / movement
+opphold = opphold | staying
+tall = tall | figures
+ssb = SSB | Statistics Norway
+arealet = areal | the area
+regnes = regne | is counted (regnes som = is regarded as)
+som = som | as
+ligger = ligge | lies / is
+meter = meter | metres
+nærmeste = nær | nearest
+bygg = bygg | building
+dyrket = dyrke | cultivated (dyrket mark = farmland)
+mark = mark | land (dyrket mark = farmland)
+vei = vei | road
+jernbane = jernbane | railway
+tilgjengeligheten = tilgjengelighet | the accessibility
+gått = gå | gone (gått ned = gone down)
+svakt = svak | slightly
+de = den | the (de siste årene = in recent years)
+siste = sist | last (de siste årene = in recent years)
+forskjellene = forskjell | the differences
+landsdelene = landsdel | the regions
+betydelige = betydelig | considerable
+finnmark = Finnmark | Finnmark
+fylket = fylke | the county
+strandsoneareal = strandsoneareal | shoreline area
+oslo = Oslo | Oslo
+akershus = Akershus | Akershus
+minst = liten | the least
+henholdsvis = henholdsvis | respectively
+oslofjorden = Oslofjorden | the Oslo Fjord
+vestby = Vestby | Vestby
+kommunen = kommune | the municipality
+horten = Horten | Horten
+indre = indre | inner (Indre Oslofjord = the inner Oslo Fjord)
+oslofjord = Oslofjord | Oslo Fjord (Indre Oslofjord = the inner Oslo Fjord)
+står = stå | stand
+bygninger = bygning | buildings
+flest = mange | most
+vestland = Vestland | Vestland
+nordland = Nordland | Nordland
+siden = siden | since
+antallet = antall | the number
+økt = øke | increased
+agder = Agder | Agder
+trøndelag = Trøndelag | Trøndelag
+største = stor | the biggest
+økningen = økning | the increase
+bygningene = bygning | the buildings
+boliger = bolig | homes
+fritidsboliger = fritidsbolig | holiday homes
