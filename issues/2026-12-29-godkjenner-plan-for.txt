@@ -1,0 +1,197 @@
+id: 2026-12-29-godkjenner-plan-for
+date: 2026-12-29
+source: regjeringen.no | Godkjenner plan for gondol i Vefsn kommune | https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-gondol-i-vefsn-kommune/id3198417/ | NLOD 2.0
+topic: Reiseliv | Tourism
+
+== A2
+title: Vefsn får ja til gondol
+Vefsn er en kommune i Norge.
+Der er det en plan om å bygge en gondol.
+En gondol tar folk opp på fjellet.
+Nå sier regjeringen ja til planen.
+Sametinget var mot planen fordi det er rein på Øyfjellet.
+Derfor er det noen viktige regler.
+Gondolen må være stengt når reinen flytter gjennom området.
+Ingen kan sove på stasjonen på toppen.
+Ministeren håper at gondolen blir bra for byen Mosjøen.
+-- glosses
+vefsn = Vefsn | Vefsn
+gondol = gondol | gondola / cable car
+det = det | there (det er = there is / are)
+plan = plan | plan
+om = om | about / for
+bygge = bygge | build
+fjellet = fjell | the mountain
+planen = plan | the plan
+sametinget = Sametinget | the Sámi Parliament
+mot = mot | against
+rein = rein | reindeer
+øyfjellet = Øyfjellet | Øyfjellet (a mountain)
+regler = regel | rules
+gondolen = gondol | the gondola
+stengt = stengt | closed
+reinen = rein | the reindeer
+flytter = flytte | moves
+området = område | the area
+sove = sove | sleep
+stasjonen = stasjon | the station
+toppen = topp | the top
+ministeren = minister | the minister
+håper = håpe | hopes
+bra = bra | good
+byen = by | the town
+mosjøen = Mosjøen | Mosjøen
+
+== B1
+title: Regjeringen sier ja til gondol i Vefsn
+Regjeringen har godkjent en plan for en gondol i Vefsn kommune.
+Kommunal- og distriktsminister Bjørnar Skjæran håper at gondolen vil bidra til utvikling både i Mosjøen og i reiselivet i regionen.
+Saken kom til departementet fordi Sametinget var imot planen.
+Sametinget mener at reindriften på Øyfjellet allerede er sterkt berørt av et vindkraftverk.
+Derfor ønsket Sametinget ikke nye tiltak som kan gjøre situasjonen verre.
+Nå har departementet bestemt at gondolen må følge noen regler.
+Gondolen skal være stengt når reinen flytter gjennom eller øst for vindkraftverket.
+Ingen får overnatte på toppstasjonen.
+Toppstasjonen skal bare bygges når det ikke er planlagt reindrift i området.
+Skjæran er glad for løsningen.
+-- glosses
+gondol = gondol | gondola / cable car
+vefsn = Vefsn | Vefsn
+godkjent = godkjenne | approved
+plan = plan | plan
+for = for | for (øst for = east of, glad for = happy about)
+kommunal = kommunal | municipal / local government
+distriktsminister = distriktsminister | minister of regional affairs
+bjørnar = Bjørnar | Bjørnar
+skjæran = Skjæran | Skjæran
+håper = håpe | hopes
+gondolen = gondol | the gondola
+vil = ville | will
+bidra = bidra | contribute
+utvikling = utvikling | development
+både = både | both
+mosjøen = Mosjøen | Mosjøen
+reiselivet = reiseliv | the tourism industry
+regionen = region | the region
+saken = sak | the case
+departementet = departement | the ministry
+sametinget = Sametinget | the Sámi Parliament
+imot = imot | against
+planen = plan | the plan
+mener = mene | thinks / believes
+reindriften = reindrift | the reindeer herding
+øyfjellet = Øyfjellet | Øyfjellet (a mountain)
+sterkt = sterk | strongly
+berørt = berøre | affected
+av = av | by
+vindkraftverk = vindkraftverk | wind farm
+ønsket = ønske | wanted
+tiltak = tiltak | projects / measures
+gjøre = gjøre | make
+situasjonen = situasjon | the situation
+verre = ille | worse
+bestemt = bestemme | decided
+følge = følge | follow
+regler = regel | rules
+skal = skulle | must / shall
+stengt = stengt | closed
+reinen = rein | the reindeer
+flytter = flytte | moves
+øst = øst | east (øst for = east of)
+vindkraftverket = vindkraftverk | the wind farm
+får = få | may / is allowed to
+overnatte = overnatte | stay overnight
+toppstasjonen = toppstasjon | the top station
+bygges = bygge | be built
+det = det | there
+planlagt = planlegge | planned
+reindrift = reindrift | reindeer herding
+området = område | the area
+glad = glad | happy
+løsningen = løsning | the solution
+
+== B2
+title: Departementet godkjenner gondolbane i Vefsn kommune
+Kommunal- og distriktsdepartementet godkjenner detaljreguleringen for Nord Gondol, men med endringer som skal ta hensyn til reindriften på Øyfjellet.
+«Regjeringen gir nå klarsignal for et viktig prosjekt for Vefsn kommune», sier kommunal- og distriktsminister Bjørnar Skjæran.
+Han håper at gondolbanen vil bidra både til utvikling av Mosjøen og til turistbasert næringsutvikling i regionen.
+Planen har vært til behandling i departementet på grunn av en uløst innsigelse fra Sametinget.
+Sametinget har vist til at reindriften er sterkt berørt av Øyfjellet vindkraftverk, og har ikke ønsket nye tiltak som kan forverre situasjonen.
+Departementet har lagt vekt på dette hensynet, og vedtaket inneholder derfor flere avbøtende tiltak.
+Det tillates ikke overnatting på toppstasjonen, og byggingen av den skal skje når det ikke er planlagt reindrift på Øyfjellet/Stortuva.
+Gondolen skal også være stengt når reinen flytter gjennom eller øst for Øyfjellet vindkraftverk.
+Skjæran sier at han er svært glad for at de har funnet en løsning.
+-- glosses
+departementet = departement | the ministry
+godkjenner = godkjenne | approves
+gondolbane = gondolbane | gondola lift
+vefsn = Vefsn | Vefsn
+kommunal = kommunal | municipal / local government
+distriktsdepartementet = distriktsdepartement | the ministry of regional affairs
+detaljreguleringen = detaljregulering | the detailed zoning plan
+for = for | for (øst for = east of, glad for = happy about)
+nord = Nord | North (Nord Gondol = project name)
+gondol = Gondol | Gondola (Nord Gondol = project name)
+endringer = endring | changes
+skal = skulle | are to / must
+ta = ta | take (ta hensyn til = take into account)
+hensyn = hensyn | consideration (ta hensyn til = take into account)
+til = til | to (til behandling = under consideration)
+reindriften = reindrift | the reindeer herding
+på = på | on / at (på grunn av = because of)
+øyfjellet = Øyfjellet | Øyfjellet (a mountain)
+klarsignal = klarsignal | the go-ahead
+prosjekt = prosjekt | project
+distriktsminister = distriktsminister | minister of regional affairs
+bjørnar = Bjørnar | Bjørnar
+skjæran = Skjæran | Skjæran
+håper = håpe | hopes
+gondolbanen = gondolbane | the gondola lift
+vil = ville | will
+bidra = bidra | contribute
+både = både | both
+utvikling = utvikling | development
+av = av | of / by (på grunn av = because of)
+mosjøen = Mosjøen | Mosjøen
+turistbasert = turistbasert | tourism-based
+næringsutvikling = næringsutvikling | business development
+regionen = region | the region
+planen = plan | the plan
+behandling = behandling | consideration (til behandling = under consideration)
+grunn = grunn | reason (på grunn av = because of)
+uløst = uløst | unresolved
+innsigelse = innsigelse | formal objection
+sametinget = Sametinget | the Sámi Parliament
+vist = vise | pointed (vist til = pointed to)
+sterkt = sterk | strongly
+berørt = berøre | affected
+vindkraftverk = vindkraftverk | wind farm
+ønsket = ønske | wanted
+tiltak = tiltak | measures / projects
+forverre = forverre | worsen
+situasjonen = situasjon | the situation
+lagt = legge | put (lagt vekt på = emphasised)
+vekt = vekt | weight (lagt vekt på = emphasised)
+hensynet = hensyn | the consideration / concern
+vedtaket = vedtak | the decision
+inneholder = inneholde | contains
+flere = flere | several
+avbøtende = avbøtende | mitigating
+det = det | there
+tillates = tillate | is allowed
+overnatting = overnatting | overnight stays
+toppstasjonen = toppstasjon | the top station
+byggingen = bygging | the construction
+den = den | it
+skje = skje | happen / take place
+planlagt = planlegge | planned
+reindrift = reindrift | reindeer herding
+øyfjellet/stortuva = Øyfjellet/Stortuva | Øyfjellet/Stortuva (mountain area)
+gondolen = gondol | the gondola
+stengt = stengt | closed
+reinen = rein | the reindeer
+flytter = flytte | moves
+øst = øst | east (øst for = east of)
+glad = glad | happy
+funnet = finne | found
+løsning = løsning | solution

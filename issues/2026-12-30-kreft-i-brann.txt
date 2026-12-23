@@ -1,0 +1,199 @@
+id: 2026-12-30-kreft-i-brann
+date: 2026-12-30
+source: regjeringen.no | Kreft i brann- og feieryrkene tas inn på dagens yrkessykdomsliste | https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/ | NLOD 2.0
+topic: Arbeidsliv | Working life
+
+== A2
+title: Sju typer kreft kommer på en viktig liste
+Noen jobber kan gjøre folk syke.
+Norge har en liste over slike sykdommer.
+Er sykdommen din på listen, kan du ha rett til penger.
+Men sykdommen må komme av jobben.
+Fra 1. januar 2027 er sju typer kreft med på listen.
+Det gjelder folk som slokker branner, og folk som feier piper.
+Listen er mer enn 60 år gammel.
+Regjeringen lager en ny liste, men arbeidet er ikke ferdig.
+Den nye listen skal komme før sommeren 2027.
+-- glosses
+typer = type | types (of)
+kreft = kreft | cancer
+kommer = komme | come / are put
+liste = liste | list
+jobber = jobb | jobs
+gjøre = gjøre | make
+syke = syk | ill
+over = over | of (liste over = list of)
+slike = slik | such
+sykdommer = sykdom | illnesses
+sykdommen = sykdom | the illness
+listen = liste | the list
+rett = rett | right (rett til = right to)
+penger = penger | money
+av = av | from (komme av = be caused by)
+jobben = jobb | the job
+med = med | with (er med på = is included on)
+gjelder = gjelde | applies to
+slokker = slokke | put out
+branner = brann | fires
+feier = feie | sweep
+piper = pipe | chimneys
+gammel = gammel | old
+lager = lage | is making
+arbeidet = arbeid | the work
+ferdig = ferdig | finished
+den = den | the
+sommeren = sommer | the summer
+
+== B1
+title: Sju kreftformer kommer på listen over yrkessykdommer
+Fra 1. januar 2027 står sju kreftformer på listen over yrkessykdommer.
+Endringen gjelder ansatte i brann- og feieryrkene.
+En yrkessykdom er en sykdom som kommer av arbeidet.
+Sykdommer på listen kan gi rett til erstatning hvis arbeidet er årsaken.
+Prostatakreft, testikkelkreft og tykktarmskreft er blant de sju.
+Dagens liste er mer enn 60 år gammel, og regjeringen arbeider med en ny.
+Den nye listen skulle etter planen gjelde fra nyttår, men er utsatt.
+Derfor tar regjeringen de sju kreftformene inn på den gamle listen først.
+Arbeids- og inkluderingsminister Kjersti Stenseng sier at det skal være trygt å gå på jobb i Norge.
+Målet er at den nye listen kommer før sommeren 2027.
+-- glosses
+kreftformer = kreftform | types of cancer
+kommer = komme | come / comes (kommer av = is caused by)
+listen = liste | the list
+over = over | of (listen over = the list of)
+yrkessykdommer = yrkessykdom | occupational diseases
+står = stå | are (listed)
+endringen = endring | the change
+gjelder = gjelde | applies to
+ansatte = ansatt | employees
+brann = brann | fire (brannyrket = the firefighting profession)
+feieryrkene = feieryrke | the chimney sweep professions
+yrkessykdom = yrkessykdom | occupational disease
+sykdom = sykdom | illness
+av = av | from (kommer av = is caused by)
+arbeidet = arbeid | the work
+sykdommer = sykdom | illnesses
+rett = rett | right (rett til = right to)
+erstatning = erstatning | compensation
+årsaken = årsak | the cause
+prostatakreft = prostatakreft | prostate cancer
+testikkelkreft = testikkelkreft | testicular cancer
+tykktarmskreft = tykktarmskreft | colon cancer
+de = de | the
+dagens = dag | today's / current
+liste = liste | list
+gammel = gammel | old
+arbeider = arbeide | is working
+med = med | on (arbeider med = is working on)
+ny = ny | new (one)
+den = den | the
+skulle = skulle | was going to
+etter = etter | according to
+planen = plan | the plan
+gjelde = gjelde | apply
+nyttår = nyttår | New Year
+utsatt = utsette | postponed
+kreftformene = kreftform | the types of cancer
+gamle = gammel | old
+først = først | first
+arbeids = arbeid | labour
+inkluderingsminister = inkluderingsminister | minister of inclusion
+kjersti = Kjersti | Kjersti
+stenseng = Stenseng | Stenseng
+det = det | it
+skal = skulle | should
+trygt = trygg | safe
+på = på | on (gå på jobb = go to work)
+jobb = jobb | work
+målet = mål | the goal
+sommeren = sommer | the summer
+
+== B2
+title: Kreft i brann- og feieryrkene tas inn på yrkessykdomslisten
+Sju kreftformer som kan ramme ansatte i brann- og feieryrkene, tas inn på dagens yrkessykdomsliste fra 1. januar 2027.
+Listen omfatter sykdommer som kan gi rett til yrkesskadeerstatning, forutsatt at sykdommen skyldes arbeidet.
+De sju diagnosene er føflekkreft, mesoteliom, non-Hodgkins lymfom, prostatakreft, testikkelkreft, tykktarmskreft og urinblærekreft.
+Dagens liste er over 60 år gammel, og en ny er under utarbeidelse.
+Den skulle etter planen gjelde fra nyttår, men er utsatt.
+Et partssammensatt utvalg trenger nok tid til å gå grundig gjennom listen før den fastsettes.
+Stortinget har bedt regjeringen opprette et hurtigspor for de sju diagnosene.
+Regjeringen oppdaterer derfor gjeldende liste, selv om den snart erstattes.
+«Det skal være trygt å gå på jobb i Norge, og du skal vite at fellesskapet stiller opp for deg dersom du blir syk av arbeidet», sier arbeids- og inkluderingsminister Kjersti Stenseng.
+Målet er at en ny yrkessykdomsliste kommer før sommeren 2027.
+-- glosses
+kreft = kreft | cancer
+brann = brann | fire (brannyrket = the firefighting profession)
+feieryrkene = feieryrke | the chimney sweep professions
+tas = ta | are taken / is taken (tas inn = be added)
+yrkessykdomslisten = yrkessykdomsliste | the occupational disease list
+kreftformer = kreftform | types of cancer
+ramme = ramme | affect
+ansatte = ansatt | employees
+på = på | on (gå på jobb = go to work)
+dagens = dag | today's / current
+yrkessykdomsliste = yrkessykdomsliste | occupational disease list
+listen = liste | the list
+omfatter = omfatte | covers
+sykdommer = sykdom | diseases
+rett = rett | right (rett til = right to)
+yrkesskadeerstatning = yrkesskadeerstatning | occupational injury compensation
+forutsatt = forutsette | provided (forutsatt at = provided that)
+sykdommen = sykdom | the disease
+skyldes = skyldes | is caused by
+arbeidet = arbeid | the work
+de = de | the
+diagnosene = diagnose | the diagnoses
+føflekkreft = føflekkreft | melanoma
+mesoteliom = mesoteliom | mesothelioma
+non-hodgkins = non-Hodgkins | non-Hodgkin
+lymfom = lymfom | lymphoma
+prostatakreft = prostatakreft | prostate cancer
+testikkelkreft = testikkelkreft | testicular cancer
+tykktarmskreft = tykktarmskreft | colon cancer
+urinblærekreft = urinblærekreft | bladder cancer
+liste = liste | list
+over = over | over / more than
+gammel = gammel | old
+ny = ny | new (one)
+under = under | under (under utarbeidelse = being prepared)
+utarbeidelse = utarbeidelse | preparation
+den = den | it
+skulle = skulle | was going to
+etter = etter | according to
+planen = plan | the plan
+gjelde = gjelde | apply
+nyttår = nyttår | New Year
+utsatt = utsette | postponed
+partssammensatt = partssammensatt | with employers and unions
+utvalg = utvalg | committee
+trenger = trenge | needs
+nok = nok | enough
+grundig = grundig | thoroughly
+fastsettes = fastsette | is finalised
+stortinget = Stortinget | the Norwegian Parliament
+bedt = be | asked
+opprette = opprette | set up
+hurtigspor = hurtigspor | fast track
+oppdaterer = oppdatere | is updating
+gjeldende = gjeldende | current
+selv = selv | even (selv om = even though)
+om = om | though (selv om = even though)
+erstattes = erstatte | is replaced
+det = det | it
+skal = skulle | should
+trygt = trygg | safe
+jobb = jobb | work
+vite = vite | know
+fellesskapet = fellesskap | the community / society
+stiller = stille | steps (stiller opp = is there)
+opp = opp | up (stiller opp = is there)
+dersom = dersom | if
+blir = bli | become
+syk = syk | ill
+av = av | from / because of
+arbeids = arbeid | labour
+inkluderingsminister = inkluderingsminister | minister of inclusion
+kjersti = Kjersti | Kjersti
+stenseng = Stenseng | Stenseng
+målet = mål | the goal
+sommeren = sommer | the summer
