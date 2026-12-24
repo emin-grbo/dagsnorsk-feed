@@ -1,0 +1,225 @@
+id: 2026-12-31-ny-side13
+date: 2026-12-31
+source: regjeringen.no | Senja kommune får innføre overnattingsavgift | https://www.regjeringen.no/no/aktuelt/ny-side13/id3198149/ | NLOD 2.0
+topic: Reiseliv | Tourism
+
+== A2
+title: Ny avgift for turister på Senja
+Senja er en øy i Norge.
+Naturen er vakker, og mange turister reiser dit.
+Men turistene skaper også problemer.
+Mange kommer med bobil eller sover i telt.
+Noen kaster søppel i naturen.
+Veiene er smale, og det er mye trafikk.
+Nå får kommunen lov til å innføre en avgift.
+Da må gjestene betale ekstra når de overnatter der.
+Pengene skal gå til toaletter, parkering og teltplasser.
+Kommunen skal også ta bedre vare på naturen.
+-- glosses
+avgift = avgift | fee
+turister = turist | tourists
+på = på | on (ta vare på = take care of)
+senja = Senja | Senja
+øy = øy | island
+naturen = natur | nature
+vakker = vakker | beautiful
+reiser = reise | travel
+turistene = turist | the tourists
+skaper = skape | create
+problemer = problem | problems
+kommer = komme | come
+bobil = bobil | motorhome
+sover = sove | sleep
+telt = telt | tent
+kaster = kaste | throw
+søppel = søppel | rubbish
+veiene = vei | the roads
+smale = smal | narrow
+det = det | there (det er = there is)
+trafikk = trafikk | traffic
+får = få | gets (får lov til = is allowed to)
+kommunen = kommune | the municipality
+lov = lov | permission (får lov til = is allowed to)
+innføre = innføre | introduce
+da = da | then
+gjestene = gjest | the guests
+betale = betale | pay
+ekstra = ekstra | extra
+overnatter = overnatte | stay the night
+pengene = penger | the money
+toaletter = toalett | toilets
+parkering = parkering | parking
+teltplasser = teltplass | tent pitches
+ta = ta | take (ta vare på = take care of)
+bedre = god | better
+vare = vare | care (ta vare på = take care of)
+
+== B1
+title: Senja kan innføre avgift for overnatting
+Senja kommune har fått ja til å innføre en overnattingsavgift.
+Øya har spektakulær natur og har blitt et populært reisemål.
+Men de mange besøkende skaper også utfordringer.
+Bobiler og villcamping har ført til slitasje og søppel i naturen.
+Samtidig blir smale veier overbelastet, og folk på små steder føler seg invadert.
+Inntektene skal blant annet gå til parkering, teltplasser, toaletter og stier.
+Næringsminister Cecilie Myrseth sier at avgiften skal være bra for både innbyggere og besøkende.
+Høsten 2026 fikk elleve kommuner lov til å innføre avgiften.
+Kommunene må lage en plan, og departementet må godkjenne den før avgiften kan tre i kraft.
+Fra 1. januar 2027 kan noen kommuner også kreve avgift fra cruiseskip.
+-- glosses
+senja = Senja | Senja
+innføre = innføre | introduce
+avgift = avgift | fee
+overnatting = overnatting | overnight stays
+fått = få | got
+overnattingsavgift = overnattingsavgift | overnight-stay fee
+øya = øy | the island
+spektakulær = spektakulær | spectacular
+natur = natur | nature
+blitt = bli | become
+populært = populær | popular
+reisemål = reisemål | destination
+de = de | the
+besøkende = besøkende | visitors
+skaper = skape | create
+utfordringer = utfordring | challenges
+bobiler = bobil | motorhomes
+villcamping = villcamping | wild camping
+ført = føre | led (ført til = led to)
+slitasje = slitasje | wear and tear
+søppel = søppel | rubbish
+i = i | in (tre i kraft = take effect)
+naturen = natur | nature
+samtidig = samtidig | at the same time
+blir = bli | become
+smale = smal | narrow
+veier = vei | roads
+overbelastet = overbelastet | overloaded
+på = på | in
+steder = sted | places
+føler = føle | feel
+invadert = invadere | invaded
+inntektene = inntekt | the income
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+parkering = parkering | parking
+teltplasser = teltplass | tent pitches
+toaletter = toalett | toilets
+stier = sti | paths
+næringsminister = næringsminister | trade and industry minister
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+avgiften = avgift | the fee
+bra = bra | good
+både = både | both
+innbyggere = innbygger | residents
+høsten = høst | the autumn
+elleve = elleve | eleven
+kommuner = kommune | municipalities
+lov = lov | permission
+lage = lage | make
+plan = plan | plan
+departementet = departement | the ministry
+godkjenne = godkjenne | approve
+den = den | it
+tre = tre | step (tre i kraft = take effect)
+kraft = kraft | force (tre i kraft = take effect)
+kreve = kreve | charge / demand
+cruiseskip = cruiseskip | cruise ships
+
+== B2
+title: Senja kommune får innføre overnattingsavgift
+Nærings- og fiskeridepartementet har godkjent Senja kommunes plan for besøksbidrag.
+Dermed får kommunen et nytt verktøy for å møte lokale utfordringer fra reiselivet.
+Mange bobiler og mye villcamping har ført til slitasje og forsøpling i den sårbare naturen.
+Samtidig blir smale veier og fergeleier overbelastet, og lokalbefolkningen på små steder føler seg invadert.
+«Nå får kommunen mulighet til å kreve inn overnattingsavgift som skal komme både innbyggere og besøkende til gode», sier næringsminister Cecilie Myrseth.
+Inntekten skal blant annet brukes til parkeringsløsninger, toaletter, søppelhåndtering og tilrettelegging av stier.
+Til sammen elleve kommuner fikk klarsignal til å innføre avgiften i løpet av høsten 2026.
+Besøksbidragsloven ble vedtatt av Stortinget i juni 2025 og trådte i kraft 1. juli 2026.
+Kommuner som ønsker å innføre avgiften, må utarbeide lokale forskrifter og få planen sin godkjent av departementet.
+Fra 1. januar 2027 kan kommuner med særlig stor belastning fra reiselivet også kreve avgift når cruiseskip anløper havn.
+-- glosses
+senja = Senja | Senja
+innføre = innføre | introduce
+overnattingsavgift = overnattingsavgift | overnight-stay fee
+nærings = næring | trade and industry
+fiskeridepartementet = fiskeridepartement | the Ministry of Fisheries
+godkjent = godkjenne | approved
+kommunes = kommune | municipality's
+plan = plan | plan
+for = for | for (for å = in order to)
+besøksbidrag = besøksbidrag | visitor contribution
+dermed = dermed | thus
+kommunen = kommune | the municipality
+verktøy = verktøy | tool
+møte = møte | meet
+lokale = lokal | local
+utfordringer = utfordring | challenges
+reiselivet = reiseliv | the tourism industry
+bobiler = bobil | motorhomes
+villcamping = villcamping | wild camping
+ført = føre | led (ført til = led to)
+til = til | to (til sammen = in total)
+slitasje = slitasje | wear and tear
+forsøpling = forsøpling | littering
+i = i | in (i løpet av = during)
+den = den | the
+sårbare = sårbar | vulnerable
+naturen = natur | nature
+samtidig = samtidig | at the same time
+blir = bli | become
+smale = smal | narrow
+veier = vei | roads
+fergeleier = fergeleie | ferry landings
+overbelastet = overbelastet | overloaded
+lokalbefolkningen = lokalbefolkning | the local population
+på = på | in
+steder = sted | places
+føler = føle | feels
+seg = seg | itself
+invadert = invadere | invaded
+mulighet = mulighet | opportunity
+kreve = kreve | charge (kreve inn = collect)
+inn = inn | in (kreve inn = collect)
+komme = komme | come (komme til gode = benefit)
+både = både | both
+innbyggere = innbygger | residents
+besøkende = besøkende | visitors
+gode = gode | benefit (komme til gode = benefit)
+næringsminister = næringsminister | trade and industry minister
+cecilie = Cecilie | Cecilie
+myrseth = Myrseth | Myrseth
+inntekten = inntekt | the income
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+brukes = bruke | be used
+parkeringsløsninger = parkeringsløsning | parking solutions
+toaletter = toalett | toilets
+søppelhåndtering = søppelhåndtering | waste management
+tilrettelegging = tilrettelegging | preparation / improvement
+stier = sti | paths
+sammen = sammen | together (til sammen = in total)
+elleve = elleve | eleven
+kommuner = kommune | municipalities
+klarsignal = klarsignal | the go-ahead
+avgiften = avgift | the fee
+løpet = løp | course (i løpet av = during)
+høsten = høst | the autumn
+besøksbidragsloven = besøksbidragslov | the Visitor Contribution Act
+vedtatt = vedta | passed
+stortinget = Storting | the Norwegian Parliament
+trådte = tre | stepped (trådte i kraft = took effect)
+kraft = kraft | force (trådte i kraft = took effect)
+ønsker = ønske | wish
+utarbeide = utarbeide | draw up
+forskrifter = forskrift | regulations
+planen = plan | the plan
+sin = sin | their
+departementet = departement | the ministry
+særlig = særlig | particularly
+belastning = belastning | strain
+avgift = avgift | fee
+cruiseskip = cruiseskip | cruise ships
+anløper = anløpe | call at
+havn = havn | port
