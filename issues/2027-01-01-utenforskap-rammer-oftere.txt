@@ -1,0 +1,169 @@
+id: 2027-01-01-utenforskap-rammer-oftere
+date: 2027-01-01
+source: regjeringen.no | Utenforskap rammer oftere de uten fullført videregående | https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/ | NLOD 2.0
+topic: Utdanning | Education
+
+== A2
+title: Mange unge er ikke i jobb eller utdanning
+En ny rapport handler om unge under 30 år i Norge.
+I 2024 var 103 000 unge ikke i jobb eller utdanning.
+Omtrent halvparten av dem har ikke fullført videregående skole.
+Noen typer utdanning gjør det lettere å få jobb.
+Unge med lærerutdanning er sjeldnere uten jobb enn mange andre.
+Noen unge kan få jobb gjennom mer utdanning.
+Andre trenger hjelp fra helsetjenesten.
+Regjeringen vil at 30 000 flere unge skal være i jobb innen 2030.
+-- glosses
+unge = ung | young people
+jobb = jobb | work / a job
+utdanning = utdanning | education
+rapport = rapport | report
+handler = handle | is (handler om = is about)
+om = om | about
+under = under | under
+halvparten = halvpart | half
+fullført = fullføre | completed
+videregående = videregående | upper secondary
+skole = skole | school
+typer = type | types (of)
+gjør = gjøre | make
+det = det | it
+lettere = lett | easier
+lærerutdanning = lærerutdanning | teacher education
+sjeldnere = sjelden | less often
+andre = annen | others
+trenger = trenge | need
+hjelp = hjelp | help
+helsetjenesten = helsetjeneste | the health service
+vil = ville | wants
+innen = innen | by
+
+== B1
+title: Mange unge utenfor jobb og utdanning har ikke fullført videregående
+I 2024 sto 103 000 unge mellom 15 og 29 år utenfor både jobb og utdanning.
+Det viser en ny rapport fra Direktoratet for høyere utdanning og kompetanse.
+Av de unge som sto utenfor, hadde 48 prosent ikke fullført videregående opplæring.
+Unge som utdanner seg til velferdsyrker, havner sjeldnere utenfor.
+Minister Eileen Fugelsnes sier at det er lurt å se på jobbutsiktene før man velger utdanning.
+Rapporten viser også at utdanning ikke er løsningen for alle.
+Noen trenger tett oppfølging fra helse- og velferdstjenestene.
+Andelen unge utenfor har gått ned fra 12 prosent i 2015 til omtrent 10 prosent i 2024.
+Regjeringens mål er at 30 000 flere under 30 år skal være i jobb innen 2030.
+-- glosses
+unge = ung | young people
+utenfor = utenfor | outside
+jobb = jobb | work / a job
+utdanning = utdanning | education
+fullført = fullføre | completed
+videregående = videregående | upper secondary (school)
+sto = stå | stood (sto utenfor = were outside)
+både = både | both
+rapport = rapport | report
+direktoratet = direktorat | the directorate
+kompetanse = kompetanse | skills
+av = av | of
+de = de | the
+opplæring = opplæring | education / training
+utdanner = utdanne | train (utdanner seg = train)
+til = til | to (utdanner seg til = train for)
+velferdsyrker = velferdsyrke | welfare professions
+havner = havne | end up
+sjeldnere = sjelden | less often
+minister = minister | minister
+eileen = Eileen | Eileen
+fugelsnes = Fugelsnes | Fugelsnes
+lurt = lur | smart / wise
+se = se | look (se på = look at)
+på = på | at (se på = look at)
+jobbutsiktene = jobbutsikt | the job prospects
+man = man | one / you
+velger = velge | choose
+rapporten = rapport | the report
+løsningen = løsning | the solution
+trenger = trenge | need
+tett = tett | close
+oppfølging = oppfølging | follow-up
+helse = helse | health
+velferdstjenestene = velferdstjeneste | the welfare services
+andelen = andel | the share (of)
+gått = gå | gone
+regjeringens = regjering | the government's
+mål = mål | goal
+under = under | under
+innen = innen | by
+
+== B2
+title: Halvparten av unge utenfor jobb og utdanning har ikke fullført videregående
+Omtrent halvparten av unge under 30 år som står utenfor jobb og utdanning, har ikke fullført videregående opplæring.
+Det viser en ny rapport fra Direktoratet for høyere utdanning og kompetanse.
+I 2024 sto 103 000 personer mellom 15 og 29 år utenfor.
+Andelen var omtrent 10 prosent av aldersgruppen, ned fra 12 prosent i 2015, og er lav sammenlignet med andre land.
+Blant unge med høyere utdanning er andelen i utenforskap lavest blant dem som har tatt helse- og sosialfag eller lærerutdanning.
+Høyest er den innen humanistiske og estetiske fag.
+Ifølge forsknings- og høyere utdanningsminister Eileen Fugelsnes gjør unge lurt i å se på jobbutsiktene før de velger utdanning.
+Helse spiller også inn, og for unge med helseutfordringer blir utenforskapet ofte mer langvarig.
+Gjennom Ungdomsløftet garanterer regjeringen at unge under 30 år utenfor arbeidslivet skal få tilbud om jobberfaring, oppfølging eller opplæring.
+«Tiltak overfor unge kan ha særlig verdi», sier direktøren i direktoratet.
+-- glosses
+halvparten = halvpart | half
+av = av | of
+unge = ung | young people
+utenfor = utenfor | outside
+jobb = jobb | work / a job
+utdanning = utdanning | education
+fullført = fullføre | completed
+videregående = videregående | upper secondary (school)
+under = under | under
+står = stå | stand (står utenfor = are outside)
+opplæring = opplæring | education / training
+rapport = rapport | report
+direktoratet = direktorat | the directorate
+kompetanse = kompetanse | skills
+sto = stå | stood (sto utenfor = were outside)
+andelen = andel | the share
+aldersgruppen = aldersgruppe | the age group
+sammenlignet = sammenligne | compared
+andre = annen | other
+land = land | countries
+utenforskap = utenforskap | exclusion
+lavest = lav | lowest
+dem = de | those
+tatt = ta | taken
+helse = helse | health
+sosialfag = sosialfag | social care studies
+lærerutdanning = lærerutdanning | teacher education
+høyest = høy | highest
+den = den | it
+innen = innen | within
+humanistiske = humanistisk | humanities (adjective)
+estetiske = estetisk | arts / aesthetic
+fag = fag | subjects
+ifølge = ifølge | according to
+forsknings = forskning | research
+utdanningsminister = utdanningsminister | education minister
+eileen = Eileen | Eileen
+fugelsnes = Fugelsnes | Fugelsnes
+gjør = gjøre | do (gjør lurt i = are wise to)
+lurt = lur | wisely (gjør lurt i = are wise to)
+i = i | in (gjør lurt i = are wise to)
+se = se | look (se på = look at)
+på = på | at (se på = look at)
+jobbutsiktene = jobbutsikt | the job prospects
+velger = velge | choose
+spiller = spille | plays (spiller inn = plays a part)
+inn = inn | in (spiller inn = plays a part)
+helseutfordringer = helseutfordring | health challenges
+utenforskapet = utenforskap | the exclusion
+langvarig = langvarig | long-lasting
+ungdomsløftet = Ungdomsløftet | the Youth Initiative
+garanterer = garantere | guarantees
+arbeidslivet = arbeidsliv | working life
+tilbud = tilbud | offer
+om = om | of (tilbud om = offer of)
+jobberfaring = jobberfaring | work experience
+oppfølging = oppfølging | follow-up
+tiltak = tiltak | measures
+overfor = overfor | towards / aimed at
+særlig = særlig | particular
+verdi = verdi | value
+direktøren = direktør | the director
