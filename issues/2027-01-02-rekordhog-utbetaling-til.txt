@@ -1,0 +1,189 @@
+id: 2027-01-02-rekordhog-utbetaling-til
+date: 2027-01-02
+source: regjeringen.no | Rekordhøg utbetaling til frivillige organisasjonar | https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/ | NLOD 2.0
+topic: Frivillighet | Volunteering
+
+== A2
+title: Mye penger til frivillige lag
+Norge har mange frivillige lag.
+I et frivillig lag jobber folk ofte uten lønn.
+Når et lag kjøper noe, betaler det ofte moms.
+Moms er en avgift til staten.
+Lagene kan søke om å få pengene tilbake.
+I desember 2026 fikk over 25 000 lag penger fra staten.
+Til sammen fikk de nesten 3,15 milliarder kroner.
+Det er mer enn noen gang før.
+Mange av lagene har aktiviteter for barn og unge.
+Idretten får mest.
+-- glosses
+penger = penger | money
+til = til | to (til sammen = in total)
+frivillige = frivillig | voluntary
+lag = lag | club / clubs
+frivillig = frivillig | voluntary
+jobber = jobbe | work
+lønn = lønn | pay
+kjøper = kjøpe | buys
+betaler = betale | pays
+moms = moms | VAT (sales tax)
+avgift = avgift | tax
+lagene = lag | the clubs
+søke = søke | apply (søke om = apply for)
+om = om | for (søke om = apply for)
+pengene = penger | the money
+tilbake = tilbake | back
+sammen = sammen | together (til sammen = in total)
+kroner = krone | kroner
+noen = noen | any (noen gang = ever)
+gang = gang | time (noen gang = ever)
+aktiviteter = aktivitet | activities
+barn = barn | children
+unge = ung | young people
+idretten = idrett | sports
+
+== B1
+title: Rekordstor utbetaling til frivillige lag
+I desember 2026 fikk over 25 000 frivillige lag og foreninger momskompensasjon.
+Det betyr at de får tilbake penger som de har betalt i moms.
+Til sammen får de nær 3,15 milliarder kroner.
+Det er den høyeste utbetalingen noensinne.
+Beløpet har økt med nesten 280 millioner kroner.
+Flere søknader enn før ble godkjent.
+En stor del av pengene går til organisasjoner som har aktiviteter for barn og unge, for eksempel innen idrett, kunst og kultur.
+Breiddeidretten i Norges idrettsforbund får mest.
+Kultur- og likestillingsminister Lubna Jaffery sier at den frivillige innsatsen er viktig fordi den gir levende lokalsamfunn og viktige fellesskap i hele landet.
+Ifølge Jaffery er det viktig for regjeringen å gi frivilligheten gode vilkår.
+-- glosses
+rekordstor = rekordstor | record-high
+utbetaling = utbetaling | payment
+til = til | to (til sammen = in total)
+frivillige = frivillig | voluntary
+lag = lag | clubs
+foreninger = forening | associations
+momskompensasjon = momskompensasjon | VAT compensation
+betyr = bety | means
+får = få | get / gets
+tilbake = tilbake | back
+penger = penger | money
+betalt = betale | paid
+moms = moms | VAT (sales tax)
+sammen = sammen | together (til sammen = in total)
+nær = nær | nearly
+kroner = krone | kroner
+høyeste = høy | highest
+utbetalingen = utbetaling | the payment
+noensinne = noensinne | ever
+beløpet = beløp | the amount
+økt = øke | increased
+med = med | by
+søknader = søknad | applications
+ble = bli | were
+godkjent = godkjenne | approved
+del = del | part
+pengene = penger | the money
+organisasjoner = organisasjon | organisations
+aktiviteter = aktivitet | activities
+for = for | for (for eksempel = for example)
+barn = barn | children
+unge = ung | young people
+eksempel = eksempel | example (for eksempel = for example)
+innen = innen | within
+idrett = idrett | sports
+kunst = kunst | art
+kultur = kultur | culture
+breiddeidretten = breiddeidrett | grassroots sports
+norges = Norge | Norway's
+idrettsforbund = idrettsforbund | sports federation
+likestillingsminister = likestillingsminister | equality minister
+lubna = Lubna | Lubna
+jaffery = Jaffery | Jaffery
+innsatsen = innsats | the effort
+levende = levende | living / lively
+lokalsamfunn = lokalsamfunn | local communities
+fellesskap = fellesskap | communities / fellowships
+ifølge = ifølge | according to
+frivilligheten = frivillighet | the voluntary sector
+vilkår = vilkår | conditions
+
+== B2
+title: Rekordhøy utbetaling til frivillige organisasjoner
+Over 25 000 frivillige lag og foreninger i hele landet fikk i desember 2026 utbetalt nær 3,15 milliarder kroner i momskompensasjon.
+Dette er en økning på nær 280 millioner kroner og den høyeste utbetalingen noensinne.
+Antallet godkjente søknader har økt, og det store antallet mottakere viser at ordningen når hele bredden av de frivillige organisasjonene.
+En stor del av midlene går til organisasjoner som tilbyr fritidsaktiviteter for barn og unge, blant annet innen idrett, kunst og kultur.
+Den største mottakeren er breiddeidretten i Norges idrettsforbund.
+Kultur- og likestillingsminister Lubna Jaffery sier at regjeringen har sørget for full momskompensasjon hvert eneste år siden Arbeiderpartiet kom i regjering.
+I denne perioden har ordningen økt med 1,5 milliarder kroner, ifølge statsråden.
+«Den frivillige innsatsen er limet i lokalsamfunnet vårt, fordi den gir oss levende lokalsamfunn og viktige fellesskap i hele landet», sier Jaffery.
+Full momskompensasjon sørger for at mer av pengene blir værende ute i lag og foreninger, sier hun.
+-- glosses
+rekordhøy = rekordhøy | record-high
+utbetaling = utbetaling | payment
+frivillige = frivillig | voluntary
+organisasjoner = organisasjon | organisations
+lag = lag | clubs
+foreninger = forening | associations
+i = i | in (kom i regjering = came to power)
+fikk = få | got (fikk utbetalt = were paid)
+utbetalt = utbetale | paid out
+nær = nær | nearly
+kroner = krone | kroner
+momskompensasjon = momskompensasjon | VAT compensation
+økning = økning | increase
+på = på | of
+høyeste = høy | highest
+utbetalingen = utbetaling | the payment
+noensinne = noensinne | ever
+antallet = antall | the number (of)
+godkjente = godkjent | approved
+søknader = søknad | applications
+økt = øke | increased
+det = det | the
+mottakere = mottaker | recipients
+ordningen = ordning | the scheme
+når = nå | reaches
+bredden = bredde | the breadth / range
+de = de | the
+organisasjonene = organisasjon | the organisations
+del = del | part
+midlene = middel | the funds
+tilbyr = tilby | offer
+fritidsaktiviteter = fritidsaktivitet | leisure activities
+for = for | for (sørge for = ensure)
+barn = barn | children
+unge = ung | young people
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+innen = innen | within
+idrett = idrett | sports
+kunst = kunst | art
+kultur = kultur | culture
+største = stor | biggest
+mottakeren = mottaker | the recipient
+breiddeidretten = breiddeidrett | grassroots sports
+norges = Norge | Norway's
+idrettsforbund = idrettsforbund | sports federation
+likestillingsminister = likestillingsminister | equality minister
+lubna = Lubna | Lubna
+jaffery = Jaffery | Jaffery
+sørget = sørge | ensured (sørge for = ensure)
+full = full | full
+eneste = eneste | single
+siden = siden | since
+arbeiderpartiet = Arbeiderpartiet | the Labour Party
+regjering = regjering | government (kom i regjering = came to power)
+perioden = periode | the period
+med = med | by
+ifølge = ifølge | according to
+statsråden = statsråd | the minister
+innsatsen = innsats | the effort
+limet = lim | the glue
+lokalsamfunnet = lokalsamfunn | the local community
+levende = levende | living / lively
+lokalsamfunn = lokalsamfunn | local communities
+fellesskap = fellesskap | communities / fellowships
+sørger = sørge | ensures (sørge for = ensure)
+pengene = penger | the money
+blir = bli | stays (blir værende = remains)
+værende = være | being (blir værende = remains)
+ute = ute | out
