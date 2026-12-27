@@ -1,0 +1,230 @@
+id: 2027-01-03-endringer-i-lover
+date: 2027-01-03
+source: regjeringen.no | Endringer i lover og forskrifter fra 1. januar 2027 fra Samferdselsdepartementet | https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-forskrifter-fra-1.-januar-2027-fra-samferdselsdepartementet/id3197913/ | NLOD 2.0
+topic: Samferdsel | Transport
+
+== A2
+title: Nye regler for hjelm og lading
+Norge har nye regler fra 1. januar 2027.
+En ATV er et lite kjøretøy med fire hjul.
+Noen ATV-er er registrert som traktor.
+Nå må du bruke hjelm når du kjører en slik ATV.
+Regelen gjelder også noen andre traktorer.
+Men noen bransjer har unntak utenfor offentlig vei.
+Norge har også en ny lov om lading.
+Den handler om lading av biler langs veien.
+Lastebiler skal også kunne lade der sjåførene hviler.
+Loven gjelder også strøm til skip.
+-- glosses
+regler = regel | rules
+hjelm = hjelm | helmet
+lading = lading | charging
+atv = ATV | ATV (quad bike)
+lite = liten | small
+kjøretøy = kjøretøy | vehicle
+hjul = hjul | wheels
+noen = noen | some
+atv-er = ATV | ATVs
+registrert = registrere | registered
+som = som | as
+traktor = traktor | tractor
+bruke = bruke | use / wear
+kjører = kjøre | drive
+slik = slik | such (en slik = such a)
+regelen = regel | the rule
+gjelder = gjelde | applies to
+andre = annen | other
+traktorer = traktor | tractors
+bransjer = bransje | industries
+unntak = unntak | exceptions
+utenfor = utenfor | outside / off
+offentlig = offentlig | public
+vei = vei | road
+lov = lov | law
+om = om | about
+den = den | it
+av = av | of
+biler = bil | cars
+langs = langs | along
+veien = vei | the road
+lastebiler = lastebil | trucks
+skal = skulle | shall
+kunne = kunne | be able to
+lade = lade | charge
+der = der | where
+sjåførene = sjåfør | the drivers
+hviler = hvile | rest
+handler = handle | is (handler om = is about)
+loven = lov | the law
+strøm = strøm | electricity
+skip = skip | ships
+
+== B1
+title: Nye regler om hjelm og lading
+Fra 1. januar 2027 gjelder nye regler for transport i Norge.
+Nå må du bruke hjelm når du kjører en ATV registrert som traktor.
+Påbudet gjelder også andre traktorer uten førervern hvis de kan kjøre over 30 kilometer i timen.
+I enkelte næringer er det unntak når man kjører utenfor offentlig vei.
+Samtidig får Norge en ny lov om infrastruktur for alternativt drivstoff.
+Loven handler om ladepunkter og stasjoner for hydrogen langs veien og om strøm fra land til skip i havner.
+Den har regler for hvor kraftig ladingen skal være, og for avstanden mellom ladepunktene langs hovedveiene.
+Lastebiler skal også kunne lade på døgnhvileplasser.
+Loven følger EU-regler, og Norge ligger godt an til å oppfylle kravene.
+-- glosses
+regler = regel | rules
+om = om | about
+hjelm = hjelm | helmet
+lading = lading | charging
+gjelder = gjelde | apply / applies to
+transport = transport | transport
+i = i | in (i timen = per hour)
+bruke = bruke | use / wear
+kjører = kjøre | drive / drives
+atv = ATV | ATV (quad bike)
+registrert = registrere | registered
+som = som | as
+traktor = traktor | tractor
+påbudet = påbud | the requirement
+andre = annen | other
+traktorer = traktor | tractors
+førervern = førervern | driver protection (frame / cab)
+kjøre = kjøre | drive
+over = over | over
+kilometer = kilometer | kilometres
+timen = time | the hour (i timen = per hour)
+enkelte = enkelt | certain / some
+næringer = næring | industries
+det = det | there
+unntak = unntak | exceptions
+man = man | one / you
+utenfor = utenfor | outside / off
+offentlig = offentlig | public
+vei = vei | road
+samtidig = samtidig | at the same time
+lov = lov | law
+infrastruktur = infrastruktur | infrastructure
+alternativt = alternativ | alternative
+drivstoff = drivstoff | fuel
+loven = lov | the law
+handler = handle | is (handler om = is about)
+ladepunkter = ladepunkt | charging points
+stasjoner = stasjon | stations
+hydrogen = hydrogen | hydrogen
+langs = langs | along
+veien = vei | the road
+strøm = strøm | electricity
+land = land | shore
+skip = skip | ships
+havner = havn | ports
+den = den | it
+hvor = hvor | how
+kraftig = kraftig | powerful
+ladingen = lading | the charging
+skal = skulle | shall
+avstanden = avstand | the distance
+ladepunktene = ladepunkt | the charging points
+hovedveiene = hovedvei | the main roads
+lastebiler = lastebil | trucks
+kunne = kunne | be able to
+lade = lade | charge
+på = på | at
+døgnhvileplasser = døgnhvileplass | overnight rest areas
+følger = følge | follows
+eu-regler = EU-regel | EU rules
+ligger = ligge | lies (ligger godt an = is on track)
+godt = god | well (ligger godt an = is on track)
+an = an | on (ligger godt an = is on track)
+oppfylle = oppfylle | meet / fulfil
+kravene = krav | the requirements
+
+== B2
+title: Hjelmpåbud og ny lov om alternativt drivstoff
+Fra 1. januar 2027 gjelder flere regelendringer innenfor Samferdselsdepartementets ansvarsområde.
+Det innføres hjelmpåbud for ATV-er registrert som traktor og for andre traktorer uten førervern med toppfart over 30 kilometer i timen.
+For enkelte næringer gjelder unntak ved kjøring utenfor offentlig vei.
+Samtidig trer loven om infrastruktur for alternativt drivstoff i kraft.
+Loven gjelder utbygging av ladepunkter og hydrogenfyllestasjoner langs vei samt landstrøm til skip i havner.
+Den regulerer blant annet ladeeffekt, avstanden mellom ladepunktene langs de viktigste veiene og muligheten for å lade lastebiler på døgnhvileplasser.
+Samferdselsdepartementet har ansvaret for delen om vei, mens Nærings- og fiskeridepartementet har ansvaret for landstrøm.
+Med loven gjennomfører Norge tilsvarende regulering fra EU.
+Ifølge Samferdselsdepartementet ligger Norges utbygging av ladeinfrastruktur godt an til å innfri kravene.
+-- glosses
+hjelmpåbud = hjelmpåbud | helmet requirement
+lov = lov | law
+om = om | about / on
+alternativt = alternativ | alternative
+drivstoff = drivstoff | fuel
+gjelder = gjelde | apply / applies to
+flere = flere | several
+regelendringer = regelendring | rule changes
+innenfor = innenfor | within
+samferdselsdepartementets = samferdselsdepartement | the Ministry of Transport's
+ansvarsområde = ansvarsområde | area of responsibility
+det = det | there
+innføres = innføre | is introduced
+atv-er = ATV | ATVs (quad bikes)
+registrert = registrere | registered
+som = som | as
+traktor = traktor | tractor
+andre = annen | other
+traktorer = traktor | tractors
+førervern = førervern | driver protection (frame / cab)
+toppfart = toppfart | top speed
+over = over | over
+kilometer = kilometer | kilometres
+i = i | in (i timen = per hour, i kraft = into force)
+timen = time | the hour (i timen = per hour)
+enkelte = enkelt | certain / some
+næringer = næring | industries
+unntak = unntak | exceptions
+ved = ved | when / in case of
+kjøring = kjøring | driving
+utenfor = utenfor | outside / off
+offentlig = offentlig | public
+vei = vei | road
+samtidig = samtidig | at the same time
+trer = tre | steps (trer i kraft = takes effect)
+loven = lov | the law
+infrastruktur = infrastruktur | infrastructure
+kraft = kraft | force (trer i kraft = takes effect)
+utbygging = utbygging | development / expansion
+av = av | of
+ladepunkter = ladepunkt | charging points
+hydrogenfyllestasjoner = hydrogenfyllestasjon | hydrogen filling stations
+langs = langs | along
+samt = samt | as well as
+landstrøm = landstrøm | shore power
+skip = skip | ships
+havner = havn | ports
+den = den | it
+regulerer = regulere | regulates
+blant = blant | among (blant annet = among other things)
+annet = annen | other (blant annet = among other things)
+ladeeffekt = ladeeffekt | charging power
+avstanden = avstand | the distance
+ladepunktene = ladepunkt | the charging points
+de = de | the
+viktigste = viktig | most important
+veiene = vei | the roads
+muligheten = mulighet | the possibility
+lade = lade | charge
+lastebiler = lastebil | trucks
+på = på | at
+døgnhvileplasser = døgnhvileplass | overnight rest areas
+samferdselsdepartementet = samferdselsdepartement | the Ministry of Transport
+ansvaret = ansvar | the responsibility
+delen = del | the part
+nærings = næring | trade and industry (part of ministry name)
+fiskeridepartementet = fiskeridepartement | the Ministry of (Trade, Industry and) Fisheries
+gjennomfører = gjennomføre | implements
+tilsvarende = tilsvarende | corresponding
+regulering = regulering | regulation
+eu = EU | the EU
+ifølge = ifølge | according to
+ligger = ligge | lies (ligger godt an = is on track)
+norges = Norge | Norway's
+ladeinfrastruktur = ladeinfrastruktur | charging infrastructure
+godt = god | well (ligger godt an = is on track)
+an = an | on (ligger godt an = is on track)
+innfri = innfri | meet / fulfil
+kravene = krav | the requirements
