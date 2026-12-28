@@ -1,0 +1,173 @@
+id: 2027-01-04-endringer-i-lover
+date: 2027-01-04
+source: regjeringen.no | Endringer i lover og regler fra 1. januar 2027 fra Kunnskapsdepartementet | https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-kunnskapsdepartementet/id3197649/ | NLOD 2.0
+topic: Utdanning | Education
+
+== A2
+title: Nye regler for å komme inn på universitetet
+Norge har nye regler for universiteter og høyskoler.
+Reglene gjelder fra 1. januar 2027.
+De handler om hvem som kan få en studieplass.
+Én regel er for voksne som er 23 år eller eldre.
+Før måtte de ha fem år med praksis.
+Nå trenger de ikke praksis, men de må ha bestått seks bestemte fag.
+Noen ganger har to søkere like mange poeng.
+Før var det alderen som avgjorde.
+Nå er det tilfeldig hvem som får plassen.
+-- glosses
+regler = regel | rules
+universitetet = universitet | the university
+universiteter = universitet | universities
+høyskoler = høyskole | university colleges
+reglene = regel | the rules
+gjelder = gjelde | apply
+handler = handle | are (about)
+om = om | about
+studieplass = studieplass | place to study
+regel = regel | rule
+voksne = voksen | adults
+eldre = gammel | older
+praksis = praksis | work experience
+trenger = trenge | need
+bestått = bestå | passed
+bestemte = bestemt | specific
+fag = fag | subjects
+ganger = gang | times (noen ganger = sometimes)
+søkere = søker | applicants
+like = like | equally (like mange = as many)
+poeng = poeng | points
+det = det | it
+alderen = alder | the age
+avgjorde = avgjøre | decided
+tilfeldig = tilfeldig | random
+plassen = plass | the place
+
+== B1
+title: Nye regler for opptak til høyere utdanning
+Fra 1. januar 2027 gjelder nye regler for opptak til universiteter og høyskoler.
+Den såkalte 23/5-regelen blir fjernet, og 23/6-regelen kommer i stedet.
+Den nye regelen gjelder for søkere som er minst 23 år i opptaksåret.
+Tidligere måtte de ha fem års praksis.
+Nå er ikke det et krav lenger, men søkerne må ha bestått seks bestemte fag, som kalles studiekompetansefag.
+Reglene er også nye for søkere som har like mange poeng.
+Da er det loddtrekning og ikke alder som avgjør hvem som får studieplassen.
+Universitetene og høyskolene kan selv bruke opptaksprøver når de skal rangere søkere.
+I tillegg kan de søke om å bruke kjønnskvoter.
+-- glosses
+regler = regel | rules
+opptak = opptak | admission
+utdanning = utdanning | education
+gjelder = gjelde | apply / applies
+universiteter = universitet | universities
+høyskoler = høyskole | university colleges
+den = den | the
+såkalte = såkalt | so-called
+23/5-regelen = 23/5-regel | the 23/5 rule
+blir = bli | is (being)
+fjernet = fjerne | removed
+23/6-regelen = 23/6-regel | the 23/6 rule
+i = i | in (i stedet = instead, i tillegg = in addition)
+stedet = sted | place (i stedet = instead)
+regelen = regel | the rule
+søkere = søker | applicants
+minst = minst | at least
+opptaksåret = opptaksår | the year of admission
+års = år | years'
+praksis = praksis | work experience
+krav = krav | requirement
+lenger = lenger | (no) longer
+søkerne = søker | the applicants
+bestått = bestå | passed
+bestemte = bestemt | specific
+fag = fag | subjects
+kalles = kalle | are called
+studiekompetansefag = studiekompetansefag | subjects required for admission
+reglene = regel | the rules
+like = like | equally (like mange = as many)
+poeng = poeng | points
+da = da | then
+loddtrekning = loddtrekning | drawing lots
+alder = alder | age
+avgjør = avgjøre | decides
+studieplassen = studieplass | the place to study
+universitetene = universitet | the universities
+høyskolene = høyskole | the university colleges
+selv = selv | themselves
+bruke = bruke | use
+opptaksprøver = opptaksprøve | entrance exams
+skal = skulle | are going to
+rangere = rangere | rank
+tillegg = tillegg | addition (i tillegg = in addition)
+søke = søke | apply
+om = om | for (søke om = apply for)
+kjønnskvoter = kjønnskvote | gender quotas
+
+== B2
+title: 23/6-regelen erstatter 23/5-regelen i høyere utdanning
+Fra 1. januar 2027 gjelder en ny forskrift for opptak til høyere utdanning.
+Den gamle 23/5-regelen fjernes og erstattes med den nye 23/6-regelen.
+For å få generell studiekompetanse etter 23/6-regelen må søkerne fylle minst 23 år i opptaksåret.
+Kravet om fem års praksis er fjernet, og i stedet må søkerne ha bestått de seks studiekompetansefagene.
+Det er heller ikke lenger mulig å søke om særskilt vurdering.
+Dersom to søkere har like mange poeng, skal det avgjøres ved loddtrekning hvem som får studieplassen.
+Tidligere var det alderen som avgjorde.
+Forskriften åpner også for at universiteter og høyskoler selv kan rangere søkere ved hjelp av opptaksprøver.
+Institusjonene kan dessuten søke om å benytte kjønnskvoter.
+-- glosses
+23/6-regelen = 23/6-regel | the 23/6 rule
+erstatter = erstatte | replaces
+23/5-regelen = 23/5-regel | the 23/5 rule
+i = i | in (i stedet = instead)
+utdanning = utdanning | education
+gjelder = gjelde | applies
+forskrift = forskrift | regulation
+for = for | for (for å = in order to)
+opptak = opptak | admission
+den = den | the
+gamle = gammel | old
+fjernes = fjerne | is removed
+erstattes = erstatte | is replaced
+generell = generell | general
+studiekompetanse = studiekompetanse | admission qualification
+etter = etter | under / according to
+søkerne = søker | the applicants
+fylle = fylle | turn (an age)
+minst = minst | at least
+opptaksåret = opptaksår | the year of admission
+kravet = krav | the requirement
+om = om | for (søke om = apply for)
+års = år | years'
+praksis = praksis | work experience
+fjernet = fjerne | removed
+stedet = sted | place (i stedet = instead)
+bestått = bestå | passed
+de = de | the
+studiekompetansefagene = studiekompetansefag | the subjects required for admission
+det = det | it
+heller = heller | either (heller ikke = nor)
+lenger = lenger | (no) longer
+søke = søke | apply
+særskilt = særskilt | special / individual
+vurdering = vurdering | assessment
+dersom = dersom | if
+søkere = søker | applicants
+like = like | equally (like mange = as many)
+poeng = poeng | points
+avgjøres = avgjøre | be decided
+ved = ved | by (ved hjelp av = by means of)
+loddtrekning = loddtrekning | drawing lots
+studieplassen = studieplass | the place to study
+alderen = alder | the age
+avgjorde = avgjøre | decided
+forskriften = forskrift | the regulation
+åpner = åpne | opens (åpner for = allows)
+universiteter = universitet | universities
+høyskoler = høyskole | university colleges
+selv = selv | themselves
+rangere = rangere | rank
+hjelp = hjelp | help (ved hjelp av = by means of)
+opptaksprøver = opptaksprøve | entrance exams
+institusjonene = institusjon | the institutions
+dessuten = dessuten | in addition
+benytte = benytte | use
+kjønnskvoter = kjønnskvote | gender quotas
