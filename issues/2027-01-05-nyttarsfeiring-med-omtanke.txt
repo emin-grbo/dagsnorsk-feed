@@ -1,0 +1,224 @@
+id: 2027-01-05-nyttarsfeiring-med-omtanke
+date: 2027-01-05
+source: regjeringen.no | Nyttårsfeiring med omtanke for dyrene | https://www.regjeringen.no/no/aktuelt/nyttarsfeiring-med-omtanke-for-dyrene/id3198562/ | NLOD 2.0
+topic: Dyr | Animals
+
+== A2
+title: Fyrverkeri kan gjøre dyr redde
+Ved nyttår bruker folk fyrverkeri.
+Men høye lyder kan være vanskelige for dyr.
+Hunder, katter, hester og fugler kan bli veldig redde.
+Noen dyr løper bort, og noen skader seg.
+Regjeringen ber alle om å hjelpe dyrene.
+Dyrene bør være inne før midnatt.
+Et rolig rom er et godt sted.
+Lukk dører og vinduer, og sett gjerne på musikk.
+Du kan også leke med dyret eller gi det godbiter.
+Er dyret veldig redd?
+Snakk med en veterinær før nyttår.
+-- glosses
+fyrverkeri = fyrverkeri | fireworks
+gjøre = gjøre | make
+dyr = dyr | animals
+redde = redd | scared
+ved = ved | at
+nyttår = nyttår | New Year
+bruker = bruke | use
+høye = høy | loud
+lyder = lyd | sounds
+vanskelige = vanskelig | difficult
+hunder = hund | dogs
+katter = katt | cats
+hester = hest | horses
+fugler = fugl | birds
+løper = løpe | run
+bort = bort | away
+skader = skade | hurt
+ber = be | asks
+om = om | for (be om å = ask to)
+hjelpe = hjelpe | help
+dyrene = dyr | the animals
+inne = inne | inside
+midnatt = midnatt | midnight
+rolig = rolig | quiet / calm
+rom = rom | room
+sted = sted | place
+lukk = lukke | close!
+dører = dør | doors
+vinduer = vindu | windows
+sett = sette | put (sette på = turn on)
+gjerne = gjerne | gladly / feel free to
+på = på | on (sette på = turn on)
+musikk = musikk | music
+leke = leke | play
+dyret = dyr | the animal
+det = det | it
+godbiter = godbit | treats
+redd = redd | scared
+snakk = snakke | talk!
+veterinær = veterinær | vet
+
+== B1
+title: Slik kan du hjelpe dyr ved nyttår
+Fyrverkeri og høye lyder kan være svært stressende for dyr.
+Både hunder, katter, hester og fugler kan få panikk.
+Noen dyr blir så redde at de skader seg eller stikker av.
+Hvert år får veterinærer henvendelser om dyr som har blitt skadet i forbindelse med nyttårsfeiringen.
+Derfor mener Landbruks- og matdepartementet at dyreeiere bør forberede seg i god tid før midnatt.
+Dyrene bør være inne, helst i et rolig rom.
+Der kan du lukke dører og vinduer og sette på musikk som overdøver fyrverkeriet.
+Lek og godbiter kan også hjelpe.
+Hvis dyret pleier å bli veldig redd, bør du kontakte en veterinær før nyttårsaften.
+Alle som bruker fyrverkeri, bør følge reglene og unngå raketter som lager mye lyd.
+-- glosses
+slik = slik | this is how
+hjelpe = hjelpe | help
+dyr = dyr | animals
+ved = ved | at
+nyttår = nyttår | New Year
+fyrverkeri = fyrverkeri | fireworks
+høye = høy | loud
+lyder = lyd | sounds
+stressende = stressende | stressful
+både = både | both
+hunder = hund | dogs
+katter = katt | cats
+hester = hest | horses
+fugler = fugl | birds
+panikk = panikk | panic
+blir = bli | become
+så = så | so
+redde = redd | scared
+skader = skade | hurt
+stikker = stikke | run (stikke av = run away)
+av = av | off (stikke av = run away)
+får = få | receive
+veterinærer = veterinær | vets
+henvendelser = henvendelse | enquiries
+om = om | about
+skadet = skade | injured
+forbindelse = forbindelse | connection
+nyttårsfeiringen = nyttårsfeiring | the New Year celebrations
+mener = mene | thinks
+landbruks = landbruk | agriculture (first part of the name)
+matdepartementet = matdepartement | the Ministry of (Agriculture and) Food
+dyreeiere = dyreeier | animal owners
+forberede = forberede | prepare
+midnatt = midnatt | midnight
+dyrene = dyr | the animals
+inne = inne | inside
+helst = helst | preferably
+rolig = rolig | quiet / calm
+rom = rom | room
+lukke = lukke | close
+dører = dør | doors
+vinduer = vindu | windows
+sette = sette | put (sette på = turn on)
+på = på | on (sette på = turn on)
+musikk = musikk | music
+overdøver = overdøve | drowns out
+fyrverkeriet = fyrverkeri | the fireworks
+lek = lek | play
+godbiter = godbit | treats
+dyret = dyr | the animal
+pleier = pleie | usually does (pleier å = usually)
+redd = redd | scared
+kontakte = kontakte | contact
+veterinær = veterinær | vet
+nyttårsaften = nyttårsaften | New Year's Eve
+bruker = bruke | use
+følge = følge | follow
+reglene = regel | the rules
+unngå = unngå | avoid
+raketter = rakett | rockets
+lager = lage | make
+lyd = lyd | noise
+
+== B2
+title: Oppfordrer til nyttårsfeiring med omtanke for dyrene
+Fyrverkeri og høye lyder kan være belastende og svært stressende for dyr.
+Hunder, katter, hester, fugler og andre dyr kan reagere med frykt og panikk, og enkelte blir så redde at de skader seg eller rømmer.
+Hvert år får veterinærer henvendelser om dyr som har blitt skadet i forbindelse med nyttårsfeiring og bruk av fyrverkeri.
+Landbruks- og matdepartementet minner derfor om at dyreeiere bør forberede seg i god tid før midnatt.
+Dyrene bør oppholde seg på et trygt sted, gjerne i et rolig rom der lyden utenfra kan dempes.
+Det kan hjelpe å lukke dører og vinduer, spille bakgrunnsmusikk og distrahere dyret med lek eller godbiter.
+Dersom et dyr er veldig redd for fyrverkeri, bør eieren kontakte veterinær på forhånd.
+Departementet oppfordrer samtidig alle som bruker fyrverkeri, til å følge gjeldende regler og vise ekstra omtanke i områder der dyr oppholder seg.
+-- glosses
+oppfordrer = oppfordre | encourages / urges
+nyttårsfeiring = nyttårsfeiring | New Year celebrations
+omtanke = omtanke | consideration
+for = for | for (redd for = afraid of)
+dyrene = dyr | the animals
+fyrverkeri = fyrverkeri | fireworks
+høye = høy | loud
+lyder = lyd | sounds
+belastende = belastende | distressing
+stressende = stressende | stressful
+dyr = dyr | animals / animal
+hunder = hund | dogs
+katter = katt | cats
+hester = hest | horses
+fugler = fugl | birds
+andre = annen | other
+reagere = reagere | react
+frykt = frykt | fear
+panikk = panikk | panic
+enkelte = enkelt | some
+blir = bli | become
+så = så | so
+redde = redd | scared
+skader = skade | hurt
+rømmer = rømme | run away
+får = få | receive
+veterinærer = veterinær | vets
+henvendelser = henvendelse | enquiries
+om = om | about
+skadet = skade | injured
+forbindelse = forbindelse | connection
+bruk = bruk | use
+av = av | of
+landbruks = landbruk | agriculture (first part of the name)
+matdepartementet = matdepartement | the Ministry of (Agriculture and) Food
+minner = minne | reminds (minne om = remind about)
+dyreeiere = dyreeier | animal owners
+forberede = forberede | prepare
+midnatt = midnatt | midnight
+oppholde = oppholde | stay (oppholde seg = stay)
+på = på | in / at (på forhånd = in advance)
+trygt = trygg | safe
+sted = sted | place
+gjerne = gjerne | preferably
+rolig = rolig | quiet / calm
+rom = rom | room
+der = der | where
+lyden = lyd | the sound
+utenfra = utenfra | from outside
+dempes = dempe | be muffled
+det = det | it
+hjelpe = hjelpe | help
+lukke = lukke | close
+dører = dør | doors
+vinduer = vindu | windows
+spille = spille | play (music)
+bakgrunnsmusikk = bakgrunnsmusikk | background music
+distrahere = distrahere | distract
+dyret = dyr | the animal
+lek = lek | play
+godbiter = godbit | treats
+dersom = dersom | if
+redd = redd | afraid
+eieren = eier | the owner
+kontakte = kontakte | contact
+veterinær = veterinær | a vet
+forhånd = forhånd | advance (på forhånd = in advance)
+departementet = departement | the ministry
+samtidig = samtidig | at the same time
+bruker = bruke | use
+følge = følge | follow
+gjeldende = gjeldende | current / applicable
+regler = regel | rules
+vise = vise | show
+ekstra = ekstra | extra
+områder = område | areas
+oppholder = oppholde | stay (oppholde seg = stay)
