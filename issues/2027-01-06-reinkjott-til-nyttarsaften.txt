@@ -1,0 +1,211 @@
+id: 2027-01-06-reinkjott-til-nyttarsaften
+date: 2027-01-06
+source: regjeringen.no | Reinkjøtt til nyttårsaften | https://www.regjeringen.no/no/aktuelt/reinkjott-til-nyttarsaften/id3198563/ | NLOD 2.0
+topic: Mat | Food
+
+== A2
+title: Reinkjøtt på nyttårsaften
+Reinkjøtt er blitt en klassiker på nyttårsaften.
+Kjøttet er mørt og magert og smaker godt.
+Du kan lage en enkel middag med reinkjøtt.
+Du kan også lage en fin middag for familie og venner.
+Nå er det mer reinkjøtt enn i forrige sesong.
+Reinen lever ute i naturen hele året.
+Den har god helse og trenger lite medisin.
+På nettsiden til MatPrat finner du oppskrifter og gode råd.
+-- glosses
+reinkjøtt = reinkjøtt | reindeer meat
+på = på | on
+nyttårsaften = nyttårsaften | New Year's Eve
+klassiker = klassiker | classic
+kjøttet = kjøtt | the meat
+mørt = mør | tender
+magert = mager | lean
+smaker = smake | tastes
+lage = lage | make
+enkel = enkel | simple
+middag = middag | dinner
+fin = fin | nice
+familie = familie | family
+venner = venn | friends
+det = det | there (er det = is there)
+forrige = forrige | last / previous
+sesong = sesong | season
+reinen = rein | the reindeer
+lever = leve | lives
+ute = ute | outside
+naturen = natur | nature
+hele = hel | all (hele året = all year)
+den = den | it
+helse = helse | health
+trenger = trenge | needs
+lite = liten | little
+medisin = medisin | medicine
+nettsiden = nettside | the website
+til = til | of
+matprat = MatPrat | MatPrat (food website)
+finner = finne | find
+oppskrifter = oppskrift | recipes
+råd = råd | advice
+
+== B1
+title: Flere kan spise reinkjøtt på nyttårsaften
+Reinkjøtt er blitt en klassiker på nyttårsaften.
+Slaktesesongen har så langt vært god, og kjøttet har svært høy kvalitet.
+Rundt 56 000 rein er slaktet, og det er omtrent 7000 flere enn i forrige sesong.
+Derfor kan flere servere reinkjøtt når de feirer nyttårsaften.
+Kjøttet er mørt og magert, og det er fullt av naturlige næringsstoffer.
+Med reinkjøtt kan du lage både enkle middager og festmat.
+Hos MatPrat finner du oppskrifter og råd om hvordan du kan tilberede kjøttet.
+Rundt 3300 personer er knyttet til den samiske reindriften.
+Reinen beiter over store områder hele året.
+Norsk tamrein har god helse og trenger lite medisin.
+Undersøkelser viser at forbrukerne ønsker å spise mer reinkjøtt.
+-- glosses
+flere = flere | more
+spise = spise | eat
+reinkjøtt = reinkjøtt | reindeer meat
+på = på | on
+nyttårsaften = nyttårsaften | New Year's Eve
+klassiker = klassiker | classic
+slaktesesongen = slaktesesong | the slaughter season
+så = så | so (så langt = so far)
+langt = langt | far (så langt = so far)
+kjøttet = kjøtt | the meat
+kvalitet = kvalitet | quality
+rundt = rundt | about
+rein = rein | reindeer
+slaktet = slakte | slaughtered
+forrige = forrige | last / previous
+sesong = sesong | season
+servere = servere | serve
+feirer = feire | celebrate
+mørt = mør | tender
+magert = mager | lean
+fullt = full | full
+av = av | of
+naturlige = naturlig | natural
+næringsstoffer = næringsstoff | nutrients
+lage = lage | make
+både = både | both
+enkle = enkel | simple
+middager = middag | dinners
+festmat = festmat | party food
+hos = hos | at / with
+matprat = MatPrat | MatPrat (food website)
+finner = finne | find
+oppskrifter = oppskrift | recipes
+råd = råd | advice
+om = om | about
+hvordan = hvordan | how
+tilberede = tilberede | prepare
+knyttet = knytte | connected
+den = den | the
+samiske = samisk | Sami
+reindriften = reindrift | reindeer herding
+reinen = rein | the reindeer
+beiter = beite | graze
+områder = område | areas
+hele = hel | all (hele året = all year)
+tamrein = tamrein | domesticated reindeer
+helse = helse | health
+trenger = trenge | need
+lite = liten | little
+medisin = medisin | medicine
+undersøkelser = undersøkelse | surveys
+viser = vise | show
+forbrukerne = forbruker | the consumers
+ønsker = ønske | want
+
+== B2
+title: Mer reinkjøtt etter god slaktesesong
+Reinkjøtt har blitt en klassiker på nyttårsaften.
+Slaktesesongen har så langt vært god og gitt råvarer av svært høy kvalitet.
+Per 28. desember var om lag 56 000 dyr slaktet, rundt 7000 flere enn i forrige sesong.
+Dermed får flere mulighet til å servere reinkjøtt på nyttårsaften.
+Reinkjøtt er kjent for å være mørt, magert, smakfullt og fullt av naturlige næringsstoffer.
+Kjøttet kan brukes i en lang rekke retter, fra enkle middager til festmat for familie og venner.
+MatPrat har oppskrifter og råd om hvilke stykningsdeler man bør velge.
+Rundt 3300 personer er tilknyttet den samiske reindriften, men reindrift foregår også i fjellområdene i Sør-Norge, der reinlag organiserer driften.
+Reinen beiter hele året over store områder, noe som gir et godt utgangspunkt for god dyrevelferd.
+Den gode helsetilstanden hos norsk tamrein gir lite behov for medisinering.
+Markedsundersøkelser viser at forbrukerne ønsker å spise mer reinkjøtt.
+-- glosses
+reinkjøtt = reinkjøtt | reindeer meat
+slaktesesong = slaktesesong | slaughter season
+klassiker = klassiker | classic
+på = på | on
+nyttårsaften = nyttårsaften | New Year's Eve
+slaktesesongen = slaktesesong | the slaughter season
+så = så | so (så langt = so far)
+langt = langt | far (så langt = so far)
+gitt = gi | given
+råvarer = råvare | ingredients
+av = av | of
+kvalitet = kvalitet | quality
+per = per | as of
+om = om | about (om lag = about)
+lag = lag | roughly (om lag = about)
+dyr = dyr | animals
+slaktet = slakte | slaughtered
+rundt = rundt | about
+flere = flere | more
+forrige = forrige | last / previous
+sesong = sesong | season
+dermed = dermed | thus
+får = få | get
+mulighet = mulighet | opportunity
+servere = servere | serve
+kjent = kjent | known
+mørt = mør | tender
+magert = mager | lean
+smakfullt = smakfull | tasty
+fullt = full | full
+naturlige = naturlig | natural
+næringsstoffer = næringsstoff | nutrients
+kjøttet = kjøtt | the meat
+brukes = bruke | be used
+rekke = rekke | range (en lang rekke = many)
+retter = rett | dishes
+enkle = enkel | simple
+middager = middag | dinners
+festmat = festmat | party food
+familie = familie | family
+venner = venn | friends
+matprat = MatPrat | MatPrat (food website)
+oppskrifter = oppskrift | recipes
+råd = råd | advice
+stykningsdeler = stykningsdel | cuts of meat
+man = man | one / you
+velge = velge | choose
+tilknyttet = tilknytte | connected to
+den = den | the
+samiske = samisk | Sami
+reindriften = reindrift | reindeer herding
+reindrift = reindrift | reindeer herding
+foregår = foregå | takes place
+fjellområdene = fjellområde | the mountain areas
+sør-norge = Sør-Norge | Southern Norway
+der = der | where
+reinlag = reinlag | reindeer herding associations
+organiserer = organisere | organise
+driften = drift | the operation
+reinen = rein | the reindeer
+beiter = beite | graze
+hele = hel | all (hele året = all year)
+områder = område | areas
+noe = noe | something (noe som = which)
+som = som | which (noe som = which)
+utgangspunkt = utgangspunkt | starting point
+dyrevelferd = dyrevelferd | animal welfare
+helsetilstanden = helsetilstand | the state of health
+hos = hos | among
+tamrein = tamrein | domesticated reindeer
+lite = liten | little
+behov = behov | need
+medisinering = medisinering | medication
+markedsundersøkelser = markedsundersøkelse | market surveys
+viser = vise | show
+forbrukerne = forbruker | the consumers
+ønsker = ønske | want
+spise = spise | eat
