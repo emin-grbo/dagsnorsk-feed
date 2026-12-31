@@ -1,0 +1,169 @@
+id: 2027-01-07-na-kan-du
+date: 2027-01-07
+source: regjeringen.no | Nå kan du stå på flere fastlege-ventelister samtidig | https://www.regjeringen.no/no/aktuelt/na-kan-du-sta-pa-flere-fastlege-ventelister-samtidig2/id3198611/ | NLOD 2.0
+topic: Helse | Health
+
+== A2
+title: Nå kan du stå på flere ventelister
+En fastlege er legen du vanligvis går til.
+Noen vil bytte fastlege.
+Kanskje har de flyttet, eller kanskje skal legen slutte.
+Mange må vente før de får en ny lege.
+De står på en venteliste.
+Før kunne du bare stå på venteliste hos én lege.
+Nå kan du stå på venteliste hos opptil fem leger samtidig.
+Da kan du få en ny lege raskere.
+Du bytter fastlege på nettsiden Helsenorge.no.
+-- glosses
+stå = stå | stand / be
+på = på | on
+flere = flere | several
+ventelister = venteliste | waiting lists
+fastlege = fastlege | regular GP
+legen = lege | the doctor
+vanligvis = vanligvis | usually
+går = gå | go
+vil = ville | want to
+bytte = bytte | change
+flyttet = flytte | moved
+slutte = slutte | quit / stop
+vente = vente | wait
+får = få | get
+lege = lege | doctor
+står = stå | stand / are
+venteliste = venteliste | waiting list
+hos = hos | with
+opptil = opptil | up to
+leger = lege | doctors
+samtidig = samtidig | at the same time
+da = da | then
+raskere = raskt | faster
+bytter = bytte | change
+nettsiden = nettside | the website
+helsenorge.no = Helsenorge.no | Helsenorge.no (health website)
+
+== B1
+title: Du kan stå på venteliste hos opptil fem fastleger
+Nå blir det mulig å stå på venteliste hos opptil fem fastleger samtidig.
+Tidligere kunne man bare stå på venteliste hos én fastlege.
+I desember 2026 sto omtrent 247 000 innbyggere på venteliste for å bytte fastlege.
+Noen vil bytte fordi de har flyttet, eller fordi fastlegen deres slutter.
+Helse- og omsorgsminister Jan Christian Vestre sier at man raskere kan få en ny fastlege når man står på mer enn én liste.
+Han sier også at det gir bedre bruk av ledig kapasitet.
+Siden 2023 har nesten 300 000 flere innbyggere fått fastlege.
+Regjeringen ønsker at flest mulig skal ha en fastlege.
+Du bytter fastlege på Helsenorge.no.
+-- glosses
+stå = stå | stand / be
+på = på | on
+venteliste = venteliste | waiting list
+hos = hos | with
+opptil = opptil | up to
+fastleger = fastlege | regular GPs
+blir = bli | becomes
+samtidig = samtidig | at the same time
+man = man | one / you
+fastlege = fastlege | regular GP
+sto = stå | stood / were
+innbyggere = innbygger | residents
+for = for | for (for å = in order to)
+bytte = bytte | change
+vil = ville | want to
+flyttet = flytte | moved
+fastlegen = fastlege | the GP
+slutter = slutte | quits / stops
+helse = helse | health
+omsorgsminister = omsorgsminister | minister of care services
+jan = Jan | Jan
+christian = Christian | Christian
+vestre = Vestre | Vestre
+raskere = raskt | faster
+står = stå | stand / are
+liste = liste | list
+bedre = god | better
+bruk = bruk | use
+ledig = ledig | available
+kapasitet = kapasitet | capacity
+siden = siden | since
+flere = flere | more
+fått = få | got
+ønsker = ønske | wants
+flest = mange | most (flest mulig = as many as possible)
+mulig = mulig | possible
+skal = skulle | should
+bytter = bytte | change
+helsenorge.no = Helsenorge.no | Helsenorge.no (health website)
+
+== B2
+title: Åpner for venteliste hos inntil fem fastleger samtidig
+Innbyggere som har behov for å bytte fastlege, kan nå stå på venteliste hos inntil fem fastleger samtidig.
+Tidligere var det kun mulig å stå på venteliste hos én fastlege.
+Helse- og omsorgsminister Jan Christian Vestre kaller endringen et nytt grep i arbeidet med å sikre alle innbyggere en fastlege.
+I desember 2026 sto om lag 247 000 innbyggere på venteliste for å bytte fastlege.
+Behovet kan for eksempel oppstå når man har flyttet, eller når fastlegen slutter.
+Ifølge Vestre kan man raskere få en ny fastlege når man står på venteliste hos mer enn én lege.
+«Det gir også bedre bruk av ledig kapasitet i ordningen», sier Vestre.
+Siden 2023 har nesten 300 000 flere innbyggere fått fast lege, og ordningen har fått om lag 750 flere fastleger.
+Regjeringens mål er at flest mulig skal ha en fastlege.
+Selve byttet gjøres via Helsenorge.no.
+-- glosses
+åpner = åpne | opens (åpner for = allows)
+for = for | for (for å = in order to, for eksempel = for example)
+venteliste = venteliste | waiting list
+hos = hos | with
+inntil = inntil | up to
+fastleger = fastlege | regular GPs
+samtidig = samtidig | at the same time
+innbyggere = innbygger | residents
+som = som | who
+behov = behov | need
+bytte = bytte | change
+fastlege = fastlege | regular GP
+stå = stå | stand / be
+på = på | on
+kun = kun | only
+helse = helse | health
+omsorgsminister = omsorgsminister | minister of care services
+jan = Jan | Jan
+christian = Christian | Christian
+vestre = Vestre | Vestre
+kaller = kalle | calls
+endringen = endring | the change
+grep = grep | measure / step
+arbeidet = arbeid | the work
+sikre = sikre | secure / ensure
+alle = all | all
+sto = stå | stood / were
+om = om | about (om lag = about)
+lag = lag | about (om lag = about)
+behovet = behov | the need
+eksempel = eksempel | example (for eksempel = for example)
+oppstå = oppstå | arise
+man = man | one / you
+flyttet = flytte | moved
+fastlegen = fastlege | the GP
+slutter = slutte | quits / stops
+ifølge = ifølge | according to
+raskere = raskt | faster
+står = stå | stand / are
+lege = lege | doctor
+det = det | that / it
+bedre = god | better
+bruk = bruk | use
+ledig = ledig | available
+kapasitet = kapasitet | capacity
+ordningen = ordning | the scheme
+siden = siden | since
+flere = flere | more
+fått = få | got
+fast = fast | regular
+regjeringens = regjering | the government's
+mål = mål | goal
+flest = mange | most (flest mulig = as many as possible)
+mulig = mulig | possible
+skal = skulle | should
+selve = selve | the actual
+byttet = bytte | the change
+gjøres = gjøre | is done
+via = via | via
+helsenorge.no = Helsenorge.no | Helsenorge.no (health website)
