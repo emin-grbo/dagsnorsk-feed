@@ -1,0 +1,168 @@
+id: 2027-01-08-stadig-flere-ukrainere
+date: 2027-01-08
+source: regjeringen.no | Stadig flere ukrainere i jobb – kommunene i nord leder an | https://www.regjeringen.no/no/aktuelt/stadig-flere-ukrainere-i-jobb-kommunene-i-nord-leder-an/id3198647/ | NLOD 2.0
+topic: Arbeid | Work
+
+== A2
+title: Flere ukrainere har jobb i Norge
+Mange ukrainere har kommet til Norge.
+Nesten halvparten av dem mellom 20 og 66 år har jobb.
+I oktober 2026 hadde om lag 26 200 ukrainere jobb.
+Det er 5 600 flere enn i oktober 2025.
+Fylket Troms er på første plass.
+Der har 57 prosent av ukrainerne jobb.
+Minister Kjersti Stenseng sier at kommunene gjør en stor jobb.
+De som kan godt norsk, har oftere jobb.
+Mennene jobber oftere heltid enn kvinnene.
+-- glosses
+ukrainere = ukrainer | Ukrainians
+jobb = jobb | job / work
+kommet = komme | come
+halvparten = halvpart | half
+om = om | about (om lag = about)
+lag = lag | about (om lag = about)
+fylket = fylke | the county
+troms = Troms | Troms
+på = på | in (på første plass = in first place)
+plass = plass | place
+ukrainerne = ukrainer | the Ukrainians
+minister = minister | minister
+kjersti = Kjersti | Kjersti
+stenseng = Stenseng | Stenseng
+gjør = gjøre | do / are doing
+de = de | those
+kan = kunne | know (a language)
+godt = god | well
+oftere = ofte | more often
+mennene = mann | the men
+jobber = jobbe | work
+heltid = heltid | full-time
+kvinnene = kvinne | the women
+
+== B1
+title: Stadig flere ukrainere er i jobb
+Nesten halvparten av ukrainerne mellom 20 og 66 år i Norge er i jobb.
+Nye tall fra SSB viser at om lag 26 200 ukrainere var i jobb i oktober 2026.
+Det er 5 600 flere enn i oktober 2025.
+Troms har den høyeste andelen av alle fylker, med 57 prosent i jobb.
+Arbeids- og inkluderingsminister Kjersti Stenseng sier at utviklingen går i riktig retning.
+Blant flyktninger som har fullført introduksjonsprogrammet, øker andelen i jobb med tiden.
+Forskjellene mellom kvinner og menn er fortsatt store.
+Blant dem som har fullført programmet og er i jobb, jobber nesten 70 prosent av mennene heltid, men bare rundt 40 prosent av kvinnene.
+Stenseng vil at flere kvinner skal jobbe heltid.
+-- glosses
+stadig = stadig | steadily (stadig flere = more and more)
+ukrainere = ukrainer | Ukrainians
+jobb = jobb | work (i jobb = employed)
+halvparten = halvpart | half
+ukrainerne = ukrainer | the Ukrainians
+tall = tall | figures
+ssb = SSB | Statistics Norway
+viser = vise | show
+om = om | about (om lag = about)
+lag = lag | about (om lag = about)
+troms = Troms | Troms
+den = den | the
+høyeste = høy | highest
+andelen = andel | the share
+fylker = fylke | counties
+med = med | with (med tiden = over time)
+arbeids = arbeid | labour (first part of a compound)
+inkluderingsminister = inkluderingsminister | minister of inclusion
+kjersti = Kjersti | Kjersti
+stenseng = Stenseng | Stenseng
+utviklingen = utvikling | the development
+går = gå | is going
+riktig = riktig | right
+retning = retning | direction
+flyktninger = flyktning | refugees
+fullført = fullføre | completed
+introduksjonsprogrammet = introduksjonsprogram | the introduction programme
+øker = øke | increases
+tiden = tid | time (med tiden = over time)
+forskjellene = forskjell | the differences
+kvinner = kvinne | women
+menn = mann | men
+dem = de | those
+programmet = program | the programme
+jobber = jobbe | work
+mennene = mann | the men
+heltid = heltid | full-time
+kvinnene = kvinne | the women
+vil = ville | wants
+skal = skulle | should / to
+jobbe = jobbe | work
+
+== B2
+title: Stadig flere ukrainere i jobb i Norge
+Nesten halvparten av ukrainerne mellom 20 og 66 år er i arbeid, ifølge nye tall fra SSB.
+I oktober 2026 var om lag 26 200 ukrainere i jobb, 5 600 flere enn i samme måned året før.
+Andelen økte dermed fra 42,2 til 49,3 prosent på ett år.
+«Utviklingen går i riktig retning, og den går raskt», sier arbeids- og inkluderingsminister Kjersti Stenseng.
+Blant fylkene ligger Troms øverst med 57 prosent, foran Finnmark og Buskerud.
+Av flyktningene som har avsluttet introduksjonsprogrammet, var om lag 65 prosent i jobb i september 2026.
+Det er imidlertid store forskjeller mellom kvinner og menn.
+Nesten 70 prosent av de sysselsatte mennene jobbet heltid, mot rundt 40 prosent av kvinnene.
+Stenseng vil ha flere kvinner over i hele stillinger, blant annet fordi arbeidslivet trenger dem.
+Ifølge SSB kommer ukrainske flyktninger raskere i jobb enn andre flyktninger.
+-- glosses
+stadig = stadig | steadily (stadig flere = more and more)
+ukrainere = ukrainer | Ukrainians
+jobb = jobb | work (i jobb = employed)
+halvparten = halvpart | half
+ukrainerne = ukrainer | the Ukrainians
+arbeid = arbeid | work (i arbeid = employed)
+ifølge = ifølge | according to
+tall = tall | figures
+ssb = SSB | Statistics Norway
+om = om | about (om lag = about)
+lag = lag | about (om lag = about)
+andelen = andel | the share
+økte = øke | increased
+dermed = dermed | thus
+på = på | in (på ett år = in one year)
+utviklingen = utvikling | the development
+går = gå | is going
+riktig = riktig | right
+retning = retning | direction
+den = den | it
+raskt = rask | fast
+arbeids = arbeid | labour (first part of a compound)
+inkluderingsminister = inkluderingsminister | minister of inclusion
+kjersti = Kjersti | Kjersti
+stenseng = Stenseng | Stenseng
+blant = blant | among (blant annet = among other things)
+fylkene = fylke | the counties
+ligger = ligge | lies / is
+troms = Troms | Troms
+øverst = øverst | at the top
+foran = foran | ahead of
+finnmark = Finnmark | Finnmark
+buskerud = Buskerud | Buskerud
+flyktningene = flyktning | the refugees
+avsluttet = avslutte | finished
+introduksjonsprogrammet = introduksjonsprogram | the introduction programme
+det = det | there
+imidlertid = imidlertid | however
+forskjeller = forskjell | differences
+kvinner = kvinne | women
+menn = mann | men
+de = de | the
+sysselsatte = sysselsatt | employed
+mennene = mann | the men
+jobbet = jobbe | worked
+heltid = heltid | full-time
+mot = mot | compared with
+kvinnene = kvinne | the women
+vil = ville | wants (vil ha = wants)
+over = over | over (over i = into)
+hele = hel | full
+stillinger = stilling | positions (hele stillinger = full-time jobs)
+annet = annen | other (blant annet = among other things)
+arbeidslivet = arbeidsliv | working life
+trenger = trenge | needs
+kommer = komme | get (kommer i jobb = get a job)
+ukrainske = ukrainsk | Ukrainian
+flyktninger = flyktning | refugees
+raskere = rask | faster
+andre = annen | other
